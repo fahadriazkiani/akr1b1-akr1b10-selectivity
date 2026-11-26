@@ -1,0 +1,405 @@
+MODEL 1
+REMARK VINA RESULT:    -9.893      0.000      0.000
+REMARK INTER + INTRA:         -11.975
+REMARK INTER:                 -11.628
+REMARK INTRA:                  -0.347
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.663  -7.281  15.253  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      16.470  -7.415  14.188  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      16.581  -6.416  13.115  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      15.446  -6.128  12.343  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      15.569  -5.210  11.321  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      16.763  -4.588  11.042  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      17.903  -4.855  11.767  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      17.808  -5.782  12.811  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      16.667  -3.723   9.998  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      15.275  -3.869   9.651  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      14.571  -4.812  10.486  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      14.828  -9.399  16.161  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      15.569  -8.287  16.288  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      14.379 -14.611  16.259  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      15.265 -14.061  17.377  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      14.736 -12.747  17.940  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      14.619 -11.728  16.897  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      14.218 -12.181  15.562  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      13.521 -13.537  15.592  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      14.803 -10.401  17.262  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      14.958 -10.044  18.429  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -9.357      1.157      1.220
+REMARK INTER + INTRA:         -11.345
+REMARK INTER:                 -10.970
+REMARK INTRA:                  -0.375
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.973  -7.096  15.158  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      16.245  -7.357  13.870  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      16.402  -6.321  12.839  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      15.294  -5.987  12.046  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      15.459  -5.033  11.064  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      16.669  -4.418  10.844  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      17.783  -4.729  11.591  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      17.645  -5.693  12.595  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      16.616  -3.513   9.832  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      15.232  -3.626   9.440  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      14.492  -4.589  10.217  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      15.087  -9.247  15.931  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      15.816  -8.140  16.147  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      17.289 -13.955  16.531  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      17.061 -13.223  17.854  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      15.753 -12.441  17.863  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      15.708 -11.462  16.778  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      16.340 -11.840  15.511  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      16.504 -13.350  15.370  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      14.995 -10.290  16.990  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      14.325 -10.088  18.001  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -9.169      1.822      2.289
+REMARK INTER + INTRA:         -11.124
+REMARK INTER:                 -10.785
+REMARK INTRA:                  -0.338
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.740  -8.200  13.554  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      17.081  -7.042  13.714  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      16.883  -6.058  12.640  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      15.609  -5.938  12.063  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      15.441  -5.031  11.038  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      16.480  -4.262  10.570  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      17.748  -4.360  11.100  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      17.948  -5.272  12.142  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      16.102  -3.437   9.558  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      14.704  -3.774   9.442  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      14.277  -4.786  10.377  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      17.334 -10.348  14.664  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      17.926  -9.144  14.635  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      14.432 -11.998  18.693  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      15.413 -13.054  18.184  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      16.748 -12.449  17.766  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      16.573 -11.438  16.723  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      15.369 -10.606  16.796  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      14.753 -10.592  18.191  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      17.597 -11.274  15.800  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      18.671 -11.866  15.881  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.569      2.800      9.151
+REMARK INTER + INTRA:         -10.418
+REMARK INTER:                 -10.083
+REMARK INTRA:                  -0.335
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.917  -8.550  15.543  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      16.451  -9.804  15.436  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      15.918 -10.579  16.566  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      16.413 -11.873  16.788  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      15.887 -12.601  17.834  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      14.896 -12.098  18.644  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      14.374 -10.839  18.450  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      14.890 -10.077  17.396  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      14.519 -12.976  19.611  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      15.387 -14.091  19.318  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      16.257 -13.860  18.191  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      17.050  -6.573  14.100  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      17.444  -7.817  14.413  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      15.048  -4.254   9.858  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      16.328  -3.587  10.363  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      17.345  -4.601  10.875  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      16.790  -5.415  11.955  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      15.370  -5.766  11.865  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      14.829  -5.648  10.444  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      17.660  -5.875  12.935  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      18.877  -5.712  12.877  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.909      4.448      8.746
+REMARK INTER + INTRA:          -9.643
+REMARK INTER:                  -9.330
+REMARK INTRA:                  -0.313
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      13.861 -12.946  15.130  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      13.567 -14.251  15.246  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      13.053 -15.076  14.143  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      13.291 -14.660  12.824  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      12.780 -15.427  11.797  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      12.047 -16.566  12.035  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      11.780 -16.998  13.315  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      12.286 -16.240  14.377  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      11.639 -17.170  10.889  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      12.200 -16.282   9.899  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      12.925 -15.173  10.469  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      14.636 -10.851  16.138  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      14.356 -12.160  16.238  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      16.601  -6.049  16.814  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      15.771  -6.534  18.003  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      15.971  -8.020  18.279  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      15.626  -8.831  17.111  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      15.936  -8.270  15.794  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      16.996  -7.175  15.861  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      15.118 -10.104  17.332  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      15.043 -10.609  18.451  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.900      1.742      2.138
+REMARK INTER + INTRA:          -9.632
+REMARK INTER:                  -9.329
+REMARK INTRA:                  -0.304
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.784  -8.990  15.131  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      16.697  -7.652  15.192  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      16.849  -6.767  14.027  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      15.732  -6.528  13.213  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      15.892  -5.719  12.108  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      17.107  -5.159  11.787  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      18.230  -5.382  12.552  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      18.096  -6.199  13.680  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      17.047  -4.399  10.662  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      15.655  -4.542  10.310  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      14.916  -5.379  11.223  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      15.806 -10.883  16.341  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      16.639  -9.832  16.298  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      18.331 -15.189  17.912  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      17.967 -14.249  19.062  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      16.603 -13.597  18.867  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      16.547 -12.842  17.616  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      17.281 -13.389  16.472  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      17.571 -14.878  16.624  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      15.732 -11.718  17.572  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      14.990 -11.395  18.497  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.830      4.107      6.589
+REMARK INTER + INTRA:          -9.550
+REMARK INTER:                  -9.214
+REMARK INTRA:                  -0.335
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.333 -12.249  18.041  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      14.594 -11.128  18.046  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      15.007  -9.873  17.402  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      15.704  -8.923  18.164  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      16.063  -7.737  17.558  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      15.749  -7.467  16.247  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      15.054  -8.367  15.470  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      14.677  -9.579  16.059  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      16.192  -6.246  15.848  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      16.824  -5.777  17.057  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      16.745  -6.718  18.147  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      14.959 -13.644  20.022  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      14.902 -13.466  18.692  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      16.491 -16.494  24.133  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      14.982 -16.546  23.891  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      14.635 -16.573  22.407  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      15.176 -15.406  21.711  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      16.475 -14.903  22.163  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      17.269 -15.949  22.937  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      14.471 -14.917  20.620  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      13.479 -15.478  20.159  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.687      5.698      7.832
+REMARK INTER + INTRA:          -9.382
+REMARK INTER:                  -9.039
+REMARK INTRA:                  -0.343
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.757 -11.362  12.945  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      17.984 -11.416  11.623  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      17.535 -12.517  10.759  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      17.054 -13.690  11.359  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      16.660 -14.728  10.540  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      16.737 -14.641   9.170  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      17.217 -13.512   8.543  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      17.623 -12.443   9.350  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      16.301 -15.770   8.552  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      15.939 -16.580   9.690  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      16.165 -15.925  10.955  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      17.601  -9.080  13.824  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      18.222 -10.268  13.769  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      15.727  -6.754  18.121  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      17.250  -6.890  18.123  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      17.853  -6.669  16.741  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      17.305  -7.610  15.764  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      15.895  -7.980  15.911  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      15.110  -6.969  16.740  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      18.126  -8.011  14.719  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      19.244  -7.537  14.527  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.613      3.917     10.947
+REMARK INTER + INTRA:          -9.296
+REMARK INTER:                  -8.916
+REMARK INTRA:                  -0.380
+REMARK UNBOUND:                -0.347
+REMARK  Name = C19 Piperine
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_7  and  C_9
+REMARK    2  A    between atoms: C_10  and  C_11
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.663 -13.037  17.983  1.00  0.00    -0.061 C 
+ATOM      2  C   UNL     1      14.574 -12.902  19.315  1.00  0.00    -0.054 C 
+ENDROOT
+BRANCH   2   3
+ATOM      3  C   UNL     1      14.588 -14.031  20.255  1.00  0.00    -0.021 A 
+ATOM      4  C   UNL     1      15.405 -13.951  21.393  1.00  0.00    -0.009 A 
+ATOM      5  C   UNL     1      15.431 -15.027  22.255  1.00  0.00    +0.167 A 
+ATOM      6  C   UNL     1      14.692 -16.163  22.021  1.00  0.00    +0.166 A 
+ATOM      7  C   UNL     1      13.889 -16.287  20.908  1.00  0.00    -0.016 A 
+ATOM      8  C   UNL     1      13.843 -15.209  20.017  1.00  0.00    -0.051 A 
+ATOM      9  O   UNL     1      14.862 -17.102  22.988  1.00  0.00    -0.453 OA
+ATOM     10  C   UNL     1      15.792 -16.427  23.861  1.00  0.00    +0.233 C 
+ATOM     11  O   UNL     1      16.158 -15.110  23.401  1.00  0.00    -0.453 OA
+ENDBRANCH   2   3
+BRANCH   1  13
+ATOM     12  C   UNL     1      14.779 -10.636  17.500  1.00  0.00    +0.000 C 
+ATOM     13  C   UNL     1      14.637 -11.904  17.083  1.00  0.00    -0.057 C 
+BRANCH  12  20
+ATOM     14  C   UNL     1      16.955  -5.879  17.415  1.00  0.00    -0.050 C 
+ATOM     15  C   UNL     1      16.859  -6.523  16.032  1.00  0.00    -0.037 C 
+ATOM     16  C   UNL     1      15.569  -7.315  15.851  1.00  0.00    +0.015 C 
+ATOM     17  N   UNL     1      15.440  -8.364  16.861  1.00  0.00    -0.298 N 
+ATOM     18  C   UNL     1      15.949  -8.066  18.202  1.00  0.00    +0.015 C 
+ATOM     19  C   UNL     1      16.076  -6.568  18.458  1.00  0.00    -0.037 C 
+ATOM     20  C   UNL     1      14.767  -9.526  16.508  1.00  0.00    +0.239 C 
+ATOM     21  O   UNL     1      14.195  -9.665  15.429  1.00  0.00    -0.271 OA
+ENDBRANCH  12  20
+ENDBRANCH   1  13
+TORSDOF 3
+ENDMDL

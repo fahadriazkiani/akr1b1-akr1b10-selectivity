@@ -1,0 +1,450 @@
+MODEL 1
+REMARK VINA RESULT:    -7.501      0.000      0.000
+REMARK INTER + INTRA:          -9.151
+REMARK INTER:                  -8.816
+REMARK INTRA:                  -0.334
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.613 -11.720  18.471  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      15.634 -11.702  17.588  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      16.560 -12.904  17.537  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      16.828 -13.419  16.118  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      16.506 -12.418  15.010  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      16.818 -10.965  15.400  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.334 -10.765  15.547  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      15.918 -10.529  16.624  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      14.612  -9.908  16.042  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      14.932  -8.443  15.727  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.238  -8.103  16.468  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.465  -9.308  17.398  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.242  -6.721  17.168  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      17.317  -5.809  16.563  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.488  -6.852  18.676  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.988  -6.064  16.971  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.125  -5.251  16.461  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      17.810 -12.542  18.147  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      17.903 -13.293  19.397  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      17.255 -14.015  19.388  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.302      3.756      5.395
+REMARK INTER + INTRA:          -8.917
+REMARK INTER:                  -8.613
+REMARK INTRA:                  -0.304
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.545  -9.698  13.567  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      17.855  -8.926  14.433  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      17.330  -9.566  15.706  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      17.628  -8.757  16.974  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      17.984  -7.294  16.723  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.204  -6.675  15.551  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      15.713  -6.561  15.902  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.566  -7.425  14.207  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      18.774  -6.676  13.569  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      18.188  -5.500  12.782  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.682  -5.777  12.620  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.519  -7.235  13.086  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.116  -5.467  11.213  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      16.711  -4.165  10.662  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.587  -5.349  11.232  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.476  -6.503  10.296  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      17.437  -6.627  10.309  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      15.908  -9.732  15.580  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      15.509 -10.723  16.575  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      14.614 -10.523  16.890  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.202      2.604      3.698
+REMARK INTER + INTRA:          -8.799
+REMARK INTER:                  -8.428
+REMARK INTRA:                  -0.371
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.390 -11.414  16.850  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      17.136 -10.937  16.701  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      15.978 -11.912  16.812  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      14.844 -11.426  17.724  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      14.852  -9.923  17.998  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      15.312  -9.092  16.789  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      14.279  -9.181  15.656  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.807  -9.453  16.424  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      17.727  -8.480  17.221  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.813  -7.192  16.397  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.305  -7.531  14.984  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.207  -9.067  14.981  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      18.143  -6.922  13.833  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      19.148  -5.897  14.376  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      17.254  -6.243  12.784  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      18.907  -7.941  13.184  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      19.164  -8.616  13.832  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      15.451 -12.147  15.495  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      14.114 -12.707  15.669  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      14.181 -13.663  15.818  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.938      2.019      3.079
+REMARK INTER + INTRA:          -8.489
+REMARK INTER:                  -8.057
+REMARK INTRA:                  -0.432
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.571 -12.153  14.300  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      15.960 -12.101  15.503  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      15.060 -13.255  15.903  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      15.320 -13.782  17.320  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      16.089 -12.819  18.222  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      15.730 -11.345  17.976  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      14.284 -11.067  18.411  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.124 -10.933  16.501  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      17.583 -10.388  16.546  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.483  -8.915  16.955  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.014  -8.497  16.761  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      15.390  -9.672  15.989  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.820  -7.104  16.112  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      15.800  -7.216  14.582  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.928  -6.128  16.528  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.562  -6.548  16.500  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      14.668  -6.051  17.326  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      13.692 -12.821  15.809  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      12.901 -13.741  16.621  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      12.010 -13.818  16.246  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.812      2.259      5.414
+REMARK INTER + INTRA:          -8.341
+REMARK INTER:                  -7.924
+REMARK INTRA:                  -0.417
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.098 -10.592  17.988  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      15.750  -9.602  17.343  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      15.246  -8.181  17.510  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      16.349  -7.165  17.831  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      17.762  -7.640  17.500  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.826  -8.508  16.233  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      17.497  -7.666  14.991  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.984  -9.830  16.441  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      17.951 -10.908  17.017  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      18.671 -11.530  15.816  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.873 -11.130  14.561  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.575 -10.524  15.122  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      17.678 -12.268  13.531  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      17.668 -11.712  12.101  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.373 -13.036  13.777  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      18.765 -13.194  13.604  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      18.418 -14.092  13.718  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      14.585  -7.785  16.295  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      14.518  -6.327  16.307  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      13.661  -6.046  16.664  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.596      2.475      5.685
+REMARK INTER + INTRA:          -8.087
+REMARK INTER:                  -7.720
+REMARK INTRA:                  -0.367
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.366  -6.471  16.204  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      16.939  -7.192  15.217  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      17.235  -6.499  13.899  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      18.651  -6.753  13.369  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      19.348  -7.965  13.984  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      18.388  -9.130  14.278  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      17.857  -9.727  12.967  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.312  -8.685  15.348  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      17.886  -9.034  16.754  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.557 -10.509  17.003  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.481 -10.906  15.974  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.042  -9.566  15.358  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.335 -11.777  16.543  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      14.438 -12.300  15.413  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.474 -10.996  17.543  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      15.869 -12.924  17.208  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      16.651 -13.241  16.730  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      16.281  -6.950  12.922  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      15.546  -5.771  12.473  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      14.879  -5.535  13.137  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.568      1.820      5.482
+REMARK INTER + INTRA:          -8.054
+REMARK INTER:                  -7.689
+REMARK INTRA:                  -0.364
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.719  -7.240  15.615  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      17.577  -7.580  16.250  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      16.946  -6.566  17.186  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      15.440  -6.376  16.969  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      14.764  -7.507  16.196  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      15.352  -8.891  16.514  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      15.031  -9.289  17.962  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.871  -8.944  16.079  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      16.915  -9.457  14.608  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      16.859 -10.986  14.680  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.182 -11.376  16.135  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.679 -10.066  16.771  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      18.139 -12.584  16.281  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      18.734 -12.639  17.694  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      19.282 -12.527  15.259  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      17.425 -13.807  16.088  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      17.579 -14.395  16.845  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      17.173  -6.993  18.541  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      16.085  -6.442  19.344  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      15.778  -7.113  19.975  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.543      1.862      5.216
+REMARK INTER + INTRA:          -8.025
+REMARK INTER:                  -7.657
+REMARK INTRA:                  -0.368
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.505 -11.142  14.378  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      16.950 -10.236  15.211  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      17.443  -8.802  15.143  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      16.318  -7.762  15.085  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      14.954  -8.279  15.540  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      15.046  -9.286  16.697  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      15.540  -8.590  17.974  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      15.841 -10.571  16.232  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      14.798 -11.582  15.667  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      14.232 -12.340  16.872  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      15.189 -12.082  18.050  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.410 -11.409  17.399  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.504 -13.330  18.910  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      15.283 -14.616  18.103  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.637 -13.379  20.175  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.877 -13.324  19.307  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      17.349 -12.624  18.829  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      18.258  -8.544  16.300  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      18.318  -7.094  16.459  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      18.153  -6.865  17.387  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.466      2.242      5.557
+REMARK INTER + INTRA:          -7.935
+REMARK INTER:                  -7.633
+REMARK INTRA:                  -0.302
+REMARK UNBOUND:                -0.334
+REMARK  Name = S05_AGLYC Hydroperoxy spirane 5 aglycone (aglycone of S05)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: O_4  and  O_5
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_14  and  C_15
+REMARK    6  A    between atoms: C_14  and  C_16
+REMARK    7  A    between atoms: C_14  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.242  -7.661  16.987  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      15.335  -8.071  16.309  1.00  0.00    -0.039 C 
+ATOM      3  C   UNL     1      16.047  -7.067  15.420  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1      17.568  -7.035  15.615  1.00  0.00    -0.019 C 
+ATOM      5  C   UNL     1      18.143  -8.271  16.305  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.418  -9.570  15.919  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      17.676  -9.908  14.443  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      15.908  -9.503  16.383  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      15.838 -10.098  17.822  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      15.745 -11.618  17.658  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      15.361 -11.886  16.191  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      14.984 -10.498  15.644  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      14.289 -12.986  15.995  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      14.948 -14.350  15.749  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      13.356 -12.663  14.821  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      13.496 -13.120  17.176  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      13.914 -13.758  17.776  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      15.758  -7.386  14.048  1.00  0.00    -0.230 OA
+BRANCH  18  19
+ATOM     19  O   UNL     1      16.080  -6.199  13.262  1.00  0.00    -0.250 OA
+ATOM     20  H   UNL     1      16.861  -6.376  12.715  1.00  0.00    +0.000 HD
+ENDBRANCH  18  19
+ENDBRANCH   3  18
+TORSDOF 4
+ENDMDL

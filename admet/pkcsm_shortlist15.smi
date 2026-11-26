@@ -1,0 +1,15 @@
+C1=CC(=C(C=C1C2=[O+]C3=CC(=CC(=C3C=C2O)O)O)O)O
+COc1cc(-c2oc3cc(O)cc(O)c3c(=O)c2O)ccc1O
+Oc1ccc(-c2oc3cc(O)cc(O)c3c(=O)c2O)c(O)c1
+Oc1cc(O)c2c(=O)cc(-c3ccc(O)c(O)c3)oc2c1
+O=c1ccc2ccccc2o1
+O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12
+OC(=O)c1ccc(O)cc1
+Oc1ccc(-c2cc(=O)c3c(O)cc(O)cc3o2)cc1
+C1[C@H](C([C@@H](CC1(C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O)O
+O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)c(O)c(O)c12
+C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3
+CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C)C(C)C
+C/C(=C\C1=CC=CC=C1)/C=C\2/C(=O)N(C(=S)S2)CC(=O)O
+C1COC2=C([C@]13C(=O)NC(=O)N3)C=C(C=C2)F
+CN(CC(=O)O)C(=S)C1=CC=CC2=C1C=CC(=C2C(F)(F)F)OC

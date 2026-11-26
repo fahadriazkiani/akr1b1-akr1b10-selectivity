@@ -1,0 +1,96 @@
+TABLE 1  Predicted binding affinities and selectivity
+================================================================================================================
+ID             Compound                                             AKR1B1 (kcal/mol)  AKR1B10 (kcal/mol)  Selectivity (kcal/mol)  Seed agreement        Differing positions contacted (of 4)
+-------------  ---------------------------------------------------  -----------------  ------------------  ----------------------  --------------------  ------------------------------------
+C02            Cyanidin                                             -10.11 ± 0.01      -7.75 ± 0.03        +2.35                   HIGH                  4                                   
+C07_AGLYC      Isorhamnetin (aglycone of C07)                       -10.00 ± 0.01      -7.80 ± 0.04        +2.20                   HIGH                  3                                   
+C17            Morin                                                -10.57 ± 0.01      -8.47 ± 0.00        +2.11                   HIGH                  4                                   
+C16            Luteolin                                             -10.16 ± 0.01      -8.16 ± 0.01        +2.00                   HIGH                  4                                   
+CTRL1          Epalrestat                                           -9.72 ± 0.01       -7.82 ± 0.03        +1.90                   HIGH                  2                                   
+C15            Coumarin                                             -8.60 ± 0.01       -6.71 ± 0.01        +1.89                   HIGH                  2                                   
+C06_C12_AGLYC  Quercetin (aglycone of C06 & C12)                    -9.99 ± 0.01       -8.15 ± 0.01        +1.84                   HIGH                  4                                   
+C03            4-Hydroxybenzoic acid                                -7.50 ± 0.01       -5.76 ± 0.01        +1.74                   HIGH                  3                                   
+C18            Apigenin                                             -10.17 ± 0.00      -8.59 ± 0.02        +1.58                   HIGH                  4                                   
+C09            1-Caffeoylquinic acid                                -9.28 ± 0.01       -7.78 ± 0.05        +1.51                   HIGH                  3                                   
+C10_AGLYC      6-Hydroxykaempferol (aglycone of C10)                -9.51 ± 0.00       -8.00 ± 0.01        +1.51                   HIGH                  3                                   
+C19            Piperine                                             -9.88 ± 0.01       -8.41 ± 0.01        +1.47                   HIGH                  2                                   
+D04            beta-Sitosterol                                      -10.30 ± 0.06      -9.11 ± 0.08        +1.20                   HIGH                  2                                   
+C13            2-(Hydroxymethyl)benzoic acid                        -7.31 ± 0.01       -6.32 ± 0.00        +0.99                   HIGH                  3                                   
+J08            Vanillic acid                                        -6.80 ± 0.00       -5.93 ± 0.00        +0.87                   HIGH                  2                                   
+CTRL2          Sorbinil                                             -9.38 ± 0.01       -8.61 ± 0.01        +0.78                   HIGH                  2                                   
+J07_AGLYC      Trachelogenin (aglycone of J07)                      -9.27 ± 0.02       -8.52 ± 0.02        +0.75                   HIGH                  1                                   
+S03            Spiroalcohol 3                                       -8.32 ± 0.02       -7.57 ± 0.00        +0.75                   HIGH                  0                                   
+S04            Spiro[4.4]nonane sesquiterpene glycoside (4)         -8.71 ± 0.03       -8.01 ± 0.01        +0.70                   HIGH                  1                                   
+C08            1,3,5-Trihydroxybenzene (phloroglucinol)             -6.03 ± 0.00       -5.34 ± 0.02        +0.69                   HIGH                  4                                   
+C20            Dodecanedioic acid                                   -7.12 ± 0.03       -6.54 ± 0.05        +0.58                   HIGH                  3                                   
+C05_AGLYC      Harpagide aglycone (aglycone of C05)                 -6.18 ± 0.00       -5.71 ± 0.01        +0.47                   HIGH                  0                                   
+D05            beta-Sitosterol 3-O-beta-D-glucopyranoside           -9.84 ± 0.02       -9.41 ± 0.03        +0.44                   HIGH                  4                                   
+C11            Ferulic acid                                         -7.34 ± 0.03       -6.93 ± 0.01        +0.40                   HIGH                  2                                   
+C09_HYD1       Caffeic acid (hydrolysis product of C09)             -7.37 ± 0.03       -6.99 ± 0.02        +0.38                   HIGH                  4                                   
+J09            4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid   -7.88 ± 0.85       -7.54 ± 0.01        +0.34                   LOW - seeds disagree  4                                   
+C09_HYD2       D-Quinic acid (hydrolysis product of C09)            -5.81 ± 0.01       -5.48 ± 0.01        +0.32                   HIGH                  0                                   
+J11            (10E12Z)-9-hydroxyoctadeca-10 12-dienoic acid        -7.36 ± 0.14       -7.05 ± 0.04        +0.31                   HIGH                  2                                   
+J13            (9E11E)-13-oxooctadeca-9 11-dienoic acid             -7.63 ± 0.17       -7.32 ± 0.08        +0.31                   HIGH                  2                                   
+C10            6-Hydroxykaempferol 7-glucoside                      -8.61 ± 0.02       -8.35 ± 0.01        +0.26                   HIGH                  2                                   
+J12            (9Z11E)-13-oxooctadeca-9 11-dienoic acid             -7.50 ± 0.09       -7.25 ± 0.29        +0.24                   MEDIUM                2                                   
+J14            Linoleic acid                                        -7.33 ± 0.18       -7.10 ± 0.19        +0.23                   HIGH                  2                                   
+J10            Azelaic acid                                         -6.78 ± 0.03       -6.57 ± 0.03        +0.21                   HIGH                  2                                   
+S06            Spiroketone 6                                        -8.18 ± 0.02       -8.07 ± 0.01        +0.11                   HIGH                  0                                   
+C01_AGLYC      Shanzhiside methyl ester aglycone (aglycone of C01)  -6.55 ± 0.01       -6.45 ± 0.01        +0.10                   HIGH                  1                                   
+S05            Hydroperoxy spirane 5                                -8.37 ± 0.01       -8.29 ± 0.01        +0.08                   HIGH                  0                                   
+C12            Quercetin-3-O-glucoside-6''-acetate                  -8.00 ± 0.02       -7.93 ± 0.00        +0.07                   HIGH                  1                                   
+D06            Luteolin 7-O-beta-D-glucopyranoside                  -8.81 ± 0.14       -8.77 ± 0.01        +0.04                   HIGH                  0                                   
+C14            Syringaldehyde                                       -5.52 ± 0.01       -5.56 ± 0.01        -0.04                   HIGH                  1                                   
+S05_AGLYC      Hydroperoxy spirane 5 aglycone (aglycone of S05)     -7.54 ± 0.05       -7.60 ± 0.01        -0.05                   HIGH                  0                                   
+C05            Harpagide                                            -6.58 ± 0.00       -6.68 ± 0.01        -0.10                   HIGH                  0                                   
+C06            Quercetin 3,4'-di-O-glucoside                        -7.95 ± 0.02       -8.16 ± 0.01        -0.22                   HIGH                  2                                   
+S04_AGLYC      Spiro[4.4]nonane 4 aglycone (aglycone of S04)        -7.87 ± 0.00       -8.10 ± 0.02        -0.23                   HIGH                  1                                   
+C01            Shanzhiside methyl ester                             -7.09 ± 0.01       -7.35 ± 0.03        -0.26                   HIGH                  0                                   
+C07            Isorhamnetin 3-O-glucoside                           -7.50 ± 0.01       -7.76 ± 0.00        -0.26                   HIGH                  2                                   
+CTRL3          Tolrestat                                            -8.51 ± 0.21       -8.78 ± 0.01        -0.27                   MEDIUM                3                                   
+C04            Syringic acid                                        -5.65 ± 0.09       -5.94 ± 0.00        -0.29                   HIGH                  1                                   
+J07            Tracheloside                                         -8.32 ± 0.05       -8.69 ± 0.01        -0.37                   HIGH                  0                                   
+S01            Hinesol beta-D-fucopyranoside (spirane 1)            -8.73 ± 0.09       -9.15 ± 0.00        -0.41                   HIGH                  0                                   
+S02            Spiroketone 2                                        -8.45 ± 0.00       -9.06 ± 0.01        -0.60                   HIGH                  0                                   
+S01_AGLYC      Hinesol (aglycone of S01)                            -7.65 ± 0.01       -8.32 ± 0.01        -0.68                   HIGH                  2                                   
+S06_AGLYC      Spiroketone 6 aglycone (aglycone of S06)             -7.89 ± 0.01       -8.59 ± 0.01        -0.70                   HIGH                  1                                   
+S03_AGLYC      Spiroalcohol 3 aglycone (aglycone of S03)            -7.41 ± 0.00       -8.15 ± 0.01        -0.74                   HIGH                  1                                   
+S02_AGLYC      Spiroketone 2 aglycone (aglycone of S02)             -7.73 ± 0.01       -8.59 ± 0.00        -0.86                   HIGH                  0                                   
+
+Affinities are mean +/- SD over three docking runs with different
+random seeds. Selectivity is AKR1B10 minus AKR1B1; a positive value
+means the compound is predicted to prefer aldose reductase (AKR1B1).
+Seed agreement LOW means the three runs differed by more than
+0.5 kcal/mol and the value should be treated as unreliable.
+The four differing positions are 113, 299, 300 and 303.
+
+
+TABLE 2  Predicted ADMET and toxicity, shortlist of 15
+================================================================================================================
+ID             Compound                               Selectivity  MW     Lipinski violations  Gut absorption  PAINS alerts  AMES (pkCSM)  Hepatotoxicity (ProTox)  Acute oral (StopTox)  hERG (Pred-hERG)  hERG applicability domain
+-------------  -------------------------------------  -----------  -----  -------------------  --------------  ------------  ------------  -----------------------  --------------------  ----------------  -------------------------
+C02            Cyanidin                               +2.35        287.2  0                    not predicted   1             –             Inactive                 Non-Toxic (-)         inactive          0/5 in AD                
+C07_AGLYC      Isorhamnetin (aglycone of C07)         +2.20        316.3  0                    High            0             yes           Inactive                 Non-Toxic (-)         inactive          3/5 in AD                
+C17            Morin                                  +2.11        302.2  0                    High            0             yes           Inactive                 Non-Toxic (-)         inactive          0/5 in AD                
+C16            Luteolin                               +2.00        286.2  0                    High            1             no            Inactive                 Non-Toxic (-)         inactive          1/5 in AD                
+CTRL1          Epalrestat                             +1.90        319.4  0                    High            1             no            Inactive                 Non-Toxic (-)         inactive          4/5 in AD                
+C15            Coumarin                               +1.89        146.1  0                    High            0             yes           Inactive                 Non-Toxic (-)         inactive          2/5 in AD                
+C06_C12_AGLYC  Quercetin (aglycone of C06 & C12)      +1.84        302.2  0                    High            1             no            Inactive                 Non-Toxic (-)         inactive          0/5 in AD                
+C03            4-Hydroxybenzoic acid                  +1.74        138.1  0                    High            0             no            Inactive                 Non-Toxic (-)         inactive          0/5 in AD                
+C18            Apigenin                               +1.58        270.2  0                    High            0             no            Inactive                 Non-Toxic (-)         inactive          3/5 in AD                
+C09            1-Caffeoylquinic acid                  +1.51        354.3  1                    Low             1             no            Inactive                 Non-Toxic (-)         inactive          3/5 in AD                
+C10_AGLYC      6-Hydroxykaempferol (aglycone of C10)  +1.51        302.2  0                    High            1             no            Inactive                 Non-Toxic (-)         inactive          0/5 in AD                
+C19            Piperine                               +1.47        285.3  0                    High            0             no            Inactive                 Toxic (+)             active            5/5 in AD                
+D04            beta-Sitosterol                        +1.20        414.7  1                    Low             0             no            Inactive                 Non-Toxic (-)         inactive          5/5 in AD                
+CTRL2          Sorbinil                               +0.78        236.2  0                    High            0             yes           Inactive                 Non-Toxic (-)         inactive          4/5 in AD                
+CTRL3          Tolrestat                              -0.27        357.4  0                    High            0             no            Active                   Toxic (+)             inactive          5/5 in AD                
+
+The three reference drugs are included so the predictions can be
+judged against compounds whose clinical behaviour is known.
+Tolrestat was withdrawn for liver injury and ProTox flags it;
+epalrestat is marketed and carries a PAINS alert; sorbinil is
+predicted AMES-positive. Alerts are reported, not used to rank.
+Where the applicability domain is below 5/5 the hERG call rests
+on fewer than all five sub-models and is correspondingly weaker.
+Cyanidin (C02) has no pkCSM row: the tool rejected the flavylium
+cation, which is also not the species present at pH 7.4.

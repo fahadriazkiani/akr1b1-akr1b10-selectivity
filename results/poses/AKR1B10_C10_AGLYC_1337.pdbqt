@@ -1,0 +1,540 @@
+MODEL 1
+REMARK VINA RESULT:    -8.004      0.000      0.000
+REMARK INTER + INTRA:          -9.923
+REMARK INTER:                  -9.641
+REMARK INTRA:                  -0.282
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -23.673  24.409  13.974  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -24.285  23.778  13.115  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -24.126  24.119  11.683  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -24.818  23.411  10.771  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -25.688  22.376  11.092  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -25.849  22.026  12.410  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -26.722  20.968  12.672  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -26.924  20.572  13.989  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -26.266  21.221  15.037  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -25.395  22.277  14.780  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -25.189  22.676  13.454  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -24.746  23.671   9.318  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -23.663  23.173   8.575  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -23.561  23.427   7.205  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -24.537  24.184   6.571  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -25.614  24.695   7.284  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -25.714  24.441   8.656  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -24.399  24.407   5.233  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -24.709  23.772   4.618  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -23.279  25.169  11.377  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -23.633  26.015  11.187  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -27.767  19.542  14.310  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -28.648  19.542  13.991  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -26.494  20.800  16.320  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -26.962  21.351  16.917  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -24.769  22.886  15.836  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -25.060  23.726  16.131  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.779      1.691      3.592
+REMARK INTER + INTRA:          -9.652
+REMARK INTER:                  -9.355
+REMARK INTRA:                  -0.297
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -25.791  22.010  13.174  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -25.223  22.906  12.554  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -25.258  22.926  11.073  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -24.619  23.919  10.427  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -23.913  24.931  11.067  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -23.872  24.948  12.440  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -23.162  25.998  13.028  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -23.086  26.064  14.415  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -23.707  25.098  15.209  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -24.414  24.049  14.627  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -24.493  23.981  13.231  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -24.578  24.033   8.954  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -23.452  23.572   8.251  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -23.381  23.693   6.861  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -24.431  24.279   6.167  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -25.551  24.751   6.839  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -25.621  24.630   8.230  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -24.320  24.376   4.811  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.500  24.202   4.394  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -25.940  21.900  10.447  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -26.875  21.928  10.385  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -22.407  27.068  15.050  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -22.724  27.949  15.007  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -23.606  25.200  16.571  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -24.180  24.703  17.122  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -25.009  23.123  15.442  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -25.450  23.399  16.221  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.479      2.589      5.266
+REMARK INTER + INTRA:          -9.291
+REMARK INTER:                  -9.702
+REMARK INTRA:                   0.412
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -24.646  21.625   8.134  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -24.922  21.747   9.325  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -24.368  22.875  10.108  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -24.686  22.972  11.412  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -25.502  22.067  12.079  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -26.043  21.016  11.379  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -26.869  20.149  12.097  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -27.443  19.067  11.439  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -27.198  18.848  10.082  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -26.374  19.710   9.362  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -25.796  20.801  10.023  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -24.182  24.047  12.292  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -23.496  25.139  11.734  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -22.989  26.154  12.549  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -23.160  26.083  13.925  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -23.828  25.010  14.503  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -24.334  23.994  13.686  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -22.651  27.095  14.683  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -22.520  26.973  15.602  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -23.534  23.754   9.441  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -22.764  24.080   9.862  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -28.261  18.182  12.087  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -27.925  17.662  12.791  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -27.782  17.769   9.472  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -27.916  17.772   8.544  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -26.160  19.460   8.032  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -26.287  18.596   7.692  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.381      3.809      5.082
+REMARK INTER + INTRA:          -9.173
+REMARK INTER:                  -9.002
+REMARK INTRA:                  -0.171
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -28.854  20.572  14.530  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -28.759  21.625  13.904  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -27.540  21.917  13.116  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -27.469  23.084  12.449  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -28.473  24.044  12.458  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -29.622  23.799  13.169  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -30.603  24.792  13.129  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -31.787  24.597  13.831  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -31.994  23.428  14.567  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -31.018  22.435  14.610  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -29.826  22.629  13.902  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -26.297  23.485  11.641  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -26.431  23.645  10.252  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -25.332  24.000   9.466  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -24.093  24.191  10.061  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -23.932  24.031  11.432  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -25.033  23.676  12.218  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.048  24.537   9.257  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.203  24.785   8.367  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -26.536  20.966  13.135  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -26.344  20.505  13.928  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -32.786  25.532  13.831  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -33.674  25.269  13.980  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -33.174  23.276  15.245  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -33.195  22.787  16.045  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -31.262  21.303  15.343  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -32.079  21.202  15.789  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.342      2.822      6.098
+REMARK INTER + INTRA:          -9.125
+REMARK INTER:                  -9.188
+REMARK INTRA:                   0.062
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -27.258  20.501  11.398  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -26.232  21.124  11.137  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -25.795  22.241  12.007  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -24.669  22.905  11.686  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -23.888  22.612  10.575  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -24.258  21.575   9.755  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -23.426  21.316   8.663  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -23.753  20.278   7.799  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -24.896  19.504   8.015  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -25.729  19.759   9.102  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -25.400  20.804   9.974  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -24.146  24.041  12.473  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -23.570  25.139  11.813  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -23.046  26.212  12.538  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -23.089  26.192  13.925  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -23.646  25.115  14.603  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -24.169  24.040  13.876  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -22.567  27.260  14.593  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -21.833  27.144  15.163  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -26.595  22.540  13.094  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -27.251  23.205  13.023  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -22.978  19.974   6.712  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -22.758  19.082   6.529  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -25.182  18.491   7.139  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -25.571  17.697   7.452  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -26.840  18.976   9.279  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -27.220  18.890  10.130  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.335      2.274      6.654
+REMARK INTER + INTRA:          -9.117
+REMARK INTER:                  -8.865
+REMARK INTRA:                  -0.252
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -23.715  24.101  12.998  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -24.771  23.852  12.421  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -25.939  23.356  13.185  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -27.077  23.088  12.519  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -27.225  23.240  11.145  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -26.165  23.710  10.410  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -26.376  23.858   9.037  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -25.337  24.329   8.243  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -24.099  24.649   8.806  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -23.884  24.502  10.174  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -24.930  24.029  10.976  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -28.300  22.578  13.175  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -28.365  21.234  13.579  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -29.519  20.725  14.178  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -30.617  21.553  14.372  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -30.581  22.884  13.974  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -29.425  23.392  13.374  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -31.722  21.015  14.961  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -32.261  21.543  15.517  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -25.772  23.183  14.547  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -24.986  23.477  14.963  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -25.482  24.496   6.892  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -26.298  24.290   6.480  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -23.102  25.109   7.988  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -22.205  24.928   8.195  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -22.655  24.827  10.687  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -22.397  25.726  10.746  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.150      1.103      1.493
+REMARK INTER + INTRA:          -8.895
+REMARK INTER:                  -8.603
+REMARK INTRA:                  -0.292
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -25.195  23.344  14.182  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -25.439  22.805  13.105  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -24.962  23.411  11.841  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -25.255  22.796  10.681  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -25.990  21.620  10.592  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -26.437  21.025  11.746  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -27.157  19.837  11.596  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -27.634  19.193  12.731  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -27.401  19.722  14.003  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -26.684  20.906  14.156  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -26.201  21.557  13.015  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -24.841  23.315   9.361  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -23.563  23.011   8.861  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -23.142  23.512   7.628  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -23.991  24.324   6.888  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -25.256  24.648   7.363  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -25.676  24.146   8.599  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.539  24.791   5.689  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.230  25.672   5.615  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -24.254  24.595  11.940  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -24.654  25.348  12.329  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -28.345  18.025  12.651  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -29.267  18.049  12.483  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -27.889  19.055  15.095  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -27.890  18.118  15.110  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -26.476  21.391  15.421  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -25.731  21.929  15.599  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.994      2.025      3.586
+REMARK INTER + INTRA:          -8.707
+REMARK INTER:                  -8.409
+REMARK INTRA:                  -0.298
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -27.171  18.222  10.400  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -26.746  19.297  10.818  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -26.232  20.314   9.873  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -25.768  21.476  10.368  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -25.732  21.782  11.723  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -26.213  20.866  12.625  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -26.168  21.234  13.971  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -26.641  20.343  14.929  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -27.153  19.099  14.553  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -27.199  18.728  13.212  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -26.725  19.623  12.246  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -25.221  22.558   9.520  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -23.864  22.539   9.156  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -23.321  23.563   8.378  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -24.127  24.614   7.963  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -25.470  24.661   8.316  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -26.013  23.636   9.097  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.556  25.592   7.203  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.146  26.326   7.616  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -26.247  19.988   8.529  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -26.734  19.245   8.233  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -26.624  20.646  16.263  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -26.607  21.541  16.540  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -27.607  18.252  15.528  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -27.506  17.325  15.427  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -27.710  17.499  12.885  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -27.193  16.728  13.015  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.794      4.524      6.377
+REMARK INTER + INTRA:          -8.465
+REMARK INTER:                  -8.191
+REMARK INTRA:                  -0.275
+REMARK UNBOUND:                -0.282
+REMARK  Name = C10_AGLYC 6-Hydroxykaempferol (aglycone of C10)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_16  and  O_17
+REMARK    5  A    between atoms: C_18  and  O_19
+REMARK    6  A    between atoms: C_20  and  O_21
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -26.215  21.001  11.873  1.00  0.00    -0.283 OA
+ATOM      2  C   UNL     1     -25.835  20.845  10.715  1.00  0.00    +0.238 A 
+ATOM      3  C   UNL     1     -26.177  19.607   9.978  1.00  0.00    +0.208 A 
+ATOM      4  C   UNL     1     -25.737  19.467   8.713  1.00  0.00    +0.181 A 
+ATOM      5  O   UNL     1     -24.968  20.417   8.052  1.00  0.00    -0.451 OA
+ATOM      6  C   UNL     1     -24.644  21.582   8.702  1.00  0.00    +0.147 A 
+ATOM      7  C   UNL     1     -23.883  22.506   7.983  1.00  0.00    +0.027 A 
+ATOM      8  C   UNL     1     -23.524  23.702   8.593  1.00  0.00    +0.166 A 
+ATOM      9  C   UNL     1     -23.916  23.978   9.905  1.00  0.00    +0.202 A 
+ATOM     10  C   UNL     1     -24.674  23.059  10.627  1.00  0.00    +0.177 A 
+ATOM     11  C   UNL     1     -25.037  21.854  10.013  1.00  0.00    +0.113 A 
+ENDROOT
+BRANCH   4  12
+ATOM     12  C   UNL     1     -26.008  18.271   7.888  1.00  0.00    +0.021 A 
+ATOM     13  C   UNL     1     -24.985  17.337   7.658  1.00  0.00    -0.048 A 
+ATOM     14  C   UNL     1     -25.211  16.213   6.860  1.00  0.00    -0.020 A 
+ATOM     15  C   UNL     1     -26.459  16.018   6.284  1.00  0.00    +0.117 A 
+ATOM     16  C   UNL     1     -27.486  16.931   6.488  1.00  0.00    -0.020 A 
+ATOM     17  C   UNL     1     -27.258  18.057   7.286  1.00  0.00    -0.048 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -26.637  14.907   5.514  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -26.899  14.099   5.910  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+ENDBRANCH   4  12
+BRANCH   3  20
+ATOM     20  O   UNL     1     -26.920  18.657  10.655  1.00  0.00    -0.501 OA
+ATOM     21  H   UNL     1     -27.634  18.923  11.200  1.00  0.00    +0.000 HD
+ENDBRANCH   3  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -22.781  24.649   7.941  1.00  0.00    -0.503 OA
+ATOM     23  H   UNL     1     -22.799  24.695   7.005  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+BRANCH   9  24
+ATOM     24  O   UNL     1     -23.541  25.169  10.469  1.00  0.00    -0.501 OA
+ATOM     25  H   UNL     1     -22.691  25.257  10.854  1.00  0.00    +0.000 HD
+ENDBRANCH   9  24
+BRANCH  10  26
+ATOM     26  O   UNL     1     -25.039  23.369  11.911  1.00  0.00    -0.503 OA
+ATOM     27  H   UNL     1     -24.492  23.113  12.627  1.00  0.00    +0.000 HD
+ENDBRANCH  10  26
+TORSDOF 6
+ENDMDL

@@ -1,0 +1,55 @@
+id,name,selectivity,confidence,AKR1B1_mean,AKR1B10_mean,n_pocket_residues,pocket_residues,polar_pocket,smiles
+C02,Cyanidin,2.35,HIGH,-10.11,-7.75,4,THR113;ALA299;LEU300;CYS303,yes,C1=CC(=C(C=C1C2=[O+]C3=CC(=CC(=C3C=C2O)O)O)O)O
+C07_AGLYC,Isorhamnetin (aglycone of C07),2.2,HIGH,-10.0,-7.8,3,THR113;LEU300;CYS303,yes,COc1cc(-c2oc3cc(O)cc(O)c3c(=O)c2O)ccc1O
+C17,Morin,2.11,HIGH,-10.57,-8.47,4,THR113;ALA299;LEU300;CYS303,yes,Oc1ccc(-c2oc3cc(O)cc(O)c3c(=O)c2O)c(O)c1
+C16,Luteolin,2.0,HIGH,-10.16,-8.16,4,THR113;ALA299;LEU300;CYS303,yes,Oc1cc(O)c2c(=O)cc(-c3ccc(O)c(O)c3)oc2c1
+CTRL1,Epalrestat,1.9,HIGH,-9.72,-7.82,2,LEU300;CYS303,yes,C/C(=C\C1=CC=CC=C1)/C=C\2/C(=O)N(C(=S)S2)CC(=O)O
+C15,Coumarin,1.89,HIGH,-8.6,-6.71,2,LEU300;CYS303,yes,O=c1ccc2ccccc2o1
+C06_C12_AGLYC,Quercetin (aglycone of C06 & C12),1.84,HIGH,-9.99,-8.15,4,THR113;ALA299;LEU300;CYS303,yes,O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12
+C03,4-Hydroxybenzoic acid,1.74,HIGH,-7.5,-5.76,3,THR113;LEU300;CYS303,yes,OC(=O)c1ccc(O)cc1
+C18,Apigenin,1.58,HIGH,-10.17,-8.59,4,THR113;ALA299;LEU300;CYS303,yes,Oc1ccc(-c2cc(=O)c3c(O)cc(O)cc3o2)cc1
+C09,1-Caffeoylquinic acid,1.51,HIGH,-9.28,-7.78,3,THR113;LEU300;CYS303,yes,C1[C@H](C([C@@H](CC1(C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O)O
+C10_AGLYC,6-Hydroxykaempferol (aglycone of C10),1.51,HIGH,-9.51,-8.0,3,THR113;LEU300;CYS303,yes,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)c(O)c(O)c12
+C19,Piperine,1.47,HIGH,-9.88,-8.41,2,THR113;LEU300,yes,C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3
+D04,beta-Sitosterol,1.2,HIGH,-10.3,-9.11,2,LEU300;CYS303,yes,CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C)C(C)C
+C13,2-(Hydroxymethyl)benzoic acid,0.99,HIGH,-7.31,-6.32,3,ALA299;LEU300;CYS303,yes,OCc1ccccc1C(O)=O
+J08,Vanillic acid,0.87,HIGH,-6.8,-5.93,2,LEU300;CYS303,yes,COc1cc(ccc1O)C(O)=O
+CTRL2,Sorbinil,0.78,HIGH,-9.38,-8.61,2,LEU300;CYS303,yes,C1COC2=C([C@]13C(=O)NC(=O)N3)C=C(C=C2)F
+J07_AGLYC,Trachelogenin (aglycone of J07),0.75,HIGH,-9.27,-8.52,1,LEU300,no,COc1cc(C[C@]2(O)C(=O)OC[C@@H]2Cc2ccc(OC)c(OC)c2)ccc1O
+S03,Spiroalcohol 3,0.75,HIGH,-8.32,-7.57,0,,no,C=C1[C@@H](O)CC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O[C@@H]1O[C@H](C)[C@H](O)[C@H](O)[C@H]1O)C2
+S04,Spiro[4.4]nonane sesquiterpene glycoside (4),0.7,HIGH,-8.71,-8.01,1,LEU300,no,CC1=C(C=O)C[C@H](C)[C@@]12CC[C@@H](C(C)(C)O[C@@H]1O[C@H](C)[C@H](O)[C@H](O)[C@H]1O)C2
+C08,"1,3,5-Trihydroxybenzene (phloroglucinol)",0.69,HIGH,-6.03,-5.34,4,THR113;ALA299;LEU300;CYS303,yes,Oc1cc(O)cc(O)c1
+C20,Dodecanedioic acid,0.58,HIGH,-7.12,-6.54,3,THR113;LEU300;CYS303,yes,OC(=O)CCCCCCCCCCC(O)=O
+C05_AGLYC,Harpagide aglycone (aglycone of C05),0.47,HIGH,-6.18,-5.71,0,,no,C[C@@]1(O)C[C@H](O)[C@]2(O)C=CO[C@@H](O)[C@H]21
+D05,beta-Sitosterol 3-O-beta-D-glucopyranoside,0.44,HIGH,-9.84,-9.41,4,THR113;ALA299;LEU300;CYS303,yes,CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O[C@H]5[C@@H]([C@H]([C@@H]([C@H](O5)CO)O)O)O)C)C)C(C)C
+C11,Ferulic acid,0.4,HIGH,-7.34,-6.93,2,THR113;LEU300,yes,COc1cc(/C=C/C(O)=O)ccc1O
+C09_HYD1,Caffeic acid (hydrolysis product of C09),0.38,HIGH,-7.37,-6.99,4,THR113;ALA299;LEU300;CYS303,yes,O=C(O)/C=C/c1ccc(O)c(O)c1
+J09,4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid,0.34,LOW - seeds disagree,-7.88,-7.54,4,THR113;ALA299;LEU300;CYS303,yes,COC1=C(C=CC(=C1)C(=O)O)O[C@H]2[C@@H]([C@H]([C@@H]([C@H](O2)CO)O)O)O
+C09_HYD2,D-Quinic acid (hydrolysis product of C09),0.32,HIGH,-5.81,-5.48,0,,no,O=C(O)[C@]1(O)C[C@@H](O)[C@@H](O)[C@H](O)C1
+J11,(10E12Z)-9-hydroxyoctadeca-10 12-dienoic acid,0.31,HIGH,-7.36,-7.05,2,LEU300;CYS303,yes,CCCCC/C=C\C=C\C(O)CCCCCCCC(=O)O
+J13,(9E11E)-13-oxooctadeca-9 11-dienoic acid,0.31,HIGH,-7.63,-7.32,2,LEU300;CYS303,yes,CCCCCC(=O)/C=C/C=C/CCCCCCCC(=O)O
+C10,6-Hydroxykaempferol 7-glucoside,0.26,HIGH,-8.61,-8.35,2,ALA299;LEU300,no,O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)c(O)c(O)c12
+J12,(9Z11E)-13-oxooctadeca-9 11-dienoic acid,0.24,MEDIUM,-7.5,-7.25,2,LEU300;CYS303,yes,CCCCCC(=O)/C=C/C=C\CCCCCCCC(=O)O
+J14,Linoleic acid,0.23,HIGH,-7.33,-7.1,2,LEU300;CYS303,yes,CCCCC/C=C\C/C=C\CCCCCCCC(O)=O
+J10,Azelaic acid,0.21,HIGH,-6.78,-6.57,2,THR113;LEU300,yes,OC(=O)CCCCCCCC(O)=O
+S06,Spiroketone 6,0.11,HIGH,-8.18,-8.07,0,,no,C=C1C(=O)CC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O[C@@H]1O[C@H](C)[C@H](O)[C@H](O)[C@H]1O)C2
+C01_AGLYC,Shanzhiside methyl ester aglycone (aglycone of C01),0.1,HIGH,-6.55,-6.45,1,LEU300,no,COC(=O)C1=CO[C@@H](O)[C@H]2[C@@H]1[C@@H](O)C[C@]2(C)O
+S05,Hydroperoxy spirane 5,0.08,HIGH,-8.37,-8.29,0,,no,C=C1[C@H](OO)CC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O[C@@H]1O[C@H](C)[C@H](O)[C@H](O)[C@H]1O)C2
+C12,Quercetin-3-O-glucoside-6''-acetate,0.07,HIGH,-8.0,-7.93,1,LEU300,no,CC(=O)OC[C@H]1O[C@@H](Oc2c(-c3ccc(O)c(O)c3)oc3cc(O)cc(O)c3c2=O)[C@H](O)[C@@H](O)[C@@H]1O
+D06,Luteolin 7-O-beta-D-glucopyranoside,0.04,HIGH,-8.81,-8.77,0,,no,C1=CC(=C(C=C1C2=CC(=O)C3=C(C=C(C=C3O2)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O)O)O
+C14,Syringaldehyde,-0.04,HIGH,-5.52,-5.56,1,LEU300,no,COc1cc(C=O)cc(OC)c1O
+S05_AGLYC,Hydroperoxy spirane 5 aglycone (aglycone of S05),-0.05,HIGH,-7.54,-7.6,0,,no,C=C1[C@H](OO)CC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O)C2
+C05,Harpagide,-0.1,HIGH,-6.58,-6.68,0,,no,C[C@@]1(C[C@H]([C@]2([C@@H]1[C@@H](OC=C2)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O)O
+C06,"Quercetin 3,4'-di-O-glucoside",-0.22,HIGH,-7.95,-8.16,2,ALA299;LEU300,no,O=c1c(O[C@@H]2O[C@H](CO)[C@@H](O)[C@H](O)[C@H]2O)c(-c2ccc(O[C@@H]3O[C@H](CO)[C@@H](O)[C@H](O)[C@H]3O)c(O)c2)oc2cc(O)cc(O)c12
+S04_AGLYC,Spiro[4.4]nonane 4 aglycone (aglycone of S04),-0.23,HIGH,-7.87,-8.1,1,LEU300,no,CC1=C(C=O)C[C@H](C)[C@@]12CC[C@@H](C(C)(C)O)C2
+C01,Shanzhiside methyl ester,-0.26,HIGH,-7.09,-7.35,0,,no,C[C@@]1(C[C@H]([C@H]2[C@@H]1[C@@H](OC=C2C(=O)OC)O[C@H]3[C@@H]([C@H]([C@@H]([C@H](O3)CO)O)O)O)O)O
+C07,Isorhamnetin 3-O-glucoside,-0.26,HIGH,-7.5,-7.76,2,ALA299;LEU300,no,COC1=C(C=CC(=C1)C2=C(C(=O)C3=C(C=C(C=C3O2)O)O)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)O
+CTRL3,Tolrestat,-0.27,MEDIUM,-8.51,-8.78,3,THR113;ALA299;LEU300,yes,CN(CC(=O)O)C(=S)C1=CC=CC2=C1C=CC(=C2C(F)(F)F)OC
+C04,Syringic acid,-0.29,HIGH,-5.65,-5.94,1,LEU300,no,COc1cc(cc(OC)c1O)C(O)=O
+J07,Tracheloside,-0.37,HIGH,-8.32,-8.69,0,,no,COC1=C(C=C(C=C1)C[C@H]2COC(=O)[C@@]2(CC3=CC(=C(C=C3)O[C@H]4[C@@H]([C@H]([C@@H]([C@H](O4)CO)O)O)O)OC)O)OC
+S01,Hinesol beta-D-fucopyranoside (spirane 1),-0.41,HIGH,-8.73,-9.15,0,,no,CC1=CCC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O[C@@H]1O[C@H](C)[C@H](O)[C@H](O)[C@H]1O)C2
+S02,Spiroketone 2,-0.6,HIGH,-8.45,-9.06,0,,no,CC1=CC(=O)C[C@H](C)[C@@]12CC[C@@H](C(C)(C)O[C@@H]1O[C@H](C)[C@H](O)[C@H](O)[C@H]1O)C2
+S01_AGLYC,Hinesol (aglycone of S01),-0.68,HIGH,-7.65,-8.32,2,ALA299;LEU300,no,CC1=CCC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O)C2
+S06_AGLYC,Spiroketone 6 aglycone (aglycone of S06),-0.7,HIGH,-7.89,-8.59,1,LEU300,no,C=C1C(=O)CC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O)C2
+S03_AGLYC,Spiroalcohol 3 aglycone (aglycone of S03),-0.74,HIGH,-7.41,-8.15,1,LEU300,no,C=C1[C@@H](O)CC[C@H](C)[C@@]12CC[C@@H](C(C)(C)O)C2
+S02_AGLYC,Spiroketone 2 aglycone (aglycone of S02),-0.86,HIGH,-7.73,-8.59,0,,no,CC1=CC(=O)C[C@H](C)[C@@]12CC[C@@H](C(C)(C)O)C2

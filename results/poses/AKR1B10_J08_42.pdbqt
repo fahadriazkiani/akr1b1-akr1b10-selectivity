@@ -1,0 +1,342 @@
+MODEL 1
+REMARK VINA RESULT:    -5.931      0.000      0.000
+REMARK INTER + INTRA:          -6.903
+REMARK INTER:                  -6.798
+REMARK INTRA:                  -0.104
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.267  24.143  11.310  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -23.420  25.155  11.770  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -23.256  25.371  13.147  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.941  24.569  14.069  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -24.788  23.557  13.619  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -24.946  23.350  12.248  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -22.346  26.459  13.579  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -21.080  26.278  13.161  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -22.660  27.431  14.240  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -25.252  24.784   9.234  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -24.497  23.850   9.991  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -25.776  22.355  11.804  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.659  21.994  10.948  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.774      3.277      6.294
+REMARK INTER + INTRA:          -6.722
+REMARK INTER:                  -6.636
+REMARK INTRA:                  -0.086
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.830  24.041   9.006  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -23.915  22.659   9.195  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -23.792  21.786   8.102  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.582  22.297   6.815  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -23.496  23.674   6.618  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -23.620  24.536   7.709  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -23.891  20.329   8.361  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -25.161  19.890   8.401  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -22.954  19.570   8.525  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -23.840  24.524  11.342  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -23.936  24.978  10.000  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -23.535  25.889   7.517  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -23.397  26.232   6.656  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.725      1.056      2.722
+REMARK INTER + INTRA:          -6.666
+REMARK INTER:                  -6.580
+REMARK INTRA:                  -0.086
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.024  23.640  13.551  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -24.125  24.623  13.973  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -23.325  25.300  13.038  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.425  24.993  11.675  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -24.320  24.013  11.246  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -25.111  23.345  12.181  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -22.389  26.333  13.542  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -21.133  26.168  13.087  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -22.674  27.251  14.287  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -25.274  21.843  15.100  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -25.848  22.922  14.377  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -25.991  22.383  11.761  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.675  21.540  11.504  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.674      4.861      5.760
+REMARK INTER + INTRA:          -6.607
+REMARK INTER:                  -6.507
+REMARK INTRA:                  -0.101
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.890  21.039   8.343  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -23.531  22.156   7.584  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -24.287  23.337   7.659  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -25.406  23.401   8.499  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -25.770  22.291   9.260  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -25.015  21.121   9.179  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -23.861  24.491   6.831  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.263  24.393   5.551  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -23.216  25.447   7.220  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -23.132  19.141   7.111  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -23.223  19.842   8.343  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -25.371  20.031   9.927  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -24.711  19.462  10.270  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.674      1.898      3.019
+REMARK INTER + INTRA:          -6.607
+REMARK INTER:                  -6.520
+REMARK INTRA:                  -0.087
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.577  23.737  11.959  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -24.674  23.676  13.351  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -23.945  24.569  14.153  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.116  25.529  13.559  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -23.014  25.597  12.170  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -23.741  24.705  11.380  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -24.086  24.458  15.625  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.729  25.507  16.169  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -23.682  23.540  16.312  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -26.235  22.054  11.627  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -25.243  22.916  11.088  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -23.642  24.772  10.016  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -23.942  24.058   9.489  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.672      1.404      4.840
+REMARK INTER + INTRA:          -6.605
+REMARK INTER:                  -6.495
+REMARK INTRA:                  -0.110
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.903  24.982  14.529  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -24.453  23.990  13.713  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -24.231  24.009  12.326  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.454  25.025  11.754  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -22.902  26.018  12.562  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -23.129  25.992  13.939  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -24.838  22.932  11.508  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.202  22.744  10.337  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -25.805  22.263  11.816  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -23.641  23.937  16.659  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -24.059  25.055  15.889  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -22.586  26.967  14.734  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -22.630  26.889  15.666  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.629      1.946      4.487
+REMARK INTER + INTRA:          -6.556
+REMARK INTER:                  -6.458
+REMARK INTRA:                  -0.098
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.207  24.125  11.506  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -23.900  24.585  10.223  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -24.674  24.183   9.122  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -25.761  23.319   9.306  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -26.074  22.855  10.584  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -25.299  23.258  11.672  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -24.304  24.702   7.784  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -25.233  24.441   6.846  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -23.283  25.305   7.510  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -22.724  25.631  12.613  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -23.518  24.453  12.644  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -25.605  22.804  12.927  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.740  21.889  13.074  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.570      1.791      4.117
+REMARK INTER + INTRA:          -6.489
+REMARK INTER:                  -6.393
+REMARK INTRA:                  -0.096
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.659  23.746  13.795  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -24.638  23.527  12.415  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -23.880  24.359  11.576  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.138  25.416  12.121  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -23.154  25.641  13.496  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -23.911  24.810  14.323  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -23.894  24.080  10.120  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.264  22.819   9.833  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -23.610  24.871   9.241  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -26.059  21.859  14.208  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -25.364  22.995  14.699  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -23.926  25.030  15.674  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -24.718  24.908  16.160  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.548      4.342      5.736
+REMARK INTER + INTRA:          -6.463
+REMARK INTER:                  -6.363
+REMARK INTRA:                  -0.100
+REMARK UNBOUND:                -0.104
+REMARK  Name = J08 Vanillic acid
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_10
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.339  21.710   9.109  1.00  0.00    +0.162 A 
+ATOM      2  C   UNL     1     -25.075  22.922   8.465  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1     -24.025  23.019   7.538  1.00  0.00    +0.063 A 
+ATOM      4  C   UNL     1     -23.237  21.897   7.252  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -23.494  20.684   7.889  1.00  0.00    -0.016 A 
+ATOM      6  C   UNL     1     -24.539  20.597   8.810  1.00  0.00    +0.158 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1     -23.790  24.329   6.886  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.242  24.371   5.619  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -23.251  25.293   7.396  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1     -26.175  22.099  11.309  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1     -26.336  21.509  10.027  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   6  12
+ATOM     12  O   UNL     1     -24.792  19.405   9.436  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.363  18.779   9.037  1.00  0.00    +0.000 HD
+ENDBRANCH   6  12
+TORSDOF 3
+ENDMDL

@@ -1,0 +1,423 @@
+MODEL 1
+REMARK VINA RESULT:    -5.823      0.000      0.000
+REMARK INTER + INTRA:          -7.022
+REMARK INTER:                  -6.845
+REMARK INTRA:                  -0.178
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.778  -7.018  17.194  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      17.485  -6.353  16.014  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      17.008  -6.879  14.661  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      17.138  -8.406  14.565  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      16.396  -9.114  15.707  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      16.732  -8.551  17.093  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      14.496  -6.355  16.586  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      15.396  -6.383  17.414  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      15.189  -5.881  18.646  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      17.549  -6.716  18.377  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      17.832  -5.788  18.351  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      17.807  -6.274  13.641  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      17.880  -6.879  12.886  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      18.538  -8.727  14.601  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      18.731  -9.403  13.932  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      14.991  -9.123  15.469  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      14.585  -9.857  15.957  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.774      1.566      2.108
+REMARK INTER + INTRA:          -6.964
+REMARK INTER:                  -6.687
+REMARK INTRA:                  -0.277
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.953  -7.506  16.229  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      18.411  -7.120  15.984  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      18.613  -6.358  14.675  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      18.061  -7.134  13.471  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      16.581  -7.495  13.656  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      16.280  -8.154  15.008  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      16.659  -5.386  17.428  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      16.171  -6.306  16.786  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      14.862  -6.283  16.470  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      16.945  -8.506  17.270  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      16.060  -8.554  17.667  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      20.017  -6.147  14.495  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      20.412  -6.933  14.085  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      18.852  -8.323  13.319  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      18.941  -8.765  14.177  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      15.750  -6.360  13.428  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.028  -6.604  12.827  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.693      1.715      3.831
+REMARK INTER + INTRA:          -6.870
+REMARK INTER:                  -6.790
+REMARK INTRA:                  -0.079
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.771  -9.395  16.922  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      15.413  -8.699  15.610  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      16.112  -7.351  15.442  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      15.841  -6.416  16.629  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      16.237  -7.060  17.965  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      15.672  -8.474  18.149  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      18.126  -9.614  16.271  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      17.134 -10.096  16.799  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      17.205 -11.308  17.380  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      14.801 -10.444  17.127  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      14.730 -10.639  18.076  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      15.623  -6.743  14.243  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      15.843  -7.304  13.483  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      14.440  -6.096  16.622  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      14.230  -5.548  17.394  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      17.651  -7.032  18.141  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      17.865  -7.230  19.066  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.562      1.447      1.871
+REMARK INTER + INTRA:          -6.715
+REMARK INTER:                  -6.591
+REMARK INTRA:                  -0.124
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.644  -7.537  17.331  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      17.798  -7.963  16.424  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      17.385  -9.001  15.382  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      16.739 -10.233  16.030  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      15.540  -9.852  16.909  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      15.847  -8.722  17.899  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      15.323  -6.611  15.483  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      15.762  -6.499  16.619  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      15.431  -5.428  17.363  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      17.221  -6.859  18.467  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      18.043  -7.306  18.728  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      18.557  -9.405  14.667  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      18.350 -10.177  14.118  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      17.746 -10.894  16.813  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      17.377 -11.135  17.676  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      14.399  -9.555  16.109  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      13.629  -9.418  16.683  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.522      1.358      3.727
+REMARK INTER + INTRA:          -6.668
+REMARK INTER:                  -6.461
+REMARK INTRA:                  -0.207
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.168  -7.694  15.289  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      16.529  -9.082  15.314  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      15.100  -9.069  15.854  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      15.021  -8.424  17.245  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      15.607  -7.005  17.250  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      16.996  -6.919  16.605  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      15.551  -6.496  13.886  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      16.689  -6.909  14.057  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      17.646  -6.634  13.150  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      18.589  -7.881  15.115  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      18.775  -8.107  14.190  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      14.643 -10.422  15.936  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      14.651 -10.820  15.051  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      15.741  -9.267  18.158  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      15.216  -9.395  18.963  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      14.696  -6.080  16.663  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.157  -5.558  15.987  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.512      1.009      3.918
+REMARK INTER + INTRA:          -6.657
+REMARK INTER:                  -6.414
+REMARK INTRA:                  -0.243
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.374  -7.096  14.763  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      17.851  -6.599  16.127  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      17.052  -7.187  17.288  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      15.546  -6.936  17.130  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      15.016  -7.469  15.792  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      15.849  -7.019  14.585  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      17.442  -9.547  14.831  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      17.948  -8.492  14.475  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      19.065  -8.504  13.724  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      17.940  -6.218  13.767  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      17.726  -6.553  12.881  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      17.506  -6.574  18.498  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      18.087  -5.826  18.283  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      15.327  -5.519  17.227  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      15.927  -5.145  17.891  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      14.873  -8.886  15.833  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.529  -9.294  15.246  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.476      1.512      3.483
+REMARK INTER + INTRA:          -6.614
+REMARK INTER:                  -6.330
+REMARK INTRA:                  -0.283
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.630  -7.292  16.658  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      15.103  -8.372  17.602  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      15.841  -9.701  17.456  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      15.821 -10.209  16.007  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      16.392  -9.171  15.032  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      15.785  -7.773  15.207  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      17.190  -6.592  18.417  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      16.913  -6.665  17.228  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      17.790  -6.225  16.307  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      14.648  -6.234  16.628  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      14.722  -5.747  15.792  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      15.199 -10.662  18.300  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      14.572 -11.185  17.775  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      14.458 -10.517  15.672  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      14.437 -11.284  15.079  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      17.815  -9.139  15.103  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      18.092  -8.432  15.707  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.186      1.840      3.759
+REMARK INTER + INTRA:          -6.273
+REMARK INTER:                  -6.068
+REMARK INTRA:                  -0.206
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.275  -6.518  14.070  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      18.475  -8.018  13.855  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      17.275  -8.849  14.306  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      16.903  -8.569  15.769  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      16.642  -7.076  16.014  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      17.753  -6.167  15.473  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      16.232  -6.168  12.758  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      17.417  -5.927  12.939  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      18.051  -5.043  12.148  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      19.571  -5.894  13.956  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      20.098  -6.361  13.288  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      17.613 -10.232  14.163  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      18.419 -10.314  13.630  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      17.988  -9.031  16.590  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      17.874  -9.976  16.773  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      15.362  -6.698  15.516  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.087  -5.865  15.932  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.158      1.558      3.252
+REMARK INTER + INTRA:          -6.241
+REMARK INTER:                  -5.950
+REMARK INTRA:                  -0.291
+REMARK UNBOUND:                -0.178
+REMARK  Name = C09_HYD2 D-Quinic acid (hydrolysis product of C09)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.519  -9.000  16.109  1.00  0.00    +0.167 C 
+ATOM      2  C   UNL     1      16.648  -9.085  15.082  1.00  0.00    +0.015 C 
+ATOM      3  C   UNL     1      17.764  -8.075  15.338  1.00  0.00    +0.087 C 
+ATOM      4  C   UNL     1      17.227  -6.639  15.417  1.00  0.00    +0.107 C 
+ATOM      5  C   UNL     1      16.125  -6.499  16.476  1.00  0.00    +0.087 C 
+ATOM      6  C   UNL     1      15.029  -7.564  16.357  1.00  0.00    +0.015 C 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      16.678 -10.691  17.455  1.00  0.00    -0.248 OA
+ATOM      8  C   UNL     1      15.916  -9.737  17.398  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      15.401  -9.221  18.530  1.00  0.00    -0.479 OA
+ENDBRANCH   1   8
+BRANCH   1  10
+ATOM     10  O   UNL     1      14.393  -9.722  15.566  1.00  0.00    -0.377 OA
+ATOM     11  H   UNL     1      14.220 -10.507  16.110  1.00  0.00    +0.000 HD
+ENDBRANCH   1  10
+BRANCH   3  12
+ATOM     12  O   UNL     1      18.704  -8.167  14.264  1.00  0.00    -0.389 OA
+ATOM     13  H   UNL     1      19.318  -8.900  14.434  1.00  0.00    +0.000 HD
+ENDBRANCH   3  12
+BRANCH   4  14
+ATOM     14  O   UNL     1      16.721  -6.291  14.118  1.00  0.00    -0.387 OA
+ATOM     15  H   UNL     1      17.100  -6.887  13.453  1.00  0.00    +0.000 HD
+ENDBRANCH   4  14
+BRANCH   5  16
+ATOM     16  O   UNL     1      16.685  -6.464  17.786  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      16.009  -6.723  18.433  1.00  0.00    +0.000 HD
+ENDBRANCH   5  16
+TORSDOF 5
+ENDMDL

@@ -1,0 +1,16 @@
+# AKR1B10 - PDB 1ZUA, 1.25 A
+# Box centred on tolrestat (residue TOL) as found in the crystal
+# Run vina from the Carthamus Project folder so these relative paths resolve
+
+receptor = proteins/prepared/1zua.pdbqt
+
+center_x = -24.45
+center_y = 23.85
+center_z = 11.14
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+exhaustiveness = 32
+seed = 42

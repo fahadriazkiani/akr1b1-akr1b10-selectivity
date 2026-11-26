@@ -1,0 +1,306 @@
+MODEL 1
+REMARK VINA RESULT:    -8.612      0.000      0.000
+REMARK INTER + INTRA:          -8.612
+REMARK INTER:                  -8.612
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.274  22.375  10.034  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -26.195  22.180  11.224  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -25.486  22.315  12.456  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -24.744  23.460  12.565  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -24.326  24.221  11.463  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -24.705  23.793  10.066  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -25.694  24.771   9.391  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -26.813  25.070   9.782  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -25.121  25.253   8.253  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -23.866  24.777   8.105  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -23.082  25.074   7.222  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -23.601  23.910   9.134  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -23.561  25.377  11.702  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -23.215  25.733  13.003  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -23.614  24.963  14.087  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -24.378  23.819  13.866  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -22.482  26.834  13.210  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -25.563  25.866   7.622  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -22.752  23.419   9.230  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.407      3.464      4.491
+REMARK INTER + INTRA:          -7.407
+REMARK INTER:                  -7.407
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.188  23.960   9.083  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -26.384  23.340  10.453  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -26.529  21.922  10.365  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -25.544  21.291   9.653  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -24.725  21.942   8.720  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -24.898  23.420   8.467  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -23.692  24.254   8.956  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -23.269  24.331  10.101  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -23.165  24.923   7.893  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -23.817  24.607   6.753  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -23.538  24.996   5.633  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -24.842  23.749   7.056  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -23.750  21.184   8.045  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -23.628  19.819   8.291  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -24.459  19.178   9.200  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -25.424  19.916   9.881  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -22.699  19.114   7.635  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -22.411  25.553   7.949  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -25.473  23.394   6.388  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.995      2.950      4.601
+REMARK INTER + INTRA:          -6.995
+REMARK INTER:                  -6.995
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.512  22.777  10.912  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -25.081  22.522  10.478  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -24.209  23.561  10.926  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -24.296  23.843  12.262  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -25.404  23.509  13.054  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -26.579  22.788  12.439  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -26.736  21.344  12.968  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -25.920  20.437  12.878  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -27.960  21.224  13.551  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -28.620  22.402  13.536  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -29.707  22.626  14.036  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -27.850  23.328  12.879  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -25.380  23.857  14.416  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -24.286  24.537  14.948  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -23.203  24.884  14.152  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -23.210  24.539  12.803  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -24.284  24.865  16.245  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -28.318  20.389  13.933  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -28.131  24.259  12.723  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.739      3.067      4.664
+REMARK INTER + INTRA:          -6.739
+REMARK INTER:                  -6.739
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.029  22.770   8.316  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -23.562  21.912   7.184  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -23.911  20.606   7.642  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -24.738  20.586   8.733  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -24.888  21.668   9.612  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -24.122  22.945   9.369  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -25.040  24.127   8.982  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -25.781  24.193   8.012  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -24.884  25.120   9.901  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -24.032  24.744  10.879  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -23.741  25.390  11.869  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -23.557  23.490  10.589  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -25.764  21.525  10.703  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -26.443  20.326  10.905  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -26.272  19.251  10.043  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -25.413  19.381   8.955  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -27.269  20.207  11.952  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -25.332  25.996   9.857  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -22.902  23.012  11.148  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.724      3.474      5.047
+REMARK INTER + INTRA:          -6.724
+REMARK INTER:                  -6.724
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.336  22.568  14.584  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -24.896  24.018  14.651  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -23.990  24.335  13.593  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -24.428  23.990  12.343  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -25.424  23.031  12.109  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -26.082  22.330  13.272  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -27.570  22.714  13.436  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -28.020  23.832  13.642  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -28.326  21.586  13.330  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -27.555  20.511  13.062  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -27.946  19.378  12.852  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -26.242  20.907  13.039  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -25.785  22.757  10.777  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -25.146  23.412   9.727  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -24.145  24.343   9.967  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -23.782  24.630  11.281  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -25.501  23.134   8.467  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -29.305  21.559  13.437  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -25.489  20.292  12.883  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.652      8.389      9.628
+REMARK INTER + INTRA:          -6.652
+REMARK INTER:                  -6.652
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -34.620  23.297  15.279  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -33.747  22.417  16.153  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -32.673  21.845  15.404  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -31.935  22.745  14.685  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -32.402  24.017  14.324  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -33.784  24.458  14.742  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -33.755  25.608  15.775  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -33.246  25.583  16.887  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -34.415  26.679  15.254  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -34.831  26.424  13.994  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -35.392  27.205  13.249  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -34.495  25.133  13.674  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -31.552  24.852  13.577  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -30.289  24.407  13.194  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -29.843  23.138  13.537  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -30.671  22.302  14.282  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -29.497  25.215  12.480  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -34.569  27.526  15.732  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -34.713  24.710  12.811  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.641      3.242      5.355
+REMARK INTER + INTRA:          -6.641
+REMARK INTER:                  -6.641
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.693  24.375   9.680  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -23.438  24.411   8.185  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -22.801  23.213   7.739  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -23.424  22.057   8.125  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -24.316  21.981   9.205  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -24.642  23.221  10.001  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -26.107  23.679   9.819  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -26.648  24.007   8.773  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -26.719  23.677  11.035  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -25.882  23.228  11.996  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -26.159  23.054  13.169  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -24.660  22.971  11.429  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -24.889  20.733   9.509  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -24.554  19.606   8.764  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -23.653  19.685   7.710  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -23.083  20.916   7.393  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -25.106  18.426   9.072  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -27.647  23.966  11.194  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -23.879  22.652  11.937  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.557      3.945      5.247
+REMARK INTER + INTRA:          -6.557
+REMARK INTER:                  -6.557
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.236  20.874  14.063  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -27.364  19.884  13.844  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -28.595  20.373  14.377  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -28.934  21.634  13.967  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -28.010  22.557  13.455  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -26.557  22.172  13.322  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -26.101  22.064  11.849  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -26.549  21.312  10.996  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -25.084  22.946  11.642  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -24.836  23.668  12.756  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -24.030  24.574  12.863  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -25.664  23.229  13.758  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -28.478  23.827  13.072  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -29.823  24.154  13.223  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -30.728  23.243  13.751  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -30.279  21.979  14.128  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -30.249  25.369  12.857  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -24.594  23.043  10.793  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -25.653  23.591  14.673  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.405      3.016      4.427
+REMARK INTER + INTRA:          -6.405
+REMARK INTER:                  -6.405
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = CTRL2 Sorbinil
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.907  23.294  11.476  1.00  0.00    +0.016 C 
+ATOM      2  C   UNL     1     -26.682  22.264  12.566  1.00  0.00    +0.092 C 
+ATOM      3  O   UNL     1     -26.827  20.935  12.063  1.00  0.00    -0.492 OA
+ATOM      4  C   UNL     1     -26.088  20.666  10.943  1.00  0.00    +0.126 A 
+ATOM      5  C   UNL     1     -25.589  21.657  10.086  1.00  0.00    +0.029 A 
+ATOM      6  C   UNL     1     -25.850  23.113  10.388  1.00  0.00    +0.144 C 
+ATOM      7  C   UNL     1     -24.565  23.882  10.770  1.00  0.00    +0.249 C 
+ATOM      8  O   UNL     1     -23.823  23.648  11.714  1.00  0.00    -0.273 OA
+ATOM      9  N   UNL     1     -24.385  24.899   9.883  1.00  0.00    -0.238 N 
+ATOM     10  C   UNL     1     -25.339  24.881   8.927  1.00  0.00    +0.307 C 
+ATOM     11  O   UNL     1     -25.410  25.623   7.965  1.00  0.00    -0.252 OA
+ATOM     12  N   UNL     1     -26.218  23.865   9.203  1.00  0.00    -0.281 N 
+ATOM     13  C   UNL     1     -24.847  21.255   8.961  1.00  0.00    -0.017 A 
+ATOM     14  C   UNL     1     -24.639  19.902   8.704  1.00  0.00    +0.124 A 
+ATOM     15  C   UNL     1     -25.155  18.926   9.545  1.00  0.00    -0.023 A 
+ATOM     16  C   UNL     1     -25.886  19.310  10.667  1.00  0.00    -0.017 A 
+ATOM     17  F   UNL     1     -23.935  19.539   7.625  1.00  0.00    -0.205 F 
+ATOM     18  H   UNL     1     -23.656  25.560   9.932  1.00  0.00    +0.000 HD
+ATOM     19  H   UNL     1     -27.013  23.667   8.657  1.00  0.00    +0.000 HD
+ENDROOT
+TORSDOF 0
+ENDMDL

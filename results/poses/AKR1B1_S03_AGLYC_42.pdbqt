@@ -1,0 +1,414 @@
+MODEL 1
+REMARK VINA RESULT:    -7.406      0.000      0.000
+REMARK INTER + INTRA:          -8.557
+REMARK INTER:                  -8.272
+REMARK INTRA:                  -0.285
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.044 -11.165  17.016  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      17.078 -10.606  16.260  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      16.154 -11.442  15.380  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      14.703 -11.261  15.816  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      14.293  -9.796  15.882  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      15.276  -8.948  16.721  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      14.699  -7.536  16.843  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.762  -9.086  16.217  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      17.746  -8.206  17.031  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.843  -6.846  16.341  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.340  -7.047  14.909  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.025  -8.548  14.786  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      18.245  -6.474  13.789  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      17.482  -5.904  12.587  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      19.243  -7.532  13.298  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      19.006  -5.392  14.341  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      18.952  -5.420  15.309  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      16.469 -12.830  15.437  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      17.170 -12.975  16.091  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.282      1.692      5.293
+REMARK INTER + INTRA:          -8.418
+REMARK INTER:                  -8.136
+REMARK INTRA:                  -0.282
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.832  -6.884  13.727  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      16.668  -7.331  14.686  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      18.170  -7.455  14.456  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      18.931  -6.563  15.433  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      18.530  -6.811  16.882  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      16.999  -6.749  17.087  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      16.717  -6.867  18.586  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.228  -7.728  16.123  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      14.695  -7.699  16.353  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      14.355  -8.766  17.392  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      15.539  -9.734  17.427  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.515  -9.236  16.347  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.183 -11.240  17.342  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      16.359 -12.186  17.609  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.561 -11.579  15.980  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.197 -11.522  18.344  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      13.736 -12.346  18.121  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      18.542  -7.088  13.131  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      18.407  -6.135  13.010  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.114      1.819      5.294
+REMARK INTER + INTRA:          -8.231
+REMARK INTER:                  -7.966
+REMARK INTRA:                  -0.265
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.744  -7.777  17.929  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      16.435  -8.068  16.650  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      15.457  -7.221  15.842  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      16.155  -6.628  14.621  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      16.857  -7.686  13.780  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.793  -8.580  14.625  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.552  -9.506  13.670  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.045  -9.246  15.841  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      17.971 -10.175  16.667  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.866 -11.584  16.084  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.572 -11.622  15.268  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      15.920 -10.242  15.458  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.639 -12.830  15.539  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      15.573 -13.849  14.396  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.217 -12.357  15.876  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.139 -13.531  16.684  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.728 -14.408  16.732  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      14.911  -6.152  16.609  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      13.950  -6.125  16.487  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.112      1.846      5.312
+REMARK INTER + INTRA:          -8.228
+REMARK INTER:                  -7.926
+REMARK INTRA:                  -0.303
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.669  -6.338  12.808  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      16.906  -6.665  13.234  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      18.159  -6.018  12.653  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      18.928  -5.279  13.744  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      19.221  -6.162  14.950  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.953  -6.864  15.486  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.330  -7.605  16.772  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.207  -7.684  14.367  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      15.957  -8.423  14.911  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      16.393  -9.815  15.366  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.732 -10.098  14.680  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      18.005  -8.879  13.782  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      17.850 -11.472  13.972  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      17.920 -11.393  12.443  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.694 -12.397  14.378  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      19.067 -12.093  14.406  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      19.161 -12.956  13.973  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      17.852  -5.092  11.615  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      17.150  -4.494  11.913  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.111      2.388      3.677
+REMARK INTER + INTRA:          -8.228
+REMARK INTER:                  -7.956
+REMARK INTRA:                  -0.272
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.572 -11.980  17.310  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      15.806 -11.457  17.161  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      17.024 -12.045  17.866  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      18.052 -12.515  16.840  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      18.414 -11.427  15.838  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.166 -10.794  15.182  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      17.642  -9.824  14.097  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.145 -10.246  16.249  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      14.910  -9.573  15.595  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      15.222  -8.088  15.418  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.381  -7.770  16.365  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.669  -9.077  17.124  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.197  -6.519  17.262  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      17.163  -5.370  16.954  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.310  -6.891  18.747  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.874  -6.010  17.048  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      14.914  -5.248  16.450  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      16.682 -13.151  18.697  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      17.420 -13.779  18.718  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.765      2.443      4.161
+REMARK INTER + INTRA:          -7.842
+REMARK INTER:                  -7.556
+REMARK INTRA:                  -0.286
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.169 -12.816  15.401  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      14.888 -12.506  16.498  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      14.567 -13.094  17.868  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      15.754 -13.902  18.388  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      17.051 -13.105  18.374  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.329 -12.458  16.998  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.714 -11.808  17.050  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.127 -11.568  16.504  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      16.417 -10.885  15.142  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.054  -9.525  15.424  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.714  -9.177  16.875  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      15.823 -10.325  17.380  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.147  -7.754  17.113  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      16.476  -7.162  18.487  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.626  -7.731  16.903  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.726  -6.876  16.140  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      16.403  -5.973  16.286  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      13.426 -13.947  17.833  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      12.621 -13.408  17.802  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.736      1.342      5.141
+REMARK INTER + INTRA:          -7.808
+REMARK INTER:                  -7.528
+REMARK INTRA:                  -0.281
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.218  -7.011  13.808  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      16.833  -7.364  14.954  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      18.158  -6.744  15.385  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      17.995  -6.022  16.720  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      17.381  -6.913  17.792  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      16.074  -7.589  17.317  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      15.469  -8.338  18.506  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.272  -8.391  15.976  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      14.973  -9.104  15.517  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      14.964 -10.505  16.127  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.409 -10.816  16.525  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.237  -9.602  16.069  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.955 -12.192  16.063  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      18.421 -12.447  16.430  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.775 -12.371  14.549  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.188 -13.215  16.709  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      15.384 -13.390  16.194  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      18.650  -5.810  14.428  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      19.381  -6.210  13.933  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.727      2.489      4.044
+REMARK INTER + INTRA:          -7.799
+REMARK INTER:                  -7.524
+REMARK INTRA:                  -0.275
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.495  -6.927  17.510  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      17.509  -7.442  16.748  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      16.154  -7.828  17.331  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      15.044  -7.012  16.674  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      15.081  -7.097  15.154  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      16.479  -6.770  14.581  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      16.371  -6.743  13.055  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.608  -7.668  15.214  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      19.006  -7.371  14.613  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      19.211  -8.298  13.415  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      18.209  -9.444  13.576  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.491  -9.185  14.911  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      18.787 -10.873  13.410  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      18.198 -11.663  12.237  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      18.616 -11.685  14.703  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      20.194 -10.758  13.161  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      20.361  -9.982  12.603  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      16.094  -7.614  18.739  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      15.934  -6.674  18.915  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.639      2.118      5.915
+REMARK INTER + INTRA:          -7.701
+REMARK INTER:                  -7.437
+REMARK INTRA:                  -0.264
+REMARK UNBOUND:                -0.285
+REMARK  Name = S03_AGLYC Spiroalcohol 3 aglycone (aglycone of S03)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_3  and  O_4
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.620  -8.002  17.220  1.00  0.00    -0.096 C 
+ATOM      2  C   UNL     1      15.362  -8.790  16.417  1.00  0.00    -0.042 C 
+ATOM      3  C   UNL     1      15.889  -8.306  15.071  1.00  0.00    +0.077 C 
+ATOM      4  C   UNL     1      17.415  -8.343  15.056  1.00  0.00    -0.023 C 
+ATOM      5  C   UNL     1      17.968  -9.705  15.454  1.00  0.00    -0.047 C 
+ATOM      6  C   UNL     1      17.374 -10.214  16.786  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.096 -11.510  17.163  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      15.799 -10.241  16.765  1.00  0.00    -0.003 C 
+ATOM      9  C   UNL     1      15.199 -10.789  18.086  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      15.032 -12.301  17.935  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      15.056 -12.594  16.433  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      15.169 -11.224  15.743  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      13.916 -13.501  15.904  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      14.359 -14.918  15.521  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      13.212 -12.850  14.706  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      12.942 -13.645  16.946  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      12.087 -13.887  16.558  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+BRANCH   3  18
+ATOM     18  O   UNL     1      15.471  -6.976  14.778  1.00  0.00    -0.387 OA
+ATOM     19  H   UNL     1      15.315  -6.889  13.825  1.00  0.00    +0.000 HD
+ENDBRANCH   3  18
+TORSDOF 3
+ENDMDL

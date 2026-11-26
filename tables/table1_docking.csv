@@ -1,0 +1,55 @@
+﻿ID,Compound,Class,Plant part,Source,AKR1B1 (kcal/mol),AKR1B10 (kcal/mol),Selectivity (kcal/mol),Seed agreement,Differing positions contacted (of 4),Contacts in AKR1B1,Contacts in AKR1B10
+C02,Cyanidin,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-10.11 ± 0.01,-7.75 ± 0.03,+2.35,HIGH,4,11,8
+C07_AGLYC,Isorhamnetin (aglycone of C07),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-10.00 ± 0.01,-7.80 ± 0.04,+2.20,HIGH,3,12,8
+C17,Morin,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-10.57 ± 0.01,-8.47 ± 0.00,+2.11,HIGH,4,11,11
+C16,Luteolin,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-10.16 ± 0.01,-8.16 ± 0.01,+2.00,HIGH,4,13,9
+CTRL1,Epalrestat,PARENT_COMPOUND,,Control drug,-9.72 ± 0.01,-7.82 ± 0.03,+1.90,HIGH,2,9,8
+C15,Coumarin,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-8.60 ± 0.01,-6.71 ± 0.01,+1.89,HIGH,2,7,6
+C06_C12_AGLYC,Quercetin (aglycone of C06 & C12),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-9.99 ± 0.01,-8.15 ± 0.01,+1.84,HIGH,4,13,10
+C03,4-Hydroxybenzoic acid,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.50 ± 0.01,-5.76 ± 0.01,+1.74,HIGH,3,8,6
+C18,Apigenin,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-10.17 ± 0.00,-8.59 ± 0.02,+1.58,HIGH,4,12,10
+C09,1-Caffeoylquinic acid,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-9.28 ± 0.01,-7.78 ± 0.05,+1.51,HIGH,3,12,8
+C10_AGLYC,6-Hydroxykaempferol (aglycone of C10),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-9.51 ± 0.00,-8.00 ± 0.01,+1.51,HIGH,3,11,8
+C19,Piperine,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-9.88 ± 0.01,-8.41 ± 0.01,+1.47,HIGH,2,8,7
+D04,beta-Sitosterol,PARENT_COMPOUND,aerial,Dilshad 2015 NPR,-10.30 ± 0.06,-9.11 ± 0.08,+1.20,HIGH,2,11,8
+C13,2-(Hydroxymethyl)benzoic acid,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.31 ± 0.01,-6.32 ± 0.00,+0.99,HIGH,3,8,8
+J08,Vanillic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-6.80 ± 0.00,-5.93 ± 0.00,+0.87,HIGH,2,7,6
+CTRL2,Sorbinil,PARENT_COMPOUND,,Control drug,-9.38 ± 0.01,-8.61 ± 0.01,+0.78,HIGH,2,7,6
+J07_AGLYC,Trachelogenin (aglycone of J07),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-9.27 ± 0.02,-8.52 ± 0.02,+0.75,HIGH,1,11,12
+S03,Spiroalcohol 3,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.32 ± 0.02,-7.57 ± 0.00,+0.75,HIGH,0,7,8
+S04,Spiro[4.4]nonane sesquiterpene glycoside (4),PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.71 ± 0.03,-8.01 ± 0.01,+0.70,HIGH,1,8,8
+C08,"1,3,5-Trihydroxybenzene (phloroglucinol)",PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-6.03 ± 0.00,-5.34 ± 0.02,+0.69,HIGH,4,9,7
+C20,Dodecanedioic acid,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.12 ± 0.03,-6.54 ± 0.05,+0.58,HIGH,3,12,10
+C05_AGLYC,Harpagide aglycone (aglycone of C05),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-6.18 ± 0.00,-5.71 ± 0.01,+0.47,HIGH,0,7,8
+D05,beta-Sitosterol 3-O-beta-D-glucopyranoside,PARENT_COMPOUND,aerial,Dilshad 2015 NPR,-9.84 ± 0.02,-9.41 ± 0.03,+0.44,HIGH,4,16,11
+C11,Ferulic acid,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.34 ± 0.03,-6.93 ± 0.01,+0.40,HIGH,2,7,7
+C09_HYD1,Caffeic acid (hydrolysis product of C09),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-7.37 ± 0.03,-6.99 ± 0.02,+0.38,HIGH,4,11,8
+J09,4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-7.88 ± 0.85,-7.54 ± 0.01,+0.34,LOW - seeds disagree,4,12,13
+C09_HYD2,D-Quinic acid (hydrolysis product of C09),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-5.81 ± 0.01,-5.48 ± 0.01,+0.32,HIGH,0,6,8
+J11,(10E12Z)-9-hydroxyoctadeca-10 12-dienoic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-7.36 ± 0.14,-7.05 ± 0.04,+0.31,HIGH,2,12,11
+J13,(9E11E)-13-oxooctadeca-9 11-dienoic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-7.63 ± 0.17,-7.32 ± 0.08,+0.31,HIGH,2,12,12
+C10,6-Hydroxykaempferol 7-glucoside,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-8.61 ± 0.02,-8.35 ± 0.01,+0.26,HIGH,2,9,8
+J12,(9Z11E)-13-oxooctadeca-9 11-dienoic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-7.50 ± 0.09,-7.25 ± 0.29,+0.24,MEDIUM,2,11,9
+J14,Linoleic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-7.33 ± 0.18,-7.10 ± 0.19,+0.23,HIGH,2,10,10
+J10,Azelaic acid,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-6.78 ± 0.03,-6.57 ± 0.03,+0.21,HIGH,2,11,10
+S06,Spiroketone 6,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.18 ± 0.02,-8.07 ± 0.01,+0.11,HIGH,0,7,11
+C01_AGLYC,Shanzhiside methyl ester aglycone (aglycone of C01),MISSING_AGLYCONE,root,Baban 2024 Plants 13:42,-6.55 ± 0.01,-6.45 ± 0.01,+0.10,HIGH,1,5,7
+S05,Hydroperoxy spirane 5,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.37 ± 0.01,-8.29 ± 0.01,+0.08,HIGH,0,7,11
+C12,Quercetin-3-O-glucoside-6''-acetate,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-8.00 ± 0.02,-7.93 ± 0.00,+0.07,HIGH,1,8,11
+D06,Luteolin 7-O-beta-D-glucopyranoside,PARENT_COMPOUND,aerial,Dilshad 2015 NPR,-8.81 ± 0.14,-8.77 ± 0.01,+0.04,HIGH,0,8,14
+C14,Syringaldehyde,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-5.52 ± 0.01,-5.56 ± 0.01,-0.04,HIGH,1,6,8
+S05_AGLYC,Hydroperoxy spirane 5 aglycone (aglycone of S05),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-7.54 ± 0.05,-7.60 ± 0.01,-0.05,HIGH,0,7,7
+C05,Harpagide,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-6.58 ± 0.00,-6.68 ± 0.01,-0.10,HIGH,0,6,9
+C06,"Quercetin 3,4'-di-O-glucoside",PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.95 ± 0.02,-8.16 ± 0.01,-0.22,HIGH,2,12,11
+S04_AGLYC,Spiro[4.4]nonane 4 aglycone (aglycone of S04),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-7.87 ± 0.00,-8.10 ± 0.02,-0.23,HIGH,1,6,8
+C01,Shanzhiside methyl ester,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.09 ± 0.01,-7.35 ± 0.03,-0.26,HIGH,0,8,8
+C07,Isorhamnetin 3-O-glucoside,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-7.50 ± 0.01,-7.76 ± 0.00,-0.26,HIGH,2,10,10
+CTRL3,Tolrestat,PARENT_COMPOUND,,Control drug,-8.51 ± 0.21,-8.78 ± 0.01,-0.27,MEDIUM,3,12,12
+C04,Syringic acid,PARENT_COMPOUND,root,Baban 2024 Plants 13:42,-5.65 ± 0.09,-5.94 ± 0.00,-0.29,HIGH,1,5,7
+J07,Tracheloside,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.32 ± 0.05,-8.69 ± 0.01,-0.37,HIGH,0,13,11
+S01,Hinesol beta-D-fucopyranoside (spirane 1),PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.73 ± 0.09,-9.15 ± 0.00,-0.41,HIGH,0,6,9
+S02,Spiroketone 2,PARENT_COMPOUND,aerial/whole,Johansen 2011 JNP 74:2454,-8.45 ± 0.00,-9.06 ± 0.01,-0.60,HIGH,0,8,10
+S01_AGLYC,Hinesol (aglycone of S01),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-7.65 ± 0.01,-8.32 ± 0.01,-0.68,HIGH,2,9,7
+S06_AGLYC,Spiroketone 6 aglycone (aglycone of S06),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-7.89 ± 0.01,-8.59 ± 0.01,-0.70,HIGH,1,7,8
+S03_AGLYC,Spiroalcohol 3 aglycone (aglycone of S03),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-7.41 ± 0.00,-8.15 ± 0.01,-0.74,HIGH,1,8,8
+S02_AGLYC,Spiroketone 2 aglycone (aglycone of S02),MISSING_AGLYCONE,aerial/whole,Johansen 2011 JNP 74:2454,-7.73 ± 0.01,-8.59 ± 0.00,-0.86,HIGH,0,6,7

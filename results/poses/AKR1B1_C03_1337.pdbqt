@@ -1,0 +1,288 @@
+MODEL 1
+REMARK VINA RESULT:    -7.504      0.000      0.000
+REMARK INTER + INTRA:          -8.198
+REMARK INTER:                  -8.162
+REMARK INTRA:                  -0.035
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.244  -5.770  12.131  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      14.922  -5.772  11.661  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      14.552  -4.944  10.599  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      15.505  -4.118  10.013  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      16.819  -4.105  10.469  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      17.192  -4.933  11.531  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      15.677  -6.641  14.248  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      16.588  -6.668  13.260  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      17.578  -7.374  13.332  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      15.188  -3.293   8.975  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      15.475  -3.500   8.108  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.431      0.194      1.543
+REMARK INTER + INTRA:          -8.118
+REMARK INTER:                  -8.083
+REMARK INTRA:                  -0.035
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.309  -5.753  12.186  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      17.214  -4.900  11.539  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      16.796  -4.118  10.461  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      15.474  -4.192  10.035  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      14.565  -5.034  10.667  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      14.980  -5.818  11.746  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      15.912  -6.643  14.333  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      16.800  -6.564  13.327  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      17.882  -7.118  13.393  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      15.023  -3.447   8.986  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      15.614  -2.892   8.517  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.738      1.243      4.020
+REMARK INTER + INTRA:          -7.364
+REMARK INTER:                  -7.323
+REMARK INTRA:                  -0.041
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.054  -4.729  10.954  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      15.582  -5.748  11.795  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      16.438  -6.350  12.720  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      17.762  -5.929  12.800  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      18.243  -4.921  11.972  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      17.389  -4.317  11.046  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      13.828  -4.465  10.222  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      15.107  -4.120   9.989  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      15.405  -3.381   9.069  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      18.633  -6.489  13.687  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      18.342  -6.716  14.549  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.683      1.212      4.279
+REMARK INTER + INTRA:          -7.304
+REMARK INTER:                  -7.265
+REMARK INTRA:                  -0.039
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.021  -4.804  11.030  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      17.357  -4.382  11.098  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      18.232  -4.960  12.020  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      17.767  -5.958  12.870  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      16.445  -6.387  12.814  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      15.567  -5.811  11.892  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      13.834  -4.462  10.220  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      15.130  -4.160  10.034  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      15.487  -3.429   9.128  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      18.586  -6.550  13.785  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      19.476  -6.269  13.867  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.132      1.412      4.486
+REMARK INTER + INTRA:          -6.705
+REMARK INTER:                  -6.664
+REMARK INTRA:                  -0.042
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.349  -5.251  11.707  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      17.708  -4.949  11.877  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      18.443  -5.559  12.895  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      17.814  -6.470  13.739  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      16.468  -6.778  13.583  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      15.730  -6.169  12.564  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      16.414  -3.865   9.801  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      15.611  -4.577  10.610  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      14.410  -4.633  10.422  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      18.493  -7.089  14.747  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      18.030  -7.608  15.373  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.112      1.430      4.153
+REMARK INTER + INTRA:          -6.683
+REMARK INTER:                  -6.641
+REMARK INTRA:                  -0.042
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.477  -5.263  11.729  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      15.814  -6.200  12.535  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      16.487  -6.827  13.585  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      17.821  -6.513  13.826  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      18.491  -5.587  13.035  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      17.821  -4.958  11.983  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      14.418  -4.956  10.623  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      15.720  -4.623  10.626  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      16.182  -3.870   9.788  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      18.516  -7.101  14.840  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      18.776  -7.999  14.771  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.982      1.362      1.825
+REMARK INTER + INTRA:          -6.542
+REMARK INTER:                  -6.513
+REMARK INTRA:                  -0.029
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.365  -6.200  13.162  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      16.027  -6.417  12.804  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      15.472  -5.743  11.713  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      16.259  -4.856  10.986  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      17.587  -4.631  11.330  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      18.145  -5.304  12.420  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      18.272  -8.198  14.024  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      17.909  -6.940  14.327  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      18.034  -6.499  15.455  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      15.759  -4.177   9.915  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      14.872  -4.313   9.647  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.972      1.252      2.170
+REMARK INTER + INTRA:          -6.531
+REMARK INTER:                  -6.503
+REMARK INTRA:                  -0.028
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.912  -6.283  13.252  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      17.989  -5.511  12.791  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      17.859  -4.741  11.633  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      16.652  -4.747  10.942  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      15.576  -5.507  11.386  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      15.703  -6.278  12.544  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      16.852  -6.382  15.607  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      17.098  -7.083  14.486  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      17.436  -8.252  14.533  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      16.481  -4.010   9.807  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      16.447  -4.436   8.973  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.623      5.066      7.446
+REMARK INTER + INTRA:          -6.151
+REMARK INTER:                  -6.115
+REMARK INTRA:                  -0.036
+REMARK UNBOUND:                -0.035
+REMARK  Name = C03 4-Hydroxybenzoic acid
+REMARK  2 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.158  -8.323  16.496  1.00  0.00    +0.059 A 
+ATOM      2  C   UNL     1      15.195  -8.680  17.852  1.00  0.00    -0.044 A 
+ATOM      3  C   UNL     1      14.897  -9.987  18.243  1.00  0.00    -0.019 A 
+ATOM      4  C   UNL     1      14.564 -10.931  17.276  1.00  0.00    +0.117 A 
+ATOM      5  C   UNL     1      14.524 -10.590  15.929  1.00  0.00    -0.019 A 
+ATOM      6  C   UNL     1      14.821  -9.283  15.534  1.00  0.00    -0.044 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  O   UNL     1      14.965  -6.024  16.985  1.00  0.00    -0.477 OA
+ATOM      8  C   UNL     1      15.483  -6.923  16.130  1.00  0.00    +0.337 C 
+ATOM      9  O   UNL     1      16.143  -6.573  15.169  1.00  0.00    -0.245 OA
+ENDBRANCH   1   8
+BRANCH   4  10
+ATOM     10  O   UNL     1      14.267 -12.218  17.613  1.00  0.00    -0.507 OA
+ATOM     11  H   UNL     1      14.546 -12.923  17.064  1.00  0.00    +0.000 HD
+ENDBRANCH   4  10
+TORSDOF 2
+ENDMDL

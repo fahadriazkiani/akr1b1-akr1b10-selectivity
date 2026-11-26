@@ -1,0 +1,7 @@
+AutoDock Vina   v1.2.7
+RDKit           2026.09.2
+Open Babel      3.2.1
+UCSF ChimeraX   1.12 (2026-06-12)
+Python          3.11
+conda channel   conda-forge (strict priority)
+

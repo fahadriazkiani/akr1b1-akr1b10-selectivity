@@ -1,0 +1,603 @@
+MODEL 1
+REMARK VINA RESULT:    -9.145      0.000      0.000
+REMARK INTER + INTRA:         -12.237
+REMARK INTER:                 -11.551
+REMARK INTRA:                  -0.686
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.817  22.646  13.302  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -27.203  23.293  13.125  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -25.054  23.374  14.421  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -27.014  25.027   8.817  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -25.708  24.332   8.518  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -25.231  24.349   7.258  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -23.952  23.713   6.811  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -23.077  23.242   7.966  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -23.898  22.607   9.105  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -24.511  21.279   8.627  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -24.960  23.632   9.666  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -24.258  24.677  10.569  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -24.059  23.997  11.928  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -25.021  22.789  11.968  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -25.896  22.982  10.716  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -25.906  21.236  13.558  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -26.468  20.783  14.786  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -25.662  19.824  15.460  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -25.996  18.445  15.258  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -24.721  17.641  15.490  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -26.623  18.147  13.890  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -27.908  18.970  13.694  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -27.905  20.284  14.494  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -25.695  18.400  12.829  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -26.181  18.603  12.015  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -28.096  19.194  12.285  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -27.752  18.434  11.789  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -28.635  20.063  15.717  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -29.530  19.754  15.508  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -9.094      0.813      1.513
+REMARK INTER + INTRA:         -12.172
+REMARK INTER:                 -11.275
+REMARK INTRA:                  -0.897
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.285  22.746  13.292  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -27.673  23.285  12.898  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -25.648  23.687  14.328  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -26.770  25.077   8.649  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -25.570  24.177   8.477  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -25.007  24.064   7.257  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -23.813  23.222   6.935  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -23.108  22.674   8.170  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -24.097  22.225   9.261  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -24.873  20.986   8.781  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -25.025  23.425   9.702  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -24.236  24.390  10.622  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -24.244  23.750  12.015  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -25.382  22.706  12.019  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -26.124  22.973  10.697  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -26.345  21.396  13.775  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -27.608  20.745  13.872  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -27.983  20.430  15.208  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -27.708  19.097  15.657  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -27.569  19.159  17.175  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -26.483  18.453  14.993  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -26.662  18.401  13.466  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -27.581  19.514  12.934  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -25.281  19.150  15.339  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -24.726  18.582  15.895  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -25.359  18.435  12.854  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -25.140  17.553  12.513  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -28.901  18.959  12.767  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -29.337  19.381  12.011  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.917      0.853      2.254
+REMARK INTER + INTRA:         -11.949
+REMARK INTER:                 -11.214
+REMARK INTRA:                  -0.735
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.236  22.801  13.327  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -27.638  23.321  12.955  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -25.589  23.762  14.337  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -26.771  25.164   8.706  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -25.590  24.245   8.507  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -25.054  24.128   7.276  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -23.882  23.267   6.925  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -23.162  22.701   8.144  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -24.138  22.263   9.252  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -24.945  21.040   8.781  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -25.035  23.476   9.717  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -24.212  24.422  10.626  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -24.204  23.775  12.016  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -25.360  22.752  12.037  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -26.122  23.039  10.731  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -26.274  21.457  13.830  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -26.645  20.394  12.957  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -28.043  20.131  12.946  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -28.506  19.069  13.789  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -29.964  19.369  14.123  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -27.659  18.858  15.051  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -26.199  18.551  14.677  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -25.789  19.157  13.324  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -27.731  19.995  15.919  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -26.964  20.568  15.764  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -25.349  18.998  15.750  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -24.421  18.855  15.507  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -25.907  18.129  12.321  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -25.032  17.937  11.949  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -8.738      3.341      6.537
+REMARK INTER + INTRA:         -11.722
+REMARK INTER:                 -10.971
+REMARK INTRA:                  -0.751
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.933  21.727   8.071  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -22.509  21.826   8.651  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -24.113  22.794   6.980  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -23.451  24.236  12.620  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -24.841  23.650  12.678  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -25.551  23.762  13.817  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -26.938  23.241  14.022  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -27.606  22.775  12.734  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -26.631  22.029  11.803  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -26.229  20.687  12.439  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -25.402  22.949  11.429  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -25.830  23.994  10.370  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -25.813  23.264   9.022  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -24.959  21.992   9.216  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -24.333  22.184  10.609  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -24.225  20.412   7.575  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -23.158  19.496   7.352  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -23.206  18.868   6.076  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -23.806  17.567   6.020  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -24.329  17.380   4.599  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -24.900  17.337   7.070  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -24.336  17.528   8.489  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -23.138  18.493   8.531  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -26.019  18.204   6.850  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -26.771  17.685   6.525  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -25.406  17.955   9.352  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -25.456  18.924   9.348  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -21.932  17.705   8.522  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -21.313  18.068   7.869  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.510      3.270      5.902
+REMARK INTER + INTRA:         -10.171
+REMARK INTER:                  -9.279
+REMARK INTRA:                  -0.892
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.177  21.379   8.240  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -22.748  21.338   8.813  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -24.246  22.431   7.121  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -23.451  24.134  12.611  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -24.875  23.645  12.725  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -25.556  23.876  13.865  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -26.970  23.461  14.122  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -27.690  22.960  12.876  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -26.782  22.094  11.982  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -26.457  20.771  12.697  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -25.503  22.905  11.532  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -25.881  23.908  10.414  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -25.936  23.094   9.116  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -25.163  21.783   9.379  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -24.501  22.021  10.748  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -24.613  20.092   7.778  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -25.208  19.184   8.700  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -24.261  18.422   9.439  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -23.967  17.108   8.947  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -22.564  16.755   9.431  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -24.103  16.964   7.425  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -25.530  17.321   6.974  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -26.225  18.315   7.921  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -23.139  17.774   6.741  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -23.460  17.973   5.848  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -25.472  17.811   5.622  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -26.372  17.890   5.269  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -27.061  17.561   8.821  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -27.626  16.960   8.312  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.458      1.256      2.109
+REMARK INTER + INTRA:         -10.106
+REMARK INTER:                  -9.225
+REMARK INTRA:                  -0.881
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -27.465  22.499  13.118  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -28.789  23.283  13.210  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -26.458  23.084  14.122  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -23.150  24.842  11.353  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -23.871  24.419  10.096  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -23.381  24.804   8.901  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -23.977  24.456   7.573  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -25.071  23.399   7.660  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -25.981  23.595   8.888  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -26.813  24.878   8.720  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -25.136  23.554  10.221  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -24.759  22.091  10.562  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -26.000  21.476  11.220  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -26.892  22.651  11.675  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -25.999  23.887  11.465  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -27.654  21.091  13.322  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -27.277  20.509  14.566  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -26.110  19.699  14.484  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -26.315  18.288  14.339  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -25.076  17.728  13.646  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -27.605  17.915  13.597  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -28.832  18.489  14.326  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -28.508  19.759  15.132  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -27.569  18.364  12.237  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -27.097  17.714  11.694  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -29.874  18.713  13.359  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -30.229  19.610  13.468  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -28.295  19.373  16.504  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -27.457  19.746  16.819  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.271      5.128      8.386
+REMARK INTER + INTRA:          -9.869
+REMARK INTER:                  -9.091
+REMARK INTRA:                  -0.778
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.046  18.576   7.995  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -23.013  17.662   8.681  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -23.524  20.022   7.993  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -24.981  17.700  13.053  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -26.358  17.760  12.437  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -27.429  17.473  13.203  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -28.851  17.498  12.738  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -29.026  18.128  11.361  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -27.902  17.730  10.386  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -28.011  16.233  10.050  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -26.492  18.154  10.957  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -26.290  19.679  10.784  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -25.866  19.888   9.325  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -25.380  18.519   8.802  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -25.329  17.644  10.067  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -24.367  18.130   6.669  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -25.347  17.112   6.493  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -24.954  15.848   7.015  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -24.391  14.914   6.084  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -23.492  13.977   6.885  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -23.644  15.568   4.915  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -24.582  16.499   4.128  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -25.721  17.068   4.991  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -22.490  16.283   5.373  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -21.743  16.104   4.780  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -23.791  17.538   3.522  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -23.851  18.345   4.059  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -26.893  16.258   4.771  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -26.632  15.414   4.373  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.079      2.798      7.099
+REMARK INTER + INTRA:          -9.627
+REMARK INTER:                  -8.616
+REMARK INTRA:                  -1.011
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.843  20.112   9.356  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -27.174  19.534   8.838  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -24.673  19.389   8.670  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -29.476  18.734  12.838  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -28.256  19.012  13.682  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -28.369  18.985  15.024  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -27.251  19.231  15.988  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -25.880  19.274  15.325  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -25.905  20.006  13.970  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -26.182  21.503  14.192  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -26.921  19.311  12.979  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -26.301  18.007  12.419  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -25.354  18.437  11.293  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -25.757  19.873  10.895  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -27.075  20.104  11.656  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -25.763  21.534   9.173  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -24.491  22.140   8.963  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -23.863  22.572  10.165  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -24.020  23.953  10.514  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -23.870  24.047  12.029  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -25.335  24.576  10.027  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -25.449  24.468   8.497  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -24.671  23.272   7.922  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -26.464  23.965  10.663  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -26.971  23.462  10.007  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -26.845  24.426   8.145  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -27.372  24.785   8.876  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -23.396  23.754   7.454  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -23.479  24.683   7.188  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.060      5.589      8.865
+REMARK INTER + INTRA:          -9.603
+REMARK INTER:                  -8.819
+REMARK INTRA:                  -0.784
+REMARK UNBOUND:                -0.686
+REMARK  Name = S01 Hinesol beta-D-fucopyranoside (spirane 1)
+REMARK  11 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK    7  A    between atoms: O_15  and  C_16
+REMARK    8  A    between atoms: C_18  and  C_19
+REMARK    9  A    between atoms: C_20  and  O_21
+REMARK   10  A    between atoms: C_22  and  O_23
+REMARK   11  A    between atoms: C_24  and  O_25
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -27.053  17.026   7.129  1.00  0.00    +0.070 C 
+ATOM      2  C   UNL     1     -28.013  17.732   6.153  1.00  0.00    -0.036 C 
+ATOM      3  C   UNL     1     -27.610  15.637   7.477  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  14
+ATOM      4  C   UNL     1     -24.398  16.241  11.551  1.00  0.00    -0.043 C 
+ATOM      5  C   UNL     1     -25.223  17.472  11.840  1.00  0.00    -0.070 C 
+ATOM      6  C   UNL     1     -25.214  17.987  13.085  1.00  0.00    -0.084 C 
+ATOM      7  C   UNL     1     -25.971  19.203  13.519  1.00  0.00    -0.034 C 
+ATOM      8  C   UNL     1     -26.576  19.984  12.359  1.00  0.00    -0.046 C 
+ATOM      9  C   UNL     1     -27.156  19.063  11.269  1.00  0.00    -0.034 C 
+ATOM     10  C   UNL     1     -28.390  18.324  11.814  1.00  0.00    -0.062 C 
+ATOM     11  C   UNL     1     -26.040  18.102  10.699  1.00  0.00    -0.006 C 
+ATOM     12  C   UNL     1     -25.111  18.884   9.738  1.00  0.00    -0.043 C 
+ATOM     13  C   UNL     1     -25.856  18.964   8.400  1.00  0.00    -0.047 C 
+ATOM     14  C   UNL     1     -26.951  17.875   8.434  1.00  0.00    -0.011 C 
+ATOM     15  C   UNL     1     -26.619  17.067   9.701  1.00  0.00    -0.038 C 
+ENDBRANCH   1  14
+BRANCH   1  16
+ATOM     16  O   UNL     1     -25.718  16.942   6.608  1.00  0.00    -0.342 OA
+BRANCH  16  17
+ATOM     17  C   UNL     1     -25.521  16.865   5.199  1.00  0.00    +0.188 C 
+ATOM     18  O   UNL     1     -25.874  15.603   4.645  1.00  0.00    -0.343 OA
+ATOM     19  C   UNL     1     -24.807  14.666   4.444  1.00  0.00    +0.087 C 
+ATOM     20  C   UNL     1     -25.427  13.273   4.483  1.00  0.00    -0.036 C 
+ATOM     21  C   UNL     1     -23.652  14.809   5.444  1.00  0.00    +0.109 C 
+ATOM     22  C   UNL     1     -23.049  16.223   5.373  1.00  0.00    +0.114 C 
+ATOM     23  C   UNL     1     -24.060  17.282   4.900  1.00  0.00    +0.134 C 
+BRANCH  21  24
+ATOM     24  O   UNL     1     -24.081  14.509   6.777  1.00  0.00    -0.387 OA
+ATOM     25  H   UNL     1     -23.656  15.120   7.399  1.00  0.00    +0.000 HD
+ENDBRANCH  21  24
+BRANCH  22  26
+ATOM     26  O   UNL     1     -22.488  16.545   6.659  1.00  0.00    -0.386 OA
+ATOM     27  H   UNL     1     -22.930  17.333   7.015  1.00  0.00    +0.000 HD
+ENDBRANCH  22  26
+BRANCH  23  28
+ATOM     28  O   UNL     1     -23.859  17.491   3.489  1.00  0.00    -0.384 OA
+ATOM     29  H   UNL     1     -23.016  17.949   3.347  1.00  0.00    +0.000 HD
+ENDBRANCH  23  28
+ENDBRANCH  16  17
+ENDBRANCH   1  16
+TORSDOF 6
+ENDMDL

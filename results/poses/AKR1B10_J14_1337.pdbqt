@@ -1,0 +1,702 @@
+MODEL 1
+REMARK VINA RESULT:    -6.908      0.000      0.000
+REMARK INTER + INTRA:         -15.138
+REMARK INTER:                 -12.562
+REMARK INTRA:                  -2.576
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.081  24.381  10.924  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -23.480  25.214  11.790  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -24.260  22.894  11.041  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -24.995  21.906   8.800  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -25.249  22.395  10.026  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -23.650  21.695   8.165  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.129  22.985   7.530  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -24.244  23.724   6.784  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -25.936  25.313   7.846  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -24.516  25.126   7.334  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -22.845  24.867  13.107  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -23.432  25.711  14.241  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -24.262  24.853  15.199  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -24.085  23.361  14.903  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -25.407  22.656  14.578  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -26.498  23.573  14.008  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -27.427  22.939  12.975  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -28.838  22.776  13.473  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -28.963  21.712  14.291  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -29.808  23.458  13.193  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.862      2.953      6.615
+REMARK INTER + INTRA:         -15.054
+REMARK INTER:                 -12.698
+REMARK INTRA:                  -2.355
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.747  23.686  10.417  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -26.344  24.336   9.404  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -24.288  23.661  10.769  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -23.363  25.237  12.558  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -23.853  24.984  11.333  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -23.084  24.243  13.650  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -24.245  24.173  14.644  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -25.204  23.031  14.296  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -27.530  22.400  13.455  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -26.618  23.508  13.959  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -25.699  25.217   8.372  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -25.388  24.434   7.094  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -23.929  24.619   6.670  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -23.001  23.686   7.454  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -23.310  22.203   7.221  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -23.199  21.321   8.472  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -24.407  20.437   8.773  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -24.300  19.066   8.161  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -23.078  18.527   8.343  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -25.154  18.464   7.534  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.806      2.888      6.507
+REMARK INTER + INTRA:         -14.951
+REMARK INTER:                 -13.044
+REMARK INTRA:                  -1.907
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.143  22.185  10.348  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -26.164  23.232   9.505  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -25.543  22.116  11.722  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -26.038  23.314  13.927  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -26.394  22.857  12.714  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -24.680  23.238  14.565  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.903  24.541  14.369  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -23.093  24.511  13.070  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -22.671  26.932  13.761  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -22.300  25.796  12.820  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -25.602  24.606   9.733  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -25.624  25.431   8.444  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -25.353  24.554   7.219  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -23.883  24.632   6.796  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -23.014  23.555   7.456  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -23.495  22.115   7.229  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -23.230  21.137   8.372  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -23.711  19.742   8.075  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -24.336  19.189   9.133  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -23.562  19.109   7.045  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.767      2.793      5.394
+REMARK INTER + INTRA:         -14.881
+REMARK INTER:                 -12.629
+REMARK INTRA:                  -2.252
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.528  22.759   6.871  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -24.189  23.888   6.562  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -23.096  22.282   8.227  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -24.548  20.256   8.800  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -23.396  20.819   8.398  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -25.837  20.955   9.130  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -26.706  20.104  10.058  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -25.878  19.509  11.200  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -26.942  21.431  12.499  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -26.233  20.087  12.571  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -24.675  24.954   7.502  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -26.046  24.594   8.080  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -26.049  24.694   9.607  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -24.624  24.782  10.160  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -24.324  23.708  11.211  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -23.880  24.253  12.576  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -23.091  25.560  12.547  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -23.086  26.274  13.871  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -23.601  25.512  14.857  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -22.713  27.411  14.101  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.760      2.031      4.494
+REMARK INTER + INTRA:         -14.868
+REMARK INTER:                 -12.544
+REMARK INTRA:                  -2.324
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.136  25.341   7.984  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -26.587  24.865   9.157  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -25.289  24.637   6.963  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -23.006  23.621   7.508  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -23.840  24.665   7.362  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -23.310  22.171   7.256  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.222  21.355   8.548  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -24.526  20.597   8.812  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -23.041  18.615   8.194  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -24.355  19.077   8.806  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -26.366  23.497   9.738  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -25.895  23.585  11.191  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -24.391  23.324  11.305  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -23.587  24.610  11.092  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -23.484  25.465  12.360  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -22.964  24.719  13.596  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -23.911  24.672  14.793  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -24.133  23.278  15.314  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -25.121  22.644  14.650  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -23.559  22.729  16.238  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.725      2.806      6.346
+REMARK INTER + INTRA:         -14.804
+REMARK INTER:                 -12.218
+REMARK INTRA:                  -2.586
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -22.907  25.266  12.295  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -23.420  24.809  11.140  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -23.579  25.357  13.635  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -24.548  23.210  14.630  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -23.526  24.036  14.348  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -25.991  23.386  14.253  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -26.666  22.037  13.999  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -28.071  22.222  13.418  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -29.854  24.039  13.232  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -28.389  23.672  13.049  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -24.796  24.257  10.902  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -24.781  22.727  10.886  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -25.948  22.168  10.068  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -25.460  21.164   9.020  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -23.950  21.248   8.771  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -23.552  21.981   7.483  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -22.875  23.337   7.670  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -23.775  24.496   7.338  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -24.983  24.086   6.901  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -23.509  25.683   7.397  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.704      2.004      3.394
+REMARK INTER + INTRA:         -14.766
+REMARK INTER:                 -12.631
+REMARK INTRA:                  -2.136
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.970  20.686  10.487  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -26.015  21.753  11.303  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -25.570  20.643   9.041  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -23.225  21.015   8.090  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -24.096  20.391   8.902  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -23.510  22.156   7.156  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.180  23.501   7.808  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -23.775  24.664   7.010  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -26.110  24.774   8.037  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -25.283  24.534   6.782  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -25.661  23.176  10.974  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -24.192  23.465  11.289  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -23.890  24.963  11.204  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -23.039  25.426  12.390  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -22.931  24.369  13.495  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -23.947  24.529  14.636  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -25.079  23.504  14.667  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -24.770  22.313  15.534  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -23.644  22.491  16.252  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -25.392  21.268  15.608  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.667      2.727      6.202
+REMARK INTER + INTRA:         -14.700
+REMARK INTER:                 -12.844
+REMARK INTRA:                  -1.856
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.385  24.507   8.195  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -25.401  24.628   7.289  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -26.334  24.811   9.664  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -24.719  23.549  11.194  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -25.826  23.625  10.436  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -23.744  24.652  11.496  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.085  24.450  12.862  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -23.501  25.548  13.844  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -21.251  26.723  13.572  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -22.764  26.871  13.622  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -23.997  25.114   7.518  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -23.060  23.951   7.852  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -23.592  22.630   7.289  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -23.372  21.479   8.275  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -23.041  20.153   7.580  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -23.650  18.911   8.247  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -24.862  19.162   9.141  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -26.171  18.978   8.421  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -27.202  19.512   9.106  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -26.364  18.400   7.366  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.666      0.880      2.447
+REMARK INTER + INTRA:         -14.698
+REMARK INTER:                 -12.292
+REMARK INTRA:                  -2.405
+REMARK UNBOUND:                -2.576
+REMARK  Name = J14 Linoleic acid
+REMARK  15 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_4
+REMARK    4  A    between atoms: C_4  and  C_5
+REMARK    5  A    between atoms: C_5  and  C_6
+REMARK    6  A    between atoms: C_7  and  C_8
+REMARK    7  A    between atoms: C_8  and  C_9
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK    9  A    between atoms: C_11  and  C_12
+REMARK   10  A    between atoms: C_12  and  C_13
+REMARK   11  A    between atoms: C_13  and  C_14
+REMARK   12  A    between atoms: C_14  and  C_15
+REMARK   13  A    between atoms: C_15  and  C_16
+REMARK   14  A    between atoms: C_16  and  C_17
+REMARK   15  A    between atoms: C_17  and  C_18
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.879  23.756  10.109  1.00  0.00    -0.084 C 
+ATOM      2  C   UNL     1     -24.833  23.673  10.949  1.00  0.00    -0.088 C 
+ENDROOT
+BRANCH   1   3
+ATOM      3  C   UNL     1     -26.302  24.928   9.271  1.00  0.00    -0.017 C 
+BRANCH   3   5
+ATOM      4  C   UNL     1     -25.100  24.656   7.030  1.00  0.00    -0.088 C 
+ATOM      5  C   UNL     1     -26.195  24.603   7.808  1.00  0.00    -0.084 C 
+BRANCH   4   6
+ATOM      6  C   UNL     1     -23.701  25.005   7.451  1.00  0.00    -0.035 C 
+BRANCH   6   7
+ATOM      7  C   UNL     1     -22.818  23.758   7.525  1.00  0.00    -0.050 C 
+BRANCH   7   8
+ATOM      8  C   UNL     1     -23.632  22.488   7.263  1.00  0.00    -0.053 C 
+BRANCH   8  10
+ATOM      9  C   UNL     1     -24.647  20.632   8.692  1.00  0.00    -0.065 C 
+ATOM     10  C   UNL     1     -23.386  21.386   8.296  1.00  0.00    -0.056 C 
+ENDBRANCH   8  10
+ENDBRANCH   7   8
+ENDBRANCH   6   7
+ENDBRANCH   4   6
+ENDBRANCH   3   5
+ENDBRANCH   1   3
+BRANCH   2  11
+ATOM     11  C   UNL     1     -23.811  24.732  11.250  1.00  0.00    -0.035 C 
+BRANCH  11  12
+ATOM     12  C   UNL     1     -23.047  24.409  12.537  1.00  0.00    -0.050 C 
+BRANCH  12  13
+ATOM     13  C   UNL     1     -23.686  25.094  13.748  1.00  0.00    -0.053 C 
+BRANCH  13  14
+ATOM     14  C   UNL     1     -23.862  24.114  14.911  1.00  0.00    -0.053 C 
+BRANCH  14  15
+ATOM     15  C   UNL     1     -24.899  23.023  14.620  1.00  0.00    -0.053 C 
+BRANCH  15  16
+ATOM     16  C   UNL     1     -26.278  23.547  14.194  1.00  0.00    -0.043 C 
+BRANCH  16  17
+ATOM     17  C   UNL     1     -27.134  22.582  13.377  1.00  0.00    +0.045 C 
+BRANCH  17  18
+ATOM     18  C   UNL     1     -28.607  22.869  13.481  1.00  0.00    +0.305 C 
+ATOM     19  O   UNL     1     -28.930  24.056  12.929  1.00  0.00    -0.481 OA
+ATOM     20  O   UNL     1     -29.462  22.183  14.014  1.00  0.00    -0.251 OA
+ENDBRANCH  17  18
+ENDBRANCH  16  17
+ENDBRANCH  15  16
+ENDBRANCH  14  15
+ENDBRANCH  13  14
+ENDBRANCH  12  13
+ENDBRANCH  11  12
+ENDBRANCH   2  11
+TORSDOF 14
+ENDMDL

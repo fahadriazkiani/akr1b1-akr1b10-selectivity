@@ -1,0 +1,396 @@
+MODEL 1
+REMARK VINA RESULT:    -5.597      0.000      0.000
+REMARK INTER + INTRA:          -6.919
+REMARK INTER:                  -6.742
+REMARK INTRA:                  -0.177
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.232  -7.417  14.254  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      16.709  -6.744  15.358  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      16.696  -7.356  16.621  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      17.209  -8.651  16.792  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      17.735  -9.334  15.699  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.741  -8.709  14.442  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      16.126  -6.588  17.756  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      15.279  -5.621  17.361  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      16.368  -6.773  18.934  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      16.180  -6.171  12.513  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      17.295  -6.917  12.981  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      18.267 -10.599  15.719  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      17.936 -11.418  16.835  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      18.263  -9.394  13.369  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      18.285 -10.331  13.377  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.536      1.594      3.927
+REMARK INTER + INTRA:          -6.846
+REMARK INTER:                  -6.668
+REMARK INTRA:                  -0.178
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.295  -7.567  16.869  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.691  -6.648  15.898  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      17.813  -7.043  14.556  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      17.538  -8.364  14.173  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      17.141  -9.293  15.133  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.024  -8.883  16.471  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      18.237  -6.019  13.569  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      19.392  -5.417  13.903  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      17.639  -5.719  12.553  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      15.996  -6.553  18.595  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      17.145  -7.291  18.202  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      16.842 -10.612  14.904  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      17.607 -11.280  13.907  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      16.632  -9.808  17.410  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      15.824  -9.696  17.869  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.529      1.612      3.951
+REMARK INTER + INTRA:          -6.836
+REMARK INTER:                  -6.710
+REMARK INTRA:                  -0.127
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.294  -7.035  14.023  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.347  -7.767  13.475  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      18.094  -8.645  14.277  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      17.792  -8.800  15.638  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      16.743  -8.075  16.199  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      16.005  -7.201  15.384  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      19.201  -9.396  13.634  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      20.213  -8.602  13.241  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      19.237 -10.599  13.458  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      15.839  -5.888  11.981  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      15.504  -6.153  13.337  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      16.338  -8.126  17.509  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      15.499  -9.214  17.880  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      14.972  -6.491  15.949  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      14.527  -5.835  15.451  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.522      0.205      3.437
+REMARK INTER + INTRA:          -6.829
+REMARK INTER:                  -6.648
+REMARK INTRA:                  -0.181
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.832  -9.157  15.660  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.265  -8.499  16.751  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      16.747  -7.201  16.606  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      16.792  -6.551  15.364  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      17.355  -7.197  14.266  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.869  -8.493  14.426  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      16.157  -6.555  17.803  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      15.331  -5.539  17.496  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      16.366  -6.871  18.959  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      17.929 -11.292  16.720  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      18.365 -10.418  15.689  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      17.467  -6.683  12.998  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      16.282  -6.154  12.413  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      18.423  -9.121  13.335  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      17.993  -9.082  12.504  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.503      2.005      3.783
+REMARK INTER + INTRA:          -6.805
+REMARK INTER:                  -6.616
+REMARK INTRA:                  -0.189
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.390 -10.291  17.332  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      15.219  -9.050  17.944  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      16.097  -7.992  17.658  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      17.155  -8.167  16.753  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      17.337  -9.402  16.134  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      16.451 -10.450  16.431  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      15.863  -6.695  18.340  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      15.331  -5.765  17.529  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      16.110  -6.450  19.506  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      14.654 -12.011  18.813  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      14.597 -11.388  17.537  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      18.323  -9.715  15.233  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      18.313  -9.008  13.998  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      16.641 -11.665  15.814  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      16.492 -12.459  16.287  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.501      2.043      2.877
+REMARK INTER + INTRA:          -6.804
+REMARK INTER:                  -6.615
+REMARK INTRA:                  -0.189
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.286  -9.406  16.198  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.078  -8.184  16.836  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      16.009  -8.024  17.733  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      15.139  -9.091  18.003  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      15.336 -10.318  17.373  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      16.408 -10.462  16.478  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      15.841  -6.699  18.380  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      15.363  -5.764  17.540  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      16.094  -6.436  19.540  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      18.230  -9.034  14.039  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      18.291  -9.671  15.308  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      14.567 -11.443  17.541  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      14.617 -12.071  18.816  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      16.592 -11.678  15.863  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      16.552 -12.468  16.365  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.446      1.479      4.191
+REMARK INTER + INTRA:          -6.737
+REMARK INTER:                  -6.546
+REMARK INTRA:                  -0.191
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.365  -9.308  15.160  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.719  -8.334  14.227  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      17.839  -6.990  14.615  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      17.607  -6.608  15.944  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      17.252  -7.570  16.887  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.136  -8.910  16.484  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      18.220  -6.001  13.576  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      19.380  -5.377  13.846  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      17.585  -5.745  12.570  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      18.390 -11.379  14.566  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      17.219 -10.642  14.892  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      16.996  -7.341  18.216  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      15.897  -6.491  18.520  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      16.785  -9.851  17.423  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      16.459  -9.581  18.258  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.311      1.671      4.201
+REMARK INTER + INTRA:          -6.574
+REMARK INTER:                  -6.404
+REMARK INTRA:                  -0.170
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.034  -8.411  14.143  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.604  -7.542  13.140  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      16.481  -6.724  13.344  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      15.778  -6.766  14.557  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      16.197  -7.629  15.567  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.321  -8.441  15.349  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      16.074  -5.821  12.239  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      17.079  -5.039  11.804  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      14.964  -5.755  11.745  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      18.932 -10.477  13.357  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      19.111  -9.250  14.052  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      15.608  -7.775  16.798  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      15.660  -6.653  17.672  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      17.724  -9.289  16.354  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      18.539  -9.745  16.283  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.261      2.428      4.027
+REMARK INTER + INTRA:          -6.514
+REMARK INTER:                  -6.335
+REMARK INTRA:                  -0.179
+REMARK UNBOUND:                -0.177
+REMARK  Name = C04 Syringic acid
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_12
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: O_8  and  C_9
+REMARK    6  A    between atoms: C_10  and  O_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.214  -7.600  16.532  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      14.745  -8.795  17.079  1.00  0.00    -0.002 A 
+ATOM      3  C   UNL     1      15.178 -10.028  16.564  1.00  0.00    +0.066 A 
+ATOM      4  C   UNL     1      16.088 -10.076  15.498  1.00  0.00    -0.002 A 
+ATOM      5  C   UNL     1      16.565  -8.890  14.943  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      16.122  -7.665  15.467  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   3   7
+ATOM      7  C   UNL     1      14.643 -11.263  17.188  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1      14.721 -11.248  18.531  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1      14.176 -12.216  16.594  1.00  0.00    -0.245 OA
+ENDBRANCH   3   7
+BRANCH   1  11
+ATOM     10  C   UNL     1      15.409  -5.885  18.180  1.00  0.00    +0.079 C 
+ATOM     11  O   UNL     1      14.859  -6.347  16.954  1.00  0.00    -0.491 OA
+ENDBRANCH   1  11
+BRANCH   5  12
+ATOM     12  O   UNL     1      17.453  -8.787  13.902  1.00  0.00    -0.491 OA
+ATOM     13  C   UNL     1      18.405  -9.835  13.764  1.00  0.00    +0.079 C 
+ENDBRANCH   5  12
+BRANCH   6  14
+ATOM     14  O   UNL     1      16.599  -6.502  14.912  1.00  0.00    -0.501 OA
+ATOM     15  H   UNL     1      16.002  -5.842  14.621  1.00  0.00    +0.000 HD
+ENDBRANCH   6  14
+TORSDOF 4
+ENDMDL

@@ -1,0 +1,110 @@
+INTERACTION FINGERPRINTS - GLYCOSIDE versus AGLYCONE
+================================================================================================
+SEL      selectivity from docking; positive favours AKR1B1 (aldose reductase)
+n(B1)    number of distinct contacts detected in AKR1B1
+n(B10)   the same in AKR1B10
+GAIN     residues contacted in AKR1B1 but not in AKR1B10
+
+If selectivity has a structural basis, a compound with a high SEL should
+contact more residues in AKR1B1 than in AKR1B10, and the extra contacts
+should fall on the positions where the two enzymes differ.
+
+COMPOUND              SEL  n(B1)  n(B10)   DIFF   AKR1B1-ONLY RESIDUES
+------------------------------------------------------------------------------------------------
+C01                 -0.26     11      10      1   HIS110
+C01_AGLYC            0.10      6       8     -2   LEU300, TRP79
+  on deglycosylation  +0.36   gains in B1: LEU300, TRP111
+                            loses in B1: HIS110, LYS21, PHE122, TYR48, VAL47
+
+C05                 -0.10      8      13     -5   TRP111, TYR48
+C05_AGLYC            0.47      8      11     -3   
+  on deglycosylation  +0.57   gains in B1: CYS298, HIS110, TRP219
+                            loses in B1: TYR48, VAL47
+
+C06                 -0.22     16      18     -2   ALA299, ASN50, LEU300, PHE121, SER22
+C06_C12_AGLYC        1.84     22      18      4   ALA299, CYS298, CYS303, LEU300, THR113, TYR309, TYR48
+  on deglycosylation  +2.06   gains in B1: CYS303, PHE115, THR113, TRP79, TYR309, VAL47
+                            loses in B1: ASN50, LYS21, PHE121, SER22
+
+C12                  0.07     13      20     -7   LEU300, TRP111
+C06_C12_AGLYC        1.84     22      18      4   ALA299, CYS298, CYS303, LEU300, THR113, TYR309, TYR48
+  on deglycosylation  +1.77   gains in B1: ALA299, CYS298, CYS303, PHE115, THR113, TYR309
+                            loses in B1: none
+
+C07                 -0.26     13      15     -2   LEU300
+C07_AGLYC            2.20     22      14      8   ALA299, CYS303, LEU300, PHE115, THR113, TYR309, TYR48
+  on deglycosylation  +2.46   gains in B1: ALA299, CYS303, PHE115, THR113, TRP79, TYR309
+                            loses in B1: CYS298, GLN49
+
+C09                  1.51     18      14      4   CYS303, CYS80, LEU300, PHE115, THR113, TYR309
+C09_HYD1             0.38     14      14      0   CYS298, CYS303, LEU300, THR113, TRP219, TYR309
+  on deglycosylation  -1.13   gains in B1: CYS298, TRP219
+                            loses in B1: CYS80, TRP20, TYR48, VAL47
+
+C09                  1.51     18      14      4   CYS303, CYS80, LEU300, PHE115, THR113, TYR309
+C09_HYD2             0.32      9      11     -2   PHE122
+  on deglycosylation  -1.19   gains in B1: CYS298, HIS110
+                            loses in B1: CYS303, CYS80, LEU300, PHE115, THR113, TYR309
+
+C10                  0.26     14      15     -1   LEU300, PHE115, TYR309
+C10_AGLYC            1.51     21      13      8   ALA299, CYS298, CYS303, LEU300, PHE115, THR113, TYR309
+  on deglycosylation  +1.25   gains in B1: ALA299, CYS298, CYS303, THR113, TYR48, VAL47
+                            loses in B1: none
+
+J07                 -0.37     19      18      1   CYS298, PHE121, VAL47
+J07_AGLYC            0.75     19      17      2   ALA299, CYS298, LEU300, TRP219, TYR309
+  on deglycosylation  +1.12   gains in B1: ALA299, LEU300, PHE115, TYR309
+                            loses in B1: HIS110, LYS21, PHE121, PRO218
+
+S01                 -0.41     11      13     -2   LYS21, TRP111, VAL47
+S01_AGLYC           -0.68     15      11      4   ALA299, HIS110, LEU300
+  on deglycosylation  -0.27   gains in B1: ALA299, CYS298, HIS110, LEU300, TRP219, TRP79
+                            loses in B1: LYS21, TRP20, VAL47
+
+S02                 -0.60     12      14     -2   PRO218, VAL47
+S02_AGLYC           -0.86      7      10     -3   HIS110, TRP111
+  on deglycosylation  -0.26   gains in B1: HIS110, TRP111
+                            loses in B1: PRO218, TRP219, TRP79, VAL47
+
+S03                  0.75     11      13     -2   CYS298, VAL47
+S03_AGLYC           -0.74      8      13     -5   CYS298, LEU300, TRP111
+  on deglycosylation  -1.49   gains in B1: LEU300, TRP79
+                            loses in B1: TYR48
+
+S04                  0.70     15      12      3   CYS298, LEU300, LYS21, PRO218, TRP111, VAL47
+S04_AGLYC           -0.23      9      13     -4   LEU300, TRP111
+  on deglycosylation  -0.93   gains in B1: none
+                            loses in B1: LYS21, PRO218, TYR48, VAL47
+
+S05                  0.08     11      15     -4   
+S05_AGLYC           -0.05     10      13     -3   CYS298, TYR48
+  on deglycosylation  -0.13   gains in B1: CYS298, HIS110, TRP219, TRP79
+                            loses in B1: GLN49, LYS21, VAL47
+
+S06                  0.11      9      14     -5   LYS21
+S06_AGLYC           -0.70     10      15     -5   LEU300
+  on deglycosylation  -0.81   gains in B1: CYS298, LEU300, TRP219
+                            loses in B1: GLN49, LYS21, PHE122
+
+
+================================================================================================
+IS THERE A SHARED SIGNATURE?
+================================================================================================
+For each chemotype, how often a residue is gained or lost in AKR1B1
+when the sugar is removed. A residue appearing in most pairs of a
+group is a real signature. Residues appearing once or twice are noise.
+
+sesquiterpene  (6 pairs)
+   mean selectivity change on deglycosylation: -0.65 kcal/mol
+   gained in AKR1B1:  CYS298 (3/6), HIS110 (3/6), LEU300 (3/6), TRP219 (3/6), TRP79 (3/6), ALA299 (1/6), TRP111 (1/6)
+   lost in AKR1B1:    LYS21 (4/6), VAL47 (4/6), PRO218 (2/6), TYR48 (2/6), GLN49 (2/6), TRP20 (1/6), TRP219 (1/6), TRP79 (1/6)
+
+flavonoid/phenolic  (9 pairs)
+   mean selectivity change on deglycosylation: +0.81 kcal/mol
+   gained in AKR1B1:  CYS298 (5/9), CYS303 (4/9), PHE115 (4/9), THR113 (4/9), TYR309 (4/9), ALA299 (4/9), LEU300 (2/9), HIS110 (2/9)
+   lost in AKR1B1:    VAL47 (4/9), LYS21 (3/9), TYR48 (3/9), HIS110 (2/9), PHE121 (2/9), CYS80 (2/9), PHE122 (1/9), ASN50 (1/9)
+
+Read this honestly. A signature present in most pairs of one group and
+absent from the other supports the mechanism. A scatter of one-off
+residues does not, and in that case the score trend should be reported
+as an observation without a structural explanation attached to it.

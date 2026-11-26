@@ -1,0 +1,234 @@
+MODEL 1
+REMARK VINA RESULT:    -6.725      0.000      0.000
+REMARK INTER + INTRA:          -6.725
+REMARK INTER:                  -6.725
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -23.684  24.188   8.683  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -23.848  24.188   9.898  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -24.679  23.155  10.543  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -24.885  23.118  11.862  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -24.273  24.131  12.709  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -24.450  24.147  14.093  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -23.842  25.141  14.865  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -23.054  26.123  14.257  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -22.873  26.114  12.875  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -23.485  25.117  12.119  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -23.276  25.144  10.726  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.680      1.753      2.834
+REMARK INTER + INTRA:          -6.680
+REMARK INTER:                  -6.680
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -23.233  25.312   7.199  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -23.940  24.852   8.088  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -25.299  24.365   7.790  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -26.103  23.857   8.729  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -25.633  23.775  10.103  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -26.425  23.255  11.129  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -25.929  23.198  12.435  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -24.642  23.661  12.722  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -23.846  24.181  11.703  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -24.352  24.231  10.407  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -23.515  24.765   9.407  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.611      1.423      3.757
+REMARK INTER + INTRA:          -6.611
+REMARK INTER:                  -6.611
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -22.117  27.265  13.906  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -22.800  26.305  13.567  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -23.510  25.496  14.574  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -24.264  24.442  14.248  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -24.399  24.065  12.850  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -25.171  22.975  12.446  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -25.269  22.652  11.089  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -24.596  23.416  10.131  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -23.823  24.505  10.527  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -23.735  24.817  11.882  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -22.943  25.925  12.239  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.352      4.568      5.282
+REMARK INTER + INTRA:          -6.352
+REMARK INTER:                  -6.352
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -22.775  19.632   7.567  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -23.509  20.563   7.880  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -24.410  20.451   9.041  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -25.226  21.441   9.416  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -25.237  22.683   8.659  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -26.066  23.753   9.000  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -26.042  24.927   8.241  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -25.189  25.036   7.139  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -24.359  23.972   6.792  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -24.393  22.809   7.558  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -23.538  21.757   7.173  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.327      1.754      2.447
+REMARK INTER + INTRA:          -6.327
+REMARK INTER:                  -6.327
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -26.083  21.619  11.096  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -25.391  22.568  11.447  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -24.640  23.357  10.454  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -23.874  24.399  10.793  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -23.767  24.781  12.192  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -22.984  25.858  12.609  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -22.912  26.186  13.967  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -23.621  25.439  14.912  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -24.405  24.363  14.502  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -24.469  24.047  13.147  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -25.272  22.951  12.776  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.249      2.063      4.434
+REMARK INTER + INTRA:          -6.249
+REMARK INTER:                  -6.249
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -23.973  24.789  15.813  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -23.957  24.717  14.590  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -23.117  25.629  13.794  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -23.071  25.585  12.459  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -23.876  24.603  11.750  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -23.871  24.506  10.357  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -24.663  23.546   9.720  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -25.462  22.679  10.471  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -25.472  22.770  11.861  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -24.678  23.731  12.483  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -24.718  23.789  13.890  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.222      2.887      5.120
+REMARK INTER + INTRA:          -6.222
+REMARK INTER:                  -6.222
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -25.376  23.018  12.444  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -25.365  23.329  11.258  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -26.511  24.033  10.656  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -26.540  24.390   9.369  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -25.405  24.078   8.515  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -25.375  24.423   7.163  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -24.260  24.101   6.383  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -23.172  23.433   6.950  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -23.194  23.084   8.299  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -24.311  23.412   9.065  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -24.293  23.041  10.424  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.195      4.439      5.272
+REMARK INTER + INTRA:          -6.195
+REMARK INTER:                  -6.195
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -24.236  19.544   9.045  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -24.343  20.708   8.677  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -23.449  21.252   7.639  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -23.531  22.515   7.210  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -24.535  23.399   7.780  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -24.670  24.728   7.374  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -25.651  25.540   7.952  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -26.500  25.028   8.938  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -26.370  23.702   9.348  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -25.390  22.904   8.763  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -25.292  21.571   9.207  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.175      4.060      4.863
+REMARK INTER + INTRA:          -6.175
+REMARK INTER:                  -6.175
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C15 Coumarin
+REMARK  0 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  O   UNL     1     -23.513  24.798   5.791  1.00  0.00    -0.245 OA
+ATOM      2  C   UNL     1     -24.114  24.349   6.761  1.00  0.00    +0.337 A 
+ATOM      3  C   UNL     1     -25.000  25.213   7.561  1.00  0.00    +0.024 A 
+ATOM      4  C   UNL     1     -25.672  24.765   8.626  1.00  0.00    -0.044 A 
+ATOM      5  C   UNL     1     -25.535  23.373   9.023  1.00  0.00    +0.018 A 
+ATOM      6  C   UNL     1     -26.210  22.844  10.124  1.00  0.00    -0.051 A 
+ATOM      7  C   UNL     1     -26.045  21.498  10.466  1.00  0.00    -0.061 A 
+ATOM      8  C   UNL     1     -25.204  20.676   9.710  1.00  0.00    -0.058 A 
+ATOM      9  C   UNL     1     -24.527  21.197   8.610  1.00  0.00    -0.019 A 
+ATOM     10  C   UNL     1     -24.701  22.539   8.279  1.00  0.00    +0.139 A 
+ATOM     11  O   UNL     1     -23.998  23.024   7.160  1.00  0.00    -0.422 OA
+ENDROOT
+TORSDOF 0
+ENDMDL

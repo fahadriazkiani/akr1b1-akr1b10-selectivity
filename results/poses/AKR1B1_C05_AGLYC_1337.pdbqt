@@ -1,0 +1,414 @@
+MODEL 1
+REMARK VINA RESULT:    -6.179      0.000      0.000
+REMARK INTER + INTRA:          -6.901
+REMARK INTER:                  -6.901
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.863  -6.552  18.538  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      16.338  -6.471  17.106  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      17.469  -6.150  16.083  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      17.481  -7.315  15.061  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      16.835  -8.467  15.850  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      16.286  -9.658  15.140  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      15.129 -10.205  15.541  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      14.360  -9.773  16.598  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      14.910  -8.710  17.406  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      15.684  -7.733  16.538  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      15.364  -5.420  17.086  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      15.766  -4.601  17.417  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      16.719  -6.949  13.911  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      16.575  -5.991  13.911  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      17.819  -8.962  16.765  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      18.591  -9.279  16.269  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      15.728  -9.294  18.417  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      16.448  -9.794  18.002  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.771      1.265      3.399
+REMARK INTER + INTRA:          -6.446
+REMARK INTER:                  -6.446
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.281  -9.945  17.288  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      15.639  -8.611  16.908  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      15.679  -7.585  18.080  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      16.442  -6.345  17.552  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      17.287  -6.927  16.405  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      17.874  -6.033  15.366  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      17.873  -6.408  14.078  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      17.375  -7.594  13.588  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      16.919  -8.557  14.563  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      16.266  -7.850  15.738  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      14.276  -8.896  16.569  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      13.916  -8.170  16.037  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      15.509  -5.367  17.097  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      15.932  -4.801  16.433  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      18.385  -7.630  16.999  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      18.274  -8.584  16.854  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      18.035  -9.349  14.965  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      17.780 -10.285  14.976  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.750      1.551      3.395
+REMARK INTER + INTRA:          -6.422
+REMARK INTER:                  -6.422
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.380  -6.285  17.183  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      16.392  -7.393  17.473  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      15.702  -8.718  17.916  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      16.150  -9.805  16.908  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      16.534  -8.981  15.666  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      17.387  -9.575  14.597  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      18.347  -8.839  14.017  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      18.638  -7.526  14.308  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      17.756  -6.858  15.238  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      17.295  -7.825  16.315  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      17.230  -6.913  18.532  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      17.591  -6.045  18.290  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      17.256 -10.528  17.444  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      16.986 -11.441  17.628  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      15.317  -8.574  15.032  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      14.574  -9.078  15.403  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      16.663  -6.311  14.504  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      16.538  -6.816  13.685  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.648      1.769      2.910
+REMARK INTER + INTRA:          -6.308
+REMARK INTER:                  -6.308
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.761  -9.095  17.705  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      15.484  -8.667  16.265  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      15.363  -7.119  16.126  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      16.439  -6.685  15.101  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      17.464  -7.830  15.176  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      18.461  -8.029  14.085  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      18.761  -9.268  13.666  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      18.231 -10.435  14.167  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      17.364 -10.311  15.316  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      16.534  -9.043  15.218  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      14.244  -9.279  15.888  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      14.388  -9.854  15.120  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      15.849  -6.568  13.807  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      16.491  -6.842  13.134  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      18.216  -7.651  16.381  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      17.827  -8.190  17.089  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      18.173 -10.334  16.491  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      18.184 -11.231  16.859  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.550      1.395      3.381
+REMARK INTER + INTRA:          -6.199
+REMARK INTER:                  -6.199
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.086 -10.097  15.164  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      17.278  -9.239  15.585  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      17.805  -8.352  14.417  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      17.720  -6.885  14.907  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      16.641  -6.953  16.003  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      16.515  -5.862  17.011  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      16.267  -6.159  18.296  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      16.095  -7.425  18.808  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      16.071  -8.511  17.855  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      17.045  -8.241  16.721  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      18.309 -10.146  15.998  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      18.861  -9.721  16.673  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      18.988  -6.477  15.418  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      19.684  -7.032  15.034  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      15.372  -7.043  15.346  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      14.979  -7.914  15.520  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      14.733  -8.666  17.388  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      14.717  -9.302  16.656  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.494      1.755      2.957
+REMARK INTER + INTRA:          -6.137
+REMARK INTER:                  -6.137
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.139  -5.846  14.610  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      17.313  -7.116  14.414  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      18.203  -8.395  14.369  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      17.702  -9.318  15.507  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      17.024  -8.332  16.474  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      16.064  -8.819  17.506  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      14.947  -8.124  17.766  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      14.577  -6.943  17.163  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      15.533  -6.353  16.256  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      16.272  -7.437  15.489  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      16.627  -6.968  13.164  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      17.135  -6.378  12.584  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      16.786 -10.276  14.978  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      15.920 -10.159  15.397  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      18.064  -7.648  17.182  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      18.386  -6.904  16.647  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      16.419  -5.531  17.012  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      16.584  -5.941  17.875  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.465      1.753      3.058
+REMARK INTER + INTRA:          -6.104
+REMARK INTER:                  -6.104
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.487  -8.238  14.451  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      17.141  -7.795  15.872  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      16.037  -6.696  15.893  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      14.873  -7.259  16.746  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      15.084  -8.780  16.648  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      14.438  -9.699  17.629  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      15.116 -10.750  18.113  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      16.405 -11.098  17.777  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      17.032 -10.324  16.731  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      16.601  -8.870  16.818  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      18.348  -7.272  16.441  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      18.468  -6.352  16.156  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      14.985  -6.780  18.085  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      15.905  -6.535  18.264  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      14.633  -9.191  15.353  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      14.321 -10.110  15.395  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      16.692 -10.910  15.476  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      17.357 -10.665  14.814  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.361      1.645      3.578
+REMARK INTER + INTRA:          -5.987
+REMARK INTER:                  -5.987
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.627 -10.484  17.191  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      16.111 -10.328  16.859  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      16.421 -10.689  15.375  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      17.068  -9.431  14.743  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      16.555  -8.294  15.645  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      17.233  -6.967  15.650  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      17.415  -6.310  16.805  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      17.014  -6.744  18.048  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      16.232  -7.958  18.087  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      16.714  -8.932  17.025  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      16.819 -11.222  17.726  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      17.163 -11.969  17.210  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      18.489  -9.554  14.779  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      18.747 -10.088  15.546  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      15.190  -8.049  15.286  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      14.754  -7.552  15.997  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      14.860  -7.612  17.916  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      14.648  -7.586  16.969  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.078      1.777      3.972
+REMARK INTER + INTRA:          -5.671
+REMARK INTER:                  -5.671
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C05_AGLYC Harpagide aglycone (aglycone of C05)
+REMARK  5 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_3
+REMARK    3  A    between atoms: C_5  and  O_6
+REMARK    4  A    between atoms: C_7  and  O_8
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      19.178  -8.536  13.824  1.00  0.00    -0.035 C 
+ATOM      2  C   UNL     1      17.965  -9.338  14.294  1.00  0.00    +0.077 C 
+ATOM      3  C   UNL     1      18.332 -10.352  15.420  1.00  0.00    +0.005 C 
+ATOM      4  C   UNL     1      17.443  -9.996  16.638  1.00  0.00    +0.091 C 
+ATOM      5  C   UNL     1      17.097  -8.517  16.387  1.00  0.00    +0.124 C 
+ATOM      6  C   UNL     1      15.950  -7.878  17.092  1.00  0.00    -0.015 C 
+ATOM      7  C   UNL     1      15.143  -7.032  16.433  1.00  0.00    +0.087 C 
+ATOM      8  O   UNL     1      15.274  -6.662  15.113  1.00  0.00    -0.471 OA
+ATOM      9  C   UNL     1      16.446  -7.143  14.420  1.00  0.00    +0.207 C 
+ATOM     10  C   UNL     1      16.799  -8.544  14.888  1.00  0.00    +0.085 C 
+ENDROOT
+BRANCH   2  11
+ATOM     11  O   UNL     1      17.478 -10.051  13.150  1.00  0.00    -0.388 OA
+ATOM     12  H   UNL     1      17.071  -9.425  12.529  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   4  13
+ATOM     13  O   UNL     1      16.287 -10.831  16.647  1.00  0.00    -0.389 OA
+ATOM     14  H   UNL     1      15.915 -10.857  17.542  1.00  0.00    +0.000 HD
+ENDBRANCH   4  13
+BRANCH   5  15
+ATOM     15  O   UNL     1      18.256  -7.746  16.721  1.00  0.00    -0.381 OA
+ATOM     16  H   UNL     1      18.045  -7.144  17.454  1.00  0.00    +0.000 HD
+ENDBRANCH   5  15
+BRANCH   9  17
+ATOM     17  O   UNL     1      17.509  -6.219  14.642  1.00  0.00    -0.357 OA
+ATOM     18  H   UNL     1      17.218  -5.326  14.398  1.00  0.00    +0.000 HD
+ENDBRANCH   9  17
+TORSDOF 4
+ENDMDL

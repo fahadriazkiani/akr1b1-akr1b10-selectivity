@@ -1,0 +1,16 @@
+﻿ID,Compound,Selectivity,Differing positions (of 4),MW,Lipinski violations,Gut absorption,Bioavailability score,PAINS alerts,AMES (pkCSM),Hepatotoxicity (pkCSM),Hepatotoxicity (ProTox),Mutagenicity (ProTox),Carcinogenicity (ProTox),Acute oral (StopTox),Skin sensitiser (StopTox),hERG (Pred-hERG),hERG applicability domain
+C02,Cyanidin,+2.35,4,287.2,0,not predicted,–,1,–,–,Inactive,Inactive,Active,Non-Toxic (-),Sensitizer (+),inactive,0/5 in AD
+C07_AGLYC,Isorhamnetin (aglycone of C07),+2.20,3,316.3,0,High,0.55,0,yes,no,Inactive,Inactive,Inactive,Non-Toxic (-),Sensitizer (+),inactive,3/5 in AD
+C17,Morin,+2.11,4,302.2,0,High,0.55,0,yes,no,Inactive,Inactive,Inactive,Non-Toxic (-),Sensitizer (+),inactive,0/5 in AD
+C16,Luteolin,+2.00,4,286.2,0,High,0.55,1,no,no,Inactive,Active,Active,Non-Toxic (-),Sensitizer (+),inactive,1/5 in AD
+CTRL1,Epalrestat,+1.90,2,319.4,0,High,0.56,1,no,no,Inactive,Inactive,Inactive,Non-Toxic (-),Sensitizer (+),inactive,4/5 in AD
+C15,Coumarin,+1.89,2,146.1,0,High,0.55,0,yes,no,Inactive,Inactive,Active,Non-Toxic (-),Sensitizer (+),inactive,2/5 in AD
+C06_C12_AGLYC,Quercetin (aglycone of C06 & C12),+1.84,4,302.2,0,High,0.55,1,no,no,Inactive,Active,Active,Non-Toxic (-),Sensitizer (+),inactive,0/5 in AD
+C03,4-Hydroxybenzoic acid,+1.74,3,138.1,0,High,0.85,0,no,no,Inactive,Inactive,Inactive,Non-Toxic (-),Non-Sensitizer (-),inactive,0/5 in AD
+C18,Apigenin,+1.58,4,270.2,0,High,0.55,0,no,no,Inactive,Inactive,Inactive,Non-Toxic (-),Sensitizer (+),inactive,3/5 in AD
+C09,1-Caffeoylquinic acid,+1.51,3,354.3,1,Low,0.11,1,no,no,Inactive,Inactive,Inactive,Non-Toxic (-),Sensitizer (+),inactive,3/5 in AD
+C10_AGLYC,6-Hydroxykaempferol (aglycone of C10),+1.51,3,302.2,0,High,0.55,1,no,no,Inactive,Active,Active,Non-Toxic (-),Sensitizer (+),inactive,0/5 in AD
+C19,Piperine,+1.47,2,285.3,0,High,0.55,0,no,yes,Inactive,Inactive,Active,Toxic (+),Sensitizer (+),active,5/5 in AD
+D04,beta-Sitosterol,+1.20,2,414.7,1,Low,0.55,0,no,no,Inactive,Inactive,Inactive,Non-Toxic (-),Non-Sensitizer (-),inactive,5/5 in AD
+CTRL2,Sorbinil,+0.78,2,236.2,0,High,0.55,0,yes,no,Inactive,Inactive,Inactive,Non-Toxic (-),Non-Sensitizer (-),inactive,4/5 in AD
+CTRL3,Tolrestat,-0.27,3,357.4,0,High,0.56,0,no,no,Active,Inactive,Inactive,Toxic (+),Non-Sensitizer (-),inactive,5/5 in AD

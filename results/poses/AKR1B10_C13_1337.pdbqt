@@ -1,0 +1,324 @@
+MODEL 1
+REMARK VINA RESULT:    -6.323      0.000      0.000
+REMARK INTER + INTRA:          -7.376
+REMARK INTER:                  -7.247
+REMARK INTRA:                  -0.129
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.040  24.562  14.010  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -24.878  23.548  13.508  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -24.979  23.307  12.138  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -24.248  24.078  11.240  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -23.419  25.095  11.714  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -23.311  25.350  13.094  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -22.447  26.469  13.561  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -21.157  26.309  13.214  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -22.804  27.443  14.198  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -23.956  24.751  15.503  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -24.884  25.737  15.925  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -24.463  26.317  16.580  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.039      5.460      6.231
+REMARK INTER + INTRA:          -7.050
+REMARK INTER:                  -6.829
+REMARK INTRA:                  -0.221
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.342  23.189   8.457  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -25.602  22.040   9.227  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -24.773  20.920   9.154  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -23.670  20.924   8.308  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -23.399  22.048   7.527  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -24.229  23.183   7.589  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -23.931  24.350   6.713  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -23.259  25.323   7.355  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -24.242  24.475   5.542  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -26.261  24.375   8.604  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -25.650  25.373   9.405  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -24.690  25.360   9.259  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.986      5.165      6.456
+REMARK INTER + INTRA:          -6.990
+REMARK INTER:                  -6.781
+REMARK INTRA:                  -0.209
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.175  23.309   7.456  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -23.380  22.183   7.172  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -23.499  21.009   7.917  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -24.413  20.939   8.964  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -25.203  22.047   9.270  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -25.090  23.237   8.528  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -25.923  24.412   8.908  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -25.276  25.266   9.721  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -27.071  24.627   8.564  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -24.015  24.536   6.595  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -23.307  25.542   7.301  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -23.559  26.415   6.958  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.962      5.502      6.748
+REMARK INTER + INTRA:          -6.963
+REMARK INTER:                  -6.844
+REMARK INTRA:                  -0.118
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.012  23.935   7.705  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -25.902  24.999   7.951  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -26.644  25.060   9.131  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -26.516  24.059  10.087  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -25.649  22.990   9.860  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -24.896  22.915   8.673  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -24.009  21.740   8.448  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.669  20.679   7.949  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -22.815  21.679   8.681  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -24.220  23.944   6.423  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -23.406  25.105   6.358  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -23.321  25.387   5.434  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.863      0.822      2.858
+REMARK INTER + INTRA:          -6.849
+REMARK INTER:                  -6.660
+REMARK INTRA:                  -0.189
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.209  25.241  13.102  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -23.252  25.151  11.698  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -24.119  24.264  11.058  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -24.958  23.448  11.809  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -24.924  23.512  13.202  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -24.052  24.400  13.859  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -24.016  24.414  15.348  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -24.596  25.510  15.871  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -23.522  23.566  16.069  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -22.269  26.239  13.728  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -22.980  27.403  14.120  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -22.988  27.465  15.088  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.792      5.454      6.317
+REMARK INTER + INTRA:          -6.768
+REMARK INTER:                  -6.613
+REMARK INTRA:                  -0.155
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.655  23.140   8.772  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -25.431  22.895   9.921  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -26.511  23.715  10.251  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -26.835  24.798   9.442  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -26.073  25.067   8.304  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -24.979  24.250   7.962  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -24.166  24.589   6.762  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -23.161  25.439   7.039  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -24.345  24.185   5.627  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -23.520  22.199   8.458  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -23.951  21.195   7.554  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -23.343  21.160   6.797  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.780      3.974      5.269
+REMARK INTER + INTRA:          -6.753
+REMARK INTER:                  -6.581
+REMARK INTRA:                  -0.172
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.198  24.750   8.422  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -25.154  24.571   7.026  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -24.248  23.686   6.440  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -23.367  22.963   7.237  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -23.385  23.132   8.621  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -24.291  24.024   9.224  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -24.256  24.207  10.702  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -23.302  25.069  11.097  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -24.976  23.658  11.517  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -26.218  25.701   8.992  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -27.248  24.980   9.648  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -26.979  24.053   9.749  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.751      2.702      4.202
+REMARK INTER + INTRA:          -6.720
+REMARK INTER:                  -6.505
+REMARK INTRA:                  -0.215
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.008  24.290  12.521  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -23.137  25.325  12.128  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -22.655  26.252  13.053  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -23.035  26.166  14.388  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -23.906  25.156  14.798  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -24.401  24.216  13.875  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -25.358  23.175  14.341  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -26.630  23.446  13.996  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -25.085  22.172  14.976  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -24.469  23.306  11.477  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -25.740  23.685  10.973  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -25.704  23.724  10.004  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.737      5.220      6.765
+REMARK INTER + INTRA:          -6.705
+REMARK INTER:                  -6.489
+REMARK INTRA:                  -0.216
+REMARK UNBOUND:                -0.129
+REMARK  Name = C13 2-(Hydroxymethyl)benzoic acid
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  C_3
+REMARK    3  A    between atoms: C_8  and  C_9
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.172  22.436   7.979  1.00  0.00    -0.008 A 
+ATOM      2  C   UNL     1     -23.872  23.234   6.859  1.00  0.00    -0.056 A 
+ATOM      3  C   UNL     1     -24.598  24.393   6.584  1.00  0.00    -0.061 A 
+ATOM      4  C   UNL     1     -25.641  24.776   7.420  1.00  0.00    -0.061 A 
+ATOM      5  C   UNL     1     -25.963  23.994   8.530  1.00  0.00    -0.047 A 
+ATOM      6  C   UNL     1     -25.241  22.822   8.817  1.00  0.00    +0.064 A 
+ENDROOT
+BRANCH   6   7
+ATOM      7  C   UNL     1     -25.637  21.992   9.988  1.00  0.00    +0.337 C 
+ATOM      8  O   UNL     1     -26.359  20.911   9.639  1.00  0.00    -0.477 OA
+ATOM      9  O   UNL     1     -25.379  22.218  11.156  1.00  0.00    -0.245 OA
+ENDBRANCH   6   7
+BRANCH   1  10
+ATOM     10  C   UNL     1     -23.331  21.212   8.234  1.00  0.00    +0.070 C 
+BRANCH  10  11
+ATOM     11  O   UNL     1     -23.962  20.061   7.695  1.00  0.00    -0.390 OA
+ATOM     12  H   UNL     1     -24.318  19.520   8.418  1.00  0.00    +0.000 HD
+ENDBRANCH  10  11
+ENDBRANCH   1  10
+TORSDOF 3
+ENDMDL

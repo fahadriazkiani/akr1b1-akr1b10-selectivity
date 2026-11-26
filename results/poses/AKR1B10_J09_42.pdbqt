@@ -1,0 +1,630 @@
+MODEL 1
+REMARK VINA RESULT:    -7.561      0.000      0.000
+REMARK INTER + INTRA:         -11.408
+REMARK INTER:                 -10.656
+REMARK INTRA:                  -0.752
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.568  22.994  10.389  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -25.388  21.788   9.895  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -24.586  21.028   8.844  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.130  21.959   7.721  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -23.396  23.171   8.312  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -24.196  23.840   9.302  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -23.267  21.221   6.845  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -22.613  21.822   6.453  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -25.374  19.962   8.287  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -26.001  19.641   8.954  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -25.702  20.871  10.960  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -26.174  21.342  11.663  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -25.423  23.718  11.293  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -25.793  23.005  13.557  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -24.978  23.603  12.583  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -23.738  24.150  12.909  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -23.280  24.076  14.222  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -24.072  23.467  15.206  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -25.328  22.934  14.871  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -23.541  23.412  16.590  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -22.930  22.482  17.083  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -23.805  24.525  17.296  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -28.136  23.358  13.292  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -26.998  22.524  13.110  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -23.020  24.191   7.224  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -23.379  25.518   7.612  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -22.855  25.781   8.385  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.103      3.833      6.916
+REMARK INTER + INTRA:         -10.761
+REMARK INTER:                  -9.860
+REMARK INTRA:                  -0.902
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.265  18.441   7.672  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -23.377  17.249   8.073  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -23.313  16.255   6.919  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.714  15.848   6.464  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -25.551  17.100   6.166  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -25.567  18.002   7.285  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -24.589  15.031   5.293  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -25.356  15.173   4.715  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -22.579  15.082   7.309  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -22.036  14.779   6.566  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -22.031  17.655   8.384  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -22.036  18.568   8.709  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -24.366  19.279   8.838  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -25.228  21.516   8.994  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -24.284  20.603   8.497  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -23.290  20.998   7.602  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -23.210  22.333   7.214  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -24.131  23.263   7.712  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -25.140  22.853   8.600  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -24.005  24.674   7.269  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -24.332  25.655   7.911  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -23.475  24.790   6.039  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -26.230  21.557  11.157  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -26.164  20.997   9.850  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -27.004  16.739   5.815  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -27.083  16.076   4.553  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -27.550  15.232   4.660  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.081      2.725      6.797
+REMARK INTER + INTRA:         -10.731
+REMARK INTER:                 -10.201
+REMARK INTRA:                  -0.529
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -27.538  22.882  12.877  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -27.755  21.747  13.894  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -29.232  21.372  13.925  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -30.106  22.599  14.183  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -29.763  23.707  13.176  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -28.357  24.009  13.186  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -31.480  22.209  14.059  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -31.539  21.242  14.015  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -29.478  20.389  14.945  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -29.036  20.658  15.765  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -27.006  20.565  13.555  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -27.570  19.784  13.659  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -26.150  23.254  12.978  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -24.330  24.071  11.640  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -25.644  23.589  11.751  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -26.482  23.501  10.640  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -25.999  23.870   9.387  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -24.685  24.337   9.253  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -23.853  24.439  10.381  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -24.216  24.718   7.897  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -23.147  25.235   7.632  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -25.112  24.434   6.936  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -23.041  25.381  13.160  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -23.617  24.127  12.810  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -30.538  25.001  13.473  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -30.409  25.939  12.404  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -30.706  26.813  12.704  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.811      1.079      2.058
+REMARK INTER + INTRA:         -10.350
+REMARK INTER:                 -10.428
+REMARK INTRA:                   0.078
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.093  23.063  10.911  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -25.602  21.773  10.243  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -24.753  21.473   9.012  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.709  22.674   8.068  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -24.273  23.929   8.838  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -25.102  24.154   9.991  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -23.786  22.383   7.010  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -24.194  22.601   6.156  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -25.276  20.333   8.309  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -24.580  19.664   8.214  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -25.520  20.637  11.124  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -25.573  19.821  10.604  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -26.001  23.340  11.994  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -24.245  24.109  13.443  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -25.354  23.282  13.200  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -25.783  22.346  14.139  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -25.118  22.245  15.359  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -24.019  23.073  15.628  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -23.584  24.003  14.668  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -23.344  22.929  16.941  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -23.590  23.574  17.943  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -22.388  21.983  16.937  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -23.118  26.101  12.776  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -23.915  24.973  12.431  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -24.326  25.183   7.951  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -23.101  25.369   7.242  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -22.817  24.524   6.859  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.762      1.607      6.378
+REMARK INTER + INTRA:         -10.281
+REMARK INTER:                 -10.154
+REMARK INTRA:                  -0.128
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.149  22.847  12.440  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -26.002  21.793  13.553  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -25.494  22.466  14.822  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.212  23.253  14.553  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -24.428  24.217  13.377  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -24.915  23.527  12.214  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -23.866  23.974  15.743  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -23.998  23.403  16.517  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -25.245  21.485  15.844  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -25.052  21.932  16.682  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -27.254  21.152  13.862  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -27.969  21.588  13.375  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -26.527  22.127  11.252  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -25.049  21.930   9.368  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -25.949  22.682  10.141  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -26.226  24.015   9.843  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -25.622  24.610   8.738  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -24.733  23.872   7.944  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -24.447  22.533   8.262  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -24.115  24.549   6.778  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -24.364  24.323   5.608  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -23.210  25.478   7.132  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -24.923  19.622   8.782  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -24.849  20.637   9.778  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -23.128  24.945  12.998  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -23.136  25.339  11.625  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -22.278  25.729  11.396  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.711      3.005      5.620
+REMARK INTER + INTRA:         -10.209
+REMARK INTER:                  -9.393
+REMARK INTRA:                  -0.816
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.757  23.263  12.303  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -25.449  23.244  13.114  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -24.421  24.144  12.438  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.236  23.762  10.970  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -25.598  23.726  10.263  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -26.526  22.869  10.951  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -23.372  24.728  10.357  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -22.560  24.815  10.881  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -23.156  24.058  13.116  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -23.091  24.770  13.770  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -25.637  23.721  14.460  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -26.022  23.015  15.002  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -27.637  22.315  12.936  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -29.797  22.174  13.979  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -28.825  22.905  13.277  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -29.062  24.213  12.855  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -30.278  24.821  13.160  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -31.254  24.114  13.874  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -31.013  22.791  14.281  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -32.532  24.804  14.176  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -33.126  24.773  15.238  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -33.010  25.501  13.130  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -30.503  19.997  14.646  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -29.447  20.893  14.319  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -25.470  23.233   8.812  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -24.238  22.540   8.607  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -24.303  21.996   7.807  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.625      2.439      3.240
+REMARK INTER + INTRA:         -10.088
+REMARK INTER:                  -9.205
+REMARK INTRA:                  -0.883
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.313  21.251  10.356  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -26.404  20.164  10.344  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -25.785  18.831   9.938  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -25.031  18.954   8.615  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -24.026  20.113   8.692  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -24.665  21.339   9.087  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -24.356  17.715   8.362  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -24.927  16.976   8.627  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -26.803  17.824   9.814  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -27.677  18.238   9.876  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -27.014  19.993  11.637  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -26.978  19.058  11.890  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -25.985  22.492  10.640  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -25.223  23.356  12.749  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -25.170  23.337  11.346  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -24.345  24.209  10.637  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -23.533  25.102  11.333  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -23.560  25.126  12.734  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -24.407  24.254  13.440  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -22.677  26.094  13.431  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -23.022  26.882  14.291  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -21.400  26.030  13.014  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -25.703  21.896  14.572  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -26.089  22.462  13.323  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -23.327  20.346   7.342  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -22.585  19.195   6.937  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -23.198  18.496   6.661  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.616      1.986      7.231
+REMARK INTER + INTRA:         -10.075
+REMARK INTER:                  -9.068
+REMARK INTRA:                  -1.007
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.588  22.996  11.349  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -24.207  24.473  11.553  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -23.655  24.663  12.962  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.631  24.133  14.011  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -25.019  22.684  13.681  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -25.523  22.567  12.339  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -23.999  24.208  15.296  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -23.683  25.113  15.449  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -23.394  26.054  13.214  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -24.230  26.514  13.385  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -23.199  24.908  10.621  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -22.322  24.785  11.014  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -25.196  22.913  10.046  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -23.684  21.970   8.435  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -24.731  21.823   9.359  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -25.363  20.596   9.554  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -24.930  19.482   8.840  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -23.875  19.603   7.925  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -23.255  20.848   7.723  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -23.449  18.387   7.189  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -23.753  18.103   6.045  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -22.662  17.581   7.923  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -23.449  23.951   7.129  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -23.161  23.232   8.324  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -26.089  22.150  14.647  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -25.497  21.430  15.729  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -25.532  20.479  15.541  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.613      2.249      4.045
+REMARK INTER + INTRA:         -10.072
+REMARK INTER:                  -9.134
+REMARK INTRA:                  -0.938
+REMARK UNBOUND:                -0.752
+REMARK  Name = J09 4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid
+REMARK  10 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_4  and  O_12
+REMARK    4  A    between atoms: C_7  and  C_9
+REMARK    5  A    between atoms: O_12  and  C_13
+REMARK    6  A    between atoms: C_14  and  O_23
+REMARK    7  A    between atoms: C_15  and  O_22
+REMARK    8  A    between atoms: C_16  and  O_21
+REMARK    9  A    between atoms: C_17  and  C_19
+REMARK   10  A    between atoms: C_19  and  O_20
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.255  20.847   9.426  1.00  0.00    +0.231 C 
+ATOM      2  C   UNL     1     -26.379  19.799   9.329  1.00  0.00    +0.145 C 
+ATOM      3  C   UNL     1     -25.765  18.416   9.147  1.00  0.00    +0.115 C 
+ATOM      4  C   UNL     1     -24.803  18.392   7.960  1.00  0.00    +0.112 C 
+ATOM      5  C   UNL     1     -23.771  19.520   8.101  1.00  0.00    +0.114 C 
+ATOM      6  O   UNL     1     -24.408  20.797   8.279  1.00  0.00    -0.331 OA
+ENDROOT
+BRANCH   4   7
+ATOM      7  O   UNL     1     -24.155  17.113   7.929  1.00  0.00    -0.386 OA
+ATOM      8  H   UNL     1     -24.796  16.432   7.670  1.00  0.00    +0.000 HD
+ENDBRANCH   4   7
+BRANCH   3   9
+ATOM      9  O   UNL     1     -26.796  17.434   8.944  1.00  0.00    -0.386 OA
+ATOM     10  H   UNL     1     -26.855  17.218   8.001  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   2  11
+ATOM     11  O   UNL     1     -27.197  19.768  10.514  1.00  0.00    -0.383 OA
+ATOM     12  H   UNL     1     -26.671  19.444  11.260  1.00  0.00    +0.000 HD
+ENDBRANCH   2  11
+BRANCH   1  13
+ATOM     13  O   UNL     1     -25.906  22.130   9.489  1.00  0.00    -0.457 OA
+BRANCH  13  15
+ATOM     14  C   UNL     1     -24.440  23.993   9.881  1.00  0.00    +0.162 A 
+ATOM     15  C   UNL     1     -25.261  22.962  10.365  1.00  0.00    +0.165 A 
+ATOM     16  C   UNL     1     -25.391  22.717  11.731  1.00  0.00    -0.015 A 
+ATOM     17  C   UNL     1     -24.716  23.529  12.640  1.00  0.00    -0.044 A 
+ATOM     18  C   UNL     1     -23.905  24.573  12.178  1.00  0.00    +0.063 A 
+ATOM     19  C   UNL     1     -23.767  24.803  10.798  1.00  0.00    -0.002 A 
+BRANCH  18  20
+ATOM     20  C   UNL     1     -23.207  25.411  13.184  1.00  0.00    +0.337 C 
+ATOM     21  O   UNL     1     -23.605  25.656  14.308  1.00  0.00    -0.245 OA
+ATOM     22  O   UNL     1     -22.041  25.907  12.734  1.00  0.00    -0.477 OA
+ENDBRANCH  18  20
+BRANCH  14  24
+ATOM     23  C   UNL     1     -23.096  24.042   7.911  1.00  0.00    +0.079 C 
+ATOM     24  O   UNL     1     -24.383  24.116   8.516  1.00  0.00    -0.491 OA
+ENDBRANCH  14  24
+ENDBRANCH  13  15
+ENDBRANCH   1  13
+BRANCH   5  25
+ATOM     25  C   UNL     1     -22.854  19.605   6.870  1.00  0.00    +0.073 C 
+BRANCH  25  26
+ATOM     26  O   UNL     1     -23.220  18.639   5.884  1.00  0.00    -0.392 OA
+ATOM     27  H   UNL     1     -22.571  17.918   5.882  1.00  0.00    +0.000 HD
+ENDBRANCH  25  26
+ENDBRANCH   5  25
+TORSDOF 9
+ENDMDL

@@ -1,0 +1,504 @@
+MODEL 1
+REMARK VINA RESULT:    -9.539      0.000      0.000
+REMARK INTER + INTRA:         -11.856
+REMARK INTER:                 -12.327
+REMARK INTRA:                   0.471
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.154  24.543  13.977  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -23.210  25.473  13.469  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -22.928  25.547  12.092  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -23.555  24.676  11.235  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -24.461  23.715  11.659  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -25.095  22.770  10.758  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -25.985  21.804  11.210  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -26.281  21.784  12.582  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -25.710  22.681  13.489  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -24.784  23.647  13.066  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -24.469  24.484  15.417  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -25.442  25.288  15.767  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -24.698  23.298  15.927  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -23.422  24.852  16.166  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -24.712  22.781   9.313  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -23.471  21.778   8.789  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -25.330  23.640   8.533  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -26.308  24.658   9.012  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -24.950  23.799   7.103  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -23.741  24.756   6.930  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -23.414  24.967   5.751  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -23.231  25.231   7.959  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -22.595  26.302  14.324  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -21.471  27.045  13.841  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.326      2.033      3.490
+REMARK INTER + INTRA:         -10.288
+REMARK INTER:                 -10.418
+REMARK INTRA:                   0.129
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.756  22.946  14.586  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -25.864  22.119  14.267  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -26.377  22.062  12.957  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -25.813  22.851  11.984  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -24.754  23.712  12.226  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -24.183  24.573  11.207  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -23.133  25.442  11.480  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -22.612  25.443  12.783  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -23.116  24.623  13.797  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -24.196  23.759  13.558  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -24.201  22.985  15.952  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -24.119  24.195  16.444  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -24.763  22.204  16.843  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -22.952  22.504  15.990  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -24.800  24.590   9.846  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -26.135  25.569   9.566  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -24.299  23.770   8.949  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -23.230  22.769   9.227  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -24.907  23.638   7.596  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -24.136  24.466   6.534  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -24.382  24.153   5.358  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -23.375  25.360   6.941  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -26.411  21.370  15.234  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -26.279  19.948  15.132  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.115      4.322      5.627
+REMARK INTER + INTRA:         -10.017
+REMARK INTER:                  -9.909
+REMARK INTRA:                  -0.107
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.445  23.010   9.635  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -23.686  23.047   8.436  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -23.522  21.896   7.642  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -24.079  20.712   8.059  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -24.802  20.587   9.235  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -25.359  19.328   9.695  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -26.064  19.225  10.887  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -26.250  20.398  11.636  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -25.748  21.638  11.230  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -25.006  21.766  10.047  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -24.640  24.221  10.453  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -25.376  25.131   9.864  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -25.083  24.048  11.674  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -23.477  24.828  10.720  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -25.090  18.088   8.904  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -23.613  17.309   9.083  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -26.012  17.710   8.047  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -27.251  18.485   7.747  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -25.797  16.549   7.141  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -25.509  16.999   5.685  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -26.342  16.612   4.850  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -24.506  17.708   5.488  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -23.136  24.208   8.056  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -23.673  24.852   6.896  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.832      4.136      5.953
+REMARK INTER + INTRA:          -9.650
+REMARK INTER:                  -9.764
+REMARK INTRA:                   0.114
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -23.977  24.431  12.308  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -24.369  24.190  10.965  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -25.262  23.151  10.642  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -25.730  22.338  11.646  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -25.365  22.486  12.975  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -25.830  21.603  14.028  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -25.435  21.761  15.351  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -24.580  22.834  15.650  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -24.115  23.721  14.675  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -24.473  23.567  13.327  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -23.063  25.537  12.649  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -21.894  25.442  12.066  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -23.518  26.755  12.485  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -22.800  25.572  13.961  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -26.692  20.436  13.666  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -25.964  18.981  13.251  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -27.990  20.637  13.624  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -28.643  21.964  13.818  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -28.925  19.569  13.176  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -29.974  19.227  14.267  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -29.498  18.742  15.305  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -31.165  19.481  14.020  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -23.887  24.983   9.999  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -23.690  24.410   8.702  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.565      5.565      7.108
+REMARK INTER + INTRA:          -9.306
+REMARK INTER:                  -9.271
+REMARK INTRA:                  -0.035
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.414  22.896   8.432  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -25.381  23.347   9.368  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -26.100  22.438  10.168  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -25.882  21.092  10.008  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -24.982  20.573   9.089  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -24.780  19.149   8.894  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -23.886  18.653   7.954  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -23.150  19.583   7.203  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -23.296  20.964   7.363  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -24.214  21.493   8.282  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -23.641  23.850   7.614  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -24.034  23.899   6.366  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -23.535  25.074   8.071  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -22.345  23.517   7.562  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -25.622  18.186   9.668  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -25.007  17.514  11.079  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -26.788  17.860   9.156  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -27.275  18.310   7.820  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -27.655  16.834   9.797  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -27.668  15.507   8.994  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -28.792  15.143   8.616  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -26.577  14.948   8.787  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -25.591  24.664   9.496  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -26.866  25.177   9.096  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.530      4.031      5.541
+REMARK INTER + INTRA:          -9.260
+REMARK INTER:                  -9.287
+REMARK INTRA:                   0.028
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.223  24.108  12.489  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -24.706  24.102  11.154  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -25.781  23.277  10.772  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -26.345  22.441  11.705  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -25.906  22.363  13.017  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -26.477  21.452  13.992  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -26.007  21.379  15.297  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -24.964  22.245  15.662  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -24.389  23.151  14.766  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -24.823  23.225  13.433  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -23.115  24.992  12.896  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -22.024  24.341  13.214  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -22.801  25.966  12.077  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -23.428  25.707  13.984  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -27.546  20.502  13.554  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -29.154  20.894  13.841  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -27.159  19.363  13.026  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -25.738  18.923  12.924  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -28.141  18.309  12.652  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -27.867  17.742  11.235  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -27.587  16.533  11.209  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -27.969  18.522  10.272  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -24.130  24.912  10.256  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -24.158  24.511   8.882  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.487      4.458      6.569
+REMARK INTER + INTRA:          -9.205
+REMARK INTER:                  -9.596
+REMARK INTRA:                   0.391
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.532  22.964  10.237  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -24.312  23.850  11.324  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -24.863  23.596  12.594  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -25.657  22.488  12.767  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -25.948  21.596  11.747  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -26.817  20.447  11.921  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -27.109  19.579  10.877  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -26.509  19.832   9.633  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -25.653  20.916   9.417  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -25.365  21.827  10.444  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -23.932  23.216   8.913  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -22.912  22.437   8.650  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -24.743  23.211   7.883  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -23.457  24.464   8.817  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -27.486  20.241  13.242  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -28.810  21.193  13.644  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -26.950  19.361  14.057  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -25.676  18.634  13.790  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -27.480  19.156  15.433  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -26.763  20.061  16.468  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -25.960  20.870  15.977  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -27.062  19.916  17.666  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -23.550  24.935  11.128  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -22.873  25.487  12.263  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.481      4.572      6.458
+REMARK INTER + INTRA:          -9.197
+REMARK INTER:                  -9.166
+REMARK INTRA:                  -0.031
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.982  23.401  10.692  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -25.349  22.591   9.586  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -26.033  21.374   9.770  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -26.316  20.954  11.047  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -25.958  21.671  12.178  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -26.223  21.208  13.528  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -25.837  21.937  14.646  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -25.197  23.168  14.431  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -24.931  23.665  13.152  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -25.282  22.937  12.005  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -24.289  24.689  10.498  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -25.013  25.576   9.862  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -23.773  25.252  11.563  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -23.180  24.546   9.761  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -26.853  19.867  13.722  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -25.897  18.491  13.605  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -28.154  19.834  13.904  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -29.044  21.028  13.836  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -28.889  18.543  14.005  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -29.706  18.243  12.721  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -30.932  18.161  12.896  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -29.080  18.135  11.652  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -25.047  23.010   8.350  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -24.014  22.315   7.644  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.238      5.328      7.103
+REMARK INTER + INTRA:          -8.883
+REMARK INTER:                  -8.825
+REMARK INTRA:                  -0.058
+REMARK UNBOUND:                 0.471
+REMARK  Name = 1zua
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C1_1  and  C2_5
+REMARK    2  A    between atoms: C3_6  and  O1_7
+REMARK    3  A    between atoms: O1_7  and  C4_8
+REMARK    4  A    between atoms: C8_12  and  C13_17
+REMARK    5  A    between atoms: N1_19  and  C14_20
+REMARK    6  A    between atoms: N1_19  and  C15_21
+REMARK    7  A    between atoms: C15_21  and  C16_22
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C2  TOL A   1     -24.696  22.430   8.780  1.00  0.00    +0.000 A 
+ATOM      2  C3  TOL A   1     -25.479  23.216   9.665  1.00  0.00    +0.000 A 
+ATOM      3  C5  TOL A   1     -26.155  22.632  10.754  1.00  0.00    +0.000 A 
+ATOM      4  C6  TOL A   1     -26.078  21.273  10.935  1.00  0.00    +0.000 A 
+ATOM      5  C7  TOL A   1     -25.365  20.434  10.093  1.00  0.00    +0.000 A 
+ATOM      6  C8  TOL A   1     -25.316  18.994  10.262  1.00  0.00    +0.000 A 
+ATOM      7  C9  TOL A   1     -24.608  18.173   9.393  1.00  0.00    +0.000 A 
+ATOM      8  C10 TOL A   1     -23.907  18.787   8.344  1.00  0.00    +0.000 A 
+ATOM      9  C11 TOL A   1     -23.910  20.171   8.145  1.00  0.00    +0.000 A 
+ATOM     10  C12 TOL A   1     -24.641  21.022   8.988  1.00  0.00    +0.000 A 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C1  TOL A   1     -23.966  23.046   7.656  1.00  0.00    +0.000 C 
+ATOM     12  F1  TOL A   1     -23.101  23.954   8.035  1.00  0.00    +0.000 F 
+ATOM     13  F2  TOL A   1     -23.379  22.232   6.812  1.00  0.00    +0.000 F 
+ATOM     14  F3  TOL A   1     -24.795  23.678   6.817  1.00  0.00    +0.000 F 
+ENDBRANCH   1  11
+BRANCH   6  15
+ATOM     15  C13 TOL A   1     -26.121  18.367  11.355  1.00  0.00    +0.000 C 
+ATOM     16  S1  TOL A   1     -25.383  18.034  12.826  1.00  0.00    +0.000 S 
+ATOM     17  N1  TOL A   1     -27.363  18.040  11.074  1.00  0.00    +0.000 N 
+ATOM     18  C14 TOL A   1     -27.982  18.167   9.724  1.00  0.00    +0.000 C 
+BRANCH  17  19
+ATOM     19  C15 TOL A   1     -28.215  17.320  12.060  1.00  0.00    +0.000 C 
+BRANCH  19  20
+ATOM     20  C16 TOL A   1     -29.396  18.198  12.551  1.00  0.00    +0.000 C 
+ATOM     21  O2  TOL A   1     -29.062  19.169  13.248  1.00  0.00    +0.000 OA
+ATOM     22  O3  TOL A   1     -30.542  17.873  12.197  1.00  0.00    +0.000 OA
+ENDBRANCH  19  20
+ENDBRANCH  17  19
+ENDBRANCH   6  15
+BRANCH   2  23
+ATOM     23  O1  TOL A   1     -25.555  24.538   9.460  1.00  0.00    +0.000 OA
+ATOM     24  C4  TOL A   1     -26.842  25.094   9.168  1.00  0.00    +0.000 C 
+ENDBRANCH   2  23
+TORSDOF 5
+ENDMDL

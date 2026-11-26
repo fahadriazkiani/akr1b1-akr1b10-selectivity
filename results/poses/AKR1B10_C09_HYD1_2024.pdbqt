@@ -1,0 +1,378 @@
+MODEL 1
+REMARK VINA RESULT:    -6.970      0.000      0.000
+REMARK INTER + INTRA:          -8.326
+REMARK INTER:                  -8.193
+REMARK INTRA:                  -0.134
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.617  24.820  11.864  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -24.263  23.815  12.603  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -24.368  23.906  13.993  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -23.816  24.999  14.642  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.161  25.996  13.924  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -23.052  25.913  12.539  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -24.548  24.787   9.564  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.510  24.661  10.406  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -25.266  24.037   7.425  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -24.440  24.615   8.109  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -23.338  25.160   7.574  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -23.917  25.090  16.000  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -24.758  25.191  16.402  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -22.630  27.040  14.631  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -23.158  27.788  14.830  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.706      0.881      1.939
+REMARK INTER + INTRA:          -8.016
+REMARK INTER:                  -7.886
+REMARK INTRA:                  -0.130
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.775  24.652  11.722  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -23.098  25.660  12.430  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -23.179  25.732  13.823  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -23.947  24.801  14.504  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -24.635  23.806  13.815  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -24.560  23.727  12.427  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -24.715  24.876   9.437  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.678  24.639  10.255  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -25.513  24.477   7.234  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -24.619  24.851   7.972  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -23.444  25.284   7.493  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -24.029  24.870  15.865  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -23.247  24.862  16.382  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -25.384  22.929  14.550  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -25.188  22.012  14.528  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.620      1.547      5.833
+REMARK INTER + INTRA:          -7.915
+REMARK INTER:                  -7.789
+REMARK INTRA:                  -0.126
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.874  24.207  10.510  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -24.241  22.853  10.579  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -24.206  22.044   9.440  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -23.814  22.596   8.232  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.462  23.940   8.145  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -23.494  24.752   9.274  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -22.883  25.480  12.395  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.956  25.020  11.732  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -22.489  27.396  13.745  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -22.968  26.283  13.622  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -23.631  25.686  14.623  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -23.780  21.808   7.118  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -24.213  22.085   6.334  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -23.097  24.421   6.917  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -22.238  24.249   6.583  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -6.407      1.637      2.518
+REMARK INTER + INTRA:          -7.665
+REMARK INTER:                  -7.511
+REMARK INTRA:                  -0.154
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.224  23.973  12.271  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -23.460  25.016  11.720  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -22.915  26.010  12.536  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -23.145  25.964  13.902  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.912  24.946  14.460  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -24.459  23.951  13.654  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -24.477  22.866  10.065  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -24.799  22.969  11.364  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -26.015  21.164   9.440  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -25.061  21.868   9.159  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -24.454  21.789   7.966  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -22.613  26.935  14.701  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -22.999  27.117  15.536  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -24.109  24.970  15.814  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -23.604  25.549  16.350  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -6.399      4.256      6.311
+REMARK INTER + INTRA:          -7.655
+REMARK INTER:                  -7.509
+REMARK INTRA:                  -0.146
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.692  21.710   8.424  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -23.527  22.133   7.095  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -23.457  23.493   6.781  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -23.563  24.427   7.799  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.741  24.023   9.119  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -23.812  22.671   9.440  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -23.140  19.331   7.985  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.788  20.268   8.695  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -24.259  17.236   8.074  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -23.247  17.890   8.251  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -22.119  17.333   8.712  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -23.495  25.756   7.495  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -23.174  26.366   8.131  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -23.850  24.999  10.071  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -24.672  25.429  10.209  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.357      1.546      6.260
+REMARK INTER + INTRA:          -7.606
+REMARK INTER:                  -7.466
+REMARK INTRA:                  -0.139
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.268  23.928   9.927  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -24.815  25.064   9.308  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -24.937  25.132   7.918  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -24.501  24.066   7.149  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.943  22.939   7.747  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -23.818  22.864   9.131  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -23.485  24.864  12.087  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -24.137  23.920  11.391  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -23.258  23.831  14.216  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -23.345  24.848  13.549  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -23.317  26.064  14.110  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -24.618  24.130   5.791  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -24.081  23.586   5.248  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -23.522  21.929   6.926  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -22.641  21.922   6.605  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.244      5.231      6.852
+REMARK INTER + INTRA:          -7.473
+REMARK INTER:                  -7.334
+REMARK INTRA:                  -0.139
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.579  20.804   8.363  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -24.790  20.565   9.035  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -25.211  19.260   9.305  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -24.423  18.198   8.893  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.229  18.419   8.213  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -22.802  19.715   7.940  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -23.865  22.994   7.233  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.197  22.195   8.079  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -23.526  24.887   5.836  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -23.474  24.380   6.942  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -23.047  25.065   8.012  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -24.833  16.922   9.155  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.382  16.471   8.543  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -22.509  17.322   7.825  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -22.933  16.492   7.732  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.226      4.542      6.233
+REMARK INTER + INTRA:          -7.452
+REMARK INTER:                  -7.303
+REMARK INTRA:                  -0.149
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.795  21.950   7.956  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -24.972  22.002   8.722  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -25.604  23.221   8.980  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -25.050  24.388   8.479  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -23.876  24.354   7.731  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -23.241  23.144   7.470  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -23.668  19.481   8.170  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.156  20.644   7.739  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -22.163  17.717   8.694  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -23.021  18.179   7.962  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -23.456  17.518   6.880  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -25.665  25.580   8.730  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.508  26.027   9.539  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -23.379  25.545   7.278  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -23.785  26.350   7.535  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.151      2.365      5.404
+REMARK INTER + INTRA:          -7.364
+REMARK INTER:                  -7.233
+REMARK INTRA:                  -0.131
+REMARK UNBOUND:                -0.134
+REMARK  Name = C09_HYD1 Caffeic acid (hydrolysis product of C09)
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_9  and  O_10
+REMARK    4  A    between atoms: C_11  and  O_12
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.098  24.101  11.174  1.00  0.00    -0.021 A 
+ATOM      2  C   UNL     1     -23.902  23.734   9.833  1.00  0.00    -0.051 A 
+ATOM      3  C   UNL     1     -24.663  22.716   9.252  1.00  0.00    -0.016 A 
+ATOM      4  C   UNL     1     -25.611  22.060  10.019  1.00  0.00    +0.158 A 
+ATOM      5  C   UNL     1     -25.806  22.403  11.354  1.00  0.00    +0.159 A 
+ATOM      6  C   UNL     1     -25.053  23.416  11.941  1.00  0.00    -0.009 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1     -23.221  25.468  13.050  1.00  0.00    +0.023 C 
+ATOM      8  C   UNL     1     -23.252  25.159  11.744  1.00  0.00    -0.048 C 
+BRANCH   7  10
+ATOM      9  O   UNL     1     -22.798  27.415  14.347  1.00  0.00    -0.246 OA
+ATOM     10  C   UNL     1     -22.382  26.534  13.615  1.00  0.00    +0.330 C 
+ATOM     11  O   UNL     1     -21.092  26.462  13.259  1.00  0.00    -0.478 OA
+ENDBRANCH   7  10
+ENDBRANCH   1   8
+BRANCH   4  12
+ATOM     12  O   UNL     1     -26.355  21.065   9.454  1.00  0.00    -0.503 OA
+ATOM     13  H   UNL     1     -25.932  20.372   8.986  1.00  0.00    +0.000 HD
+ENDBRANCH   4  12
+BRANCH   5  14
+ATOM     14  O   UNL     1     -26.751  21.705  12.056  1.00  0.00    -0.503 OA
+ATOM     15  H   UNL     1     -26.959  20.824  11.813  1.00  0.00    +0.000 HD
+ENDBRANCH   5  14
+TORSDOF 4
+ENDMDL

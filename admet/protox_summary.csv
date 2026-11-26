@@ -1,0 +1,16 @@
+id,name,selectivity,n_endpoints,hepatotoxicity,hepatotoxicity_prob,neurotoxicity,neurotoxicity_prob,nephrotoxicity,nephrotoxicity_prob,respiratory_tox,respiratory_tox_prob,cardiotoxicity,cardiotoxicity_prob,carcinogenicity,carcinogenicity_prob,immunotoxicity,immunotoxicity_prob,mutagenicity,mutagenicity_prob,cytotoxicity,cytotoxicity_prob,clinical_toxicity,clinical_toxicity_prob
+C02,Cyanidin,2.35,45,Inactive,0.72,Inactive,0.9,Active,0.58,Active,0.81,Inactive,0.95,Active,0.61,Inactive,0.93,Inactive,0.58,Inactive,0.94,Inactive,0.71
+C07_AGLYC,Isorhamnetin (aglycone of C07),2.2,45,Inactive,0.72,Inactive,0.88,Active,0.64,Active,0.85,Active,0.82,Inactive,0.68,Active,0.58,Inactive,0.94,Inactive,0.95,Inactive,0.5
+C17,Morin,2.11,45,Inactive,0.68,Inactive,0.89,Active,0.62,Active,0.83,Inactive,0.91,Inactive,0.72,Active,0.52,Inactive,0.52,Inactive,0.98,Inactive,0.54
+C16,Luteolin,2.0,45,Inactive,0.69,Inactive,0.89,Active,0.62,Active,0.83,Inactive,0.99,Active,0.68,Inactive,0.97,Active,0.51,Inactive,0.99,Inactive,0.53
+C15,Coumarin,1.89,45,Inactive,0.69,Active,0.58,Inactive,0.56,Inactive,0.93,Inactive,0.74,Active,0.83,Inactive,0.99,Inactive,0.53,Active,0.55,Inactive,0.66
+C06_C12_AGLYC,Quercetin (aglycone of C06 & C12),1.84,45,Inactive,0.69,Inactive,0.89,Active,0.62,Active,0.83,Inactive,0.99,Active,0.68,Inactive,0.87,Active,0.51,Inactive,0.99,Inactive,0.53
+C03,4-Hydroxybenzoic acid,1.74,45,Inactive,0.52,Inactive,0.76,Active,0.68,Inactive,0.61,Inactive,0.96,Inactive,0.51,Inactive,0.99,Inactive,0.99,Inactive,0.86,Inactive,0.6
+C18,Apigenin,1.58,45,Inactive,0.68,Inactive,0.86,Active,0.6,Active,0.75,Inactive,0.63,Inactive,0.62,Inactive,0.99,Inactive,0.57,Inactive,0.87,Inactive,0.54
+C09,1-Caffeoylquinic acid,1.51,45,Inactive,0.72,Inactive,0.89,Active,0.56,Active,0.57,Inactive,0.99,Inactive,0.68,Active,0.95,Inactive,0.93,Inactive,0.8,Active,0.67
+C10_AGLYC,6-Hydroxykaempferol (aglycone of C10),1.51,45,Inactive,0.69,Inactive,0.89,Active,0.62,Active,0.83,Inactive,0.99,Active,0.68,Inactive,0.97,Active,0.51,Inactive,0.99,Inactive,0.53
+C19,Piperine,1.47,45,Inactive,0.91,Active,0.66,Inactive,0.54,Active,0.83,Inactive,0.77,Active,0.53,Active,0.96,Inactive,0.96,Inactive,0.53,Active,0.69
+D04,beta-Sitosterol,1.2,45,Inactive,0.87,Active,0.54,Inactive,0.89,Active,0.82,Inactive,0.85,Inactive,0.6,Active,0.99,Inactive,0.98,Inactive,0.94,Inactive,0.52
+CTRL1,Epalrestat,1.9,45,Inactive,0.6,Inactive,0.5,Active,0.57,Active,0.66,Inactive,0.72,Inactive,0.56,Inactive,0.99,Inactive,0.72,Inactive,0.71,Active,0.67
+CTRL2,Sorbinil,0.78,45,Inactive,0.7,Active,0.76,Inactive,0.54,Active,0.73,Inactive,0.63,Inactive,0.59,Inactive,0.96,Inactive,0.68,Inactive,0.71,Active,0.72
+CTRL3,Tolrestat,-0.27,45,Active,0.8,Active,0.56,Inactive,0.54,Active,0.84,Inactive,0.65,Inactive,0.65,Active,0.88,Inactive,0.63,Inactive,0.55,Active,0.54

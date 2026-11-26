@@ -1,0 +1,468 @@
+MODEL 1
+REMARK VINA RESULT:    -6.532      0.000      0.000
+REMARK INTER + INTRA:          -9.953
+REMARK INTER:                  -9.586
+REMARK INTRA:                  -0.367
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.412  23.598  10.742  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -24.212  24.520  10.984  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -23.542  24.401  12.355  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -22.586  25.551  12.668  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -23.741  25.524  14.731  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.000  26.294  13.910  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -22.746  27.449  14.204  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -26.332  24.079   9.617  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -25.650  25.056   8.655  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -25.148  24.397   7.375  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -23.729  24.797   7.090  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -23.459  24.863   5.773  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -22.870  25.050   7.918  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.521      0.390      6.052
+REMARK INTER + INTRA:          -9.937
+REMARK INTER:                  -9.581
+REMARK INTRA:                  -0.356
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.935  23.198  10.630  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -25.793  23.269   9.362  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -25.827  24.625   8.651  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -25.376  24.560   7.194  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -23.504  24.797   5.768  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.909  24.865   7.052  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -23.117  25.139   7.937  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -24.253  24.524  10.977  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -23.484  24.479  12.301  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -22.676  25.742  12.578  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -23.014  26.307  13.928  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -23.799  25.491  14.655  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -22.644  27.380  14.374  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.442      0.964      1.476
+REMARK INTER + INTRA:          -9.822
+REMARK INTER:                  -9.317
+REMARK INTRA:                  -0.505
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.527  23.703  10.265  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -24.246  23.631  11.104  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -23.555  24.968  11.386  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -23.448  25.296  12.874  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -22.582  27.282  13.822  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -22.245  26.151  13.169  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -21.083  25.926  12.880  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -25.739  25.062   9.594  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -25.894  24.967   8.073  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -24.941  23.968   7.427  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -23.694  24.653   6.948  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -22.825  24.912   7.942  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -23.437  24.963   5.796  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.705      1.498      2.043
+REMARK INTER + INTRA:          -8.741
+REMARK INTER:                  -8.270
+REMARK INTRA:                  -0.471
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.791  23.752  10.910  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -23.685  24.802  11.059  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -23.356  25.229  12.492  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -23.133  24.054  13.442  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -24.540  23.064  15.063  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.923  24.210  14.714  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -24.048  25.213  15.394  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -24.373  22.541  10.072  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -23.511  22.914   8.862  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -24.310  23.069   7.573  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -23.862  24.282   6.810  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -23.150  25.141   7.563  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -24.083  24.518   5.633  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.620      1.454      5.999
+REMARK INTER + INTRA:          -8.616
+REMARK INTER:                  -8.210
+REMARK INTRA:                  -0.406
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.714  22.962   9.540  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -26.355  24.351   9.445  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -25.976  25.180   8.214  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -25.219  24.384   7.153  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -23.388  24.910   5.753  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.787  24.834   7.038  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -23.017  25.104   7.943  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -25.422  22.524  10.978  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -24.822  23.640  11.838  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -25.059  23.449  13.333  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -23.894  23.964  14.128  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -23.261  24.988  13.526  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -23.516  23.545  15.210  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.604      2.450      2.645
+REMARK INTER + INTRA:          -8.591
+REMARK INTER:                  -8.228
+REMARK INTRA:                  -0.364
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -23.910  24.406  10.136  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -24.352  23.880  11.505  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -23.397  24.156  12.670  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -22.767  25.546  12.624  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -23.592  25.540  14.840  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.021  26.313  13.894  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -22.780  27.486  14.115  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -24.904  24.096   9.014  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -24.275  23.338   7.841  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -23.240  22.304   8.271  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -23.808  20.916   8.196  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -22.863  19.972   8.038  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -24.988  20.614   8.268  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.527      3.325      5.264
+REMARK INTER + INTRA:          -8.479
+REMARK INTER:                  -7.875
+REMARK INTRA:                  -0.604
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.395  23.454  10.424  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -26.379  24.269   9.578  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -25.762  25.114   8.460  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -25.156  24.282   7.332  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -23.017  24.975   8.063  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.776  24.760   6.969  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -23.327  24.961   5.855  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -25.893  22.043  10.746  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -25.695  21.054   9.593  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -24.306  21.122   8.968  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -24.120  20.024   7.960  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -23.105  20.261   7.109  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -24.783  19.004   7.873  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.450      2.417      5.492
+REMARK INTER + INTRA:          -8.366
+REMARK INTER:                  -7.710
+REMARK INTRA:                  -0.656
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.480  20.177   8.946  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -23.247  20.778   8.264  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -23.522  21.858   7.213  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -22.985  23.234   7.599  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -23.318  25.554   7.287  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -23.681  24.334   6.843  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -24.491  24.219   5.940  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -25.607  21.189   9.167  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -25.520  21.906  10.518  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -25.519  23.426  10.400  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -24.443  24.027  11.257  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -23.665  24.897  10.587  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -24.247  23.795  12.439  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.401      2.617      6.125
+REMARK INTER + INTRA:          -8.293
+REMARK INTER:                  -7.873
+REMARK INTRA:                  -0.420
+REMARK UNBOUND:                -0.367
+REMARK  Name = J10 Azelaic acid
+REMARK  8 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_2  and  C_4
+REMARK    2  A    between atoms: C_4  and  C_5
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_6  and  C_7
+REMARK    5  A    between atoms: C_7  and  C_8
+REMARK    6  A    between atoms: C_8  and  C_9
+REMARK    7  A    between atoms: C_9  and  C_10
+REMARK    8  A    between atoms: C_10  and  C_11
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.047  24.197  10.617  1.00  0.00    -0.053 C 
+ENDROOT
+BRANCH   1   2
+ATOM      2  C   UNL     1     -25.394  24.306   9.893  1.00  0.00    -0.053 C 
+BRANCH   2   3
+ATOM      3  C   UNL     1     -25.575  23.396   8.675  1.00  0.00    -0.043 C 
+BRANCH   3   4
+ATOM      4  C   UNL     1     -24.537  22.279   8.589  1.00  0.00    +0.045 C 
+BRANCH   4   6
+ATOM      5  O   UNL     1     -25.485  20.868  10.233  1.00  0.00    -0.481 OA
+ATOM      6  C   UNL     1     -25.133  20.940   8.933  1.00  0.00    +0.305 C 
+ATOM      7  O   UNL     1     -25.301  19.988   8.192  1.00  0.00    -0.251 OA
+ENDBRANCH   4   6
+ENDBRANCH   3   4
+ENDBRANCH   2   3
+ENDBRANCH   1   2
+BRANCH   1   8
+ATOM      8  C   UNL     1     -24.166  23.664  12.047  1.00  0.00    -0.053 C 
+BRANCH   8   9
+ATOM      9  C   UNL     1     -23.447  24.538  13.079  1.00  0.00    -0.043 C 
+BRANCH   9  10
+ATOM     10  C   UNL     1     -23.030  25.900  12.536  1.00  0.00    +0.045 C 
+BRANCH  10  11
+ATOM     11  C   UNL     1     -22.228  26.658  13.554  1.00  0.00    +0.305 C 
+ATOM     12  O   UNL     1     -20.900  26.507  13.393  1.00  0.00    -0.481 OA
+ATOM     13  O   UNL     1     -22.673  27.354  14.452  1.00  0.00    -0.251 OA
+ENDBRANCH  10  11
+ENDBRANCH   9  10
+ENDBRANCH   8   9
+ENDBRANCH   1   8
+TORSDOF 8
+ENDMDL

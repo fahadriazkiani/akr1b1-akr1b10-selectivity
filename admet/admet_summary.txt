@@ -1,0 +1,64 @@
+ADMET MERGED ONTO DOCKING RESULTS
+====================================================================================================
+54 compounds.
+
+CALIBRATION - the three reference drugs
+----------------------------------------------------------------------------------------------------
+ID                  SEL      MW  Lip  Bioav     GI  PAINS  Brenk  NAME
+CTRL1             +1.90   319.4    0   0.56   High      1      2  Epalrestat
+CTRL2             +0.78   236.2    0   0.55   High      0      1  Sorbinil
+CTRL3             -0.27   357.4    0   0.56   High      0      1  Tolrestat
+These are real drugs. Whatever they score is the pass mark for this series.
+
+COMPOUNDS WITH NO ABSORPTION PREDICTION
+----------------------------------------------------------------------------------------------------
+   C02: SwissADME returned no BOILED-Egg result. This happens for permanently charged species.
+      SMILES as submitted: Oc1cc(O)c2c(c1)[o+]c(c(c2)O)c1ccc(c(c1)O)O
+   A compound with no absorption prediction cannot be presented as orally available.
+   Check whether the charged form is the one that exists at pH 7.4.
+
+IS THE SELECTIVITY RESULT JUST A SIZE EFFECT?
+----------------------------------------------------------------------------------------------------
+   selectivity vs molecular weight     rho = -0.162, p = 0.235
+   selectivity vs TPSA                 rho = +0.101, p = 0.465
+   selectivity vs rotatable bonds      rho = -0.232, p = 0.0861
+   selectivity vs H-bond donors        rho = +0.055, p = 0.694
+   Weak correlations here mean selectivity is not a restatement of size,
+   so any change in drug-likeness is a separate finding, not the same one.
+
+WHAT REMOVING THE SUGAR DOES TO ORAL DRUG-LIKENESS
+----------------------------------------------------------------------------------------------------
+PAIR                           dSEL               MW     Lipinski        GI absorption
+C07 -> C07_AGLYC              +2.46     478 -> 316       2 -> 0           Low -> High     
+C06 -> C06_C12_AGLYC          +2.06     627 -> 302       3 -> 0           Low -> High     
+C12 -> C06_C12_AGLYC          +1.77     506 -> 302       3 -> 0           Low -> High     
+C10 -> C10_AGLYC              +1.25     464 -> 302       2 -> 0           Low -> High     
+J07 -> J07_AGLYC              +1.12     551 -> 388       2 -> 0           Low -> High     
+C05 -> C05_AGLYC              +0.57     364 -> 202       1 -> 0           Low -> High     
+C09 -> C09_HYD1               -1.13     354 -> 180       1 -> 0           Low -> High     
+C09 -> C09_HYD2               -1.19     354 -> 192       1 -> 0           Low -> Low      
+C01 -> C01_AGLYC              +0.36     406 -> 244       2 -> 0           Low -> High     
+S05 -> S05_AGLYC              -0.13     401 -> 254       0 -> 0          High -> High     
+S04 -> S04_AGLYC              -0.93     382 -> 236       0 -> 0          High -> High     
+S01 -> S01_AGLYC              -0.27     369 -> 222       0 -> 0          High -> High     
+S06 -> S06_AGLYC              -0.81     382 -> 236       0 -> 0          High -> High     
+S03 -> S03_AGLYC              -1.49     385 -> 238       0 -> 0          High -> High     
+S02 -> S02_AGLYC              -0.26     382 -> 236       0 -> 0          High -> High     
+   Gut absorption goes Low to High in 8 of 15 pairs.
+
+PAINS ALERTS
+----------------------------------------------------------------------------------------------------
+   10 of 54 compounds flagged.
+   Epalrestat, an approved drug, is among them. A PAINS alert on a
+   catechol-type polyphenol is expected and is not a disqualification;
+   it means assay interference must be controlled for if this is ever
+   tested experimentally. Report the alerts, do not hide them, and do
+   not use them to rank compounds.
+
+HOW TO USE THIS IN THE PAPER
+----------------------------------------------------------------------------------------------------
+   ADMET here is descriptive, not a selection step. The compounds were
+   chosen by what the plant contains, not by predicted drug-likeness,
+   and nothing was dropped on the basis of these numbers. Say so.
+   These are predictions from models trained mostly on synthetic drug
+   molecules; natural-product glycosides sit outside that training set.

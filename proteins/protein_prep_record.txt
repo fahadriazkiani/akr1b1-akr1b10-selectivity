@@ -1,0 +1,39 @@
+PROTEIN PREPARATION RECORD - for the methods section
+Prepared 2026-11-20 with UCSF ChimeraX 1.12
+
+                        AKR1B1              AKR1B10
+PDB ID                  1US0                1ZUA
+Method                  X-ray               X-ray
+Resolution              0.66 A              1.25 A
+R-free                  -                   0.156
+Chain used              A                   X
+Cofactor (kept)         NDP  (NADPH)        NAP  (NADP+)
+Co-crystal ligand       LDT  (IDD594)       TOL  (tolrestat)
+Other heteroatoms       CIT x2 (citrate)    none
+Alt-location atoms      474                 228
+
+PREPARATION STEPS (identical for both)
+  1. Fetched from RCSB in ChimeraX
+  2. altlocs clean          - collapsed alternate side-chain conformations
+  3. delete solvent         - removed crystallographic waters
+  4. delete :CIT            - removed buffer citrate (1US0 only)
+  5. delete <inhibitor>     - removed co-crystal ligand, saved separately as mol2
+  6. addh                   - added hydrogens
+  7. saved as PDB, converted with: obabel in.pdb -O out.pdbqt -xr
+
+  NADP cofactor was RETAINED in both structures. It forms part of the
+  inhibitor binding site; removing it would invalidate all docking results.
+  Verified post-preparation: 73 atoms in each (48 heavy + 25 H).
+
+DOCKING BOX
+  Centred on the co-crystallised ligand's centre of mass.
+  1US0:   16.30,  -6.73,  14.21
+  1ZUA:  -24.45,  23.85,  11.14
+  Size:  22 x 22 x 22 A for both
+  Exhaustiveness 32, seed 42
+
+SOFTWARE
+  AutoDock Vina   v1.2.7
+  Open Babel      3.2.1
+  UCSF ChimeraX   1.12
+  RDKit           2026.09.2

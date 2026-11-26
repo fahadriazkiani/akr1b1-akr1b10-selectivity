@@ -1,0 +1,55 @@
+ADMET VERIFICATION
+============================================================================================
+Shortlist: 15 compounds.
+
+SwissADME      54 of 54 compounds
+               no absorption prediction for: C02
+pkCSM          53 of 54 compounds
+               rejected by pkCSM: C02
+ProTox         15 of 15 shortlist compounds
+StopTox        15 of 15 shortlist compounds
+Pred-hERG      15 of 15 images present, 15 transcribed
+
+PER COMPOUND
+--------------------------------------------------------------------------------------------
+ID                  SEL  Swiss  pkCSM  ProTox  StopTox  hERG img  hERG read   NAME
+C02               +2.35  yes    NO     yes     yes      yes       yes         Cyanidin
+C07_AGLYC         +2.20  yes    yes    yes     yes      yes       yes         Isorhamnetin (aglycone of 
+C17               +2.11  yes    yes    yes     yes      yes       yes         Morin
+C16               +2.00  yes    yes    yes     yes      yes       yes         Luteolin
+C15               +1.89  yes    yes    yes     yes      yes       yes         Coumarin
+C06_C12_AGLYC     +1.84  yes    yes    yes     yes      yes       yes         Quercetin (aglycone of C06
+C03               +1.74  yes    yes    yes     yes      yes       yes         4-Hydroxybenzoic acid
+C18               +1.58  yes    yes    yes     yes      yes       yes         Apigenin
+C09               +1.51  yes    yes    yes     yes      yes       yes         1-Caffeoylquinic acid
+C10_AGLYC         +1.51  yes    yes    yes     yes      yes       yes         6-Hydroxykaempferol (aglyc
+C19               +1.47  yes    yes    yes     yes      yes       yes         Piperine
+D04               +1.20  yes    yes    yes     yes      yes       yes         beta-Sitosterol
+CTRL1             +1.90  yes    yes    yes     yes      yes       yes         Epalrestat
+CTRL2             +0.78  yes    yes    yes     yes      yes       yes         Sorbinil
+CTRL3             -0.27  yes    yes    yes     yes      yes       yes         Tolrestat
+
+14 of 15 compounds have all four tools collected.
+
+StopTox - acute toxicity and irritation
+--------------------------------------------------------------------------------------------
+ID              oral            dermal          eye             skin sens       
+C02             Non-Toxic (-)   Toxic (+)       Toxic (+)       Sensitizer (+)  
+C07_AGLYC       Non-Toxic (-)   Toxic (+)       Non-Toxic (-)   Sensitizer (+)  
+C17             Non-Toxic (-)   Toxic (+)       Non-Toxic (-)   Sensitizer (+)  
+C16             Non-Toxic (-)   Toxic (+)       Toxic (+)       Sensitizer (+)  
+C15             Non-Toxic (-)   Non-Toxic (-)   Non-Toxic (-)   Sensitizer (+)  
+C06_C12_AGLYC   Non-Toxic (-)   Toxic (+)       Toxic (+)       Sensitizer (+)  
+C03             Non-Toxic (-)   Non-Toxic (-)   Non-Toxic (-)   Non-Sensitizer  
+C18             Non-Toxic (-)   Toxic (+)       Toxic (+)       Sensitizer (+)  
+C09             Non-Toxic (-)   Non-Toxic (-)   Non-Toxic (-)   Sensitizer (+)  
+C10_AGLYC       Non-Toxic (-)   Toxic (+)       Toxic (+)       Sensitizer (+)  
+C19             Toxic (+)       Non-Toxic (-)   Toxic (+)       Sensitizer (+)  
+D04             Non-Toxic (-)   Non-Toxic (-)   Non-Toxic (-)   Non-Sensitizer  
+CTRL1           Non-Toxic (-)   Non-Toxic (-)   Toxic (+)       Sensitizer (+)  
+CTRL2           Non-Toxic (-)   Non-Toxic (-)   Toxic (+)       Non-Sensitizer  
+CTRL3           Toxic (+)       Toxic (+)       Non-Toxic (-)   Non-Sensitizer  
+
+STILL TO DO
+--------------------------------------------------------------------------------------------
+   nothing - every tool is collected and parsed.

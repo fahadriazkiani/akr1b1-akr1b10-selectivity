@@ -1,0 +1,387 @@
+MODEL 1
+REMARK VINA RESULT:    -7.721      0.000      0.000
+REMARK INTER + INTRA:          -8.698
+REMARK INTER:                  -8.398
+REMARK INTRA:                  -0.300
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.592 -11.067  18.436  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      15.739 -11.385  17.503  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      16.431 -12.519  17.713  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      17.635 -12.865  16.929  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      18.214 -13.926  17.146  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      18.151 -11.854  15.944  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      16.998 -11.070  15.305  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      17.587 -10.134  14.236  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      16.090 -10.378  16.385  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      14.809  -9.823  15.695  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      14.607  -8.420  16.255  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      16.032  -7.898  16.441  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      16.759  -9.124  17.022  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      16.141  -6.619  17.305  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      17.391  -5.810  16.941  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      16.171  -6.963  18.799  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      14.999  -5.793  17.065  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      14.845  -5.724  16.110  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.471      2.807      4.205
+REMARK INTER + INTRA:          -8.427
+REMARK INTER:                  -8.209
+REMARK INTRA:                  -0.218
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.212 -10.440  15.833  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.051  -9.850  16.602  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      16.228 -10.691  17.252  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      15.005 -10.226  17.938  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      14.302 -11.035  18.538  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      14.626  -8.778  17.802  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      15.873  -7.887  17.733  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      15.415  -6.419  17.703  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      16.839  -8.319  16.569  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      18.187  -7.554  16.714  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      18.542  -7.065  15.315  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      17.185  -6.732  14.694  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      16.310  -7.909  15.163  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      17.212  -6.525  13.161  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      18.217  -5.436  12.768  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      15.822  -6.153  12.629  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      17.615  -7.742  12.530  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      18.420  -8.076  12.957  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.266      2.277      5.399
+REMARK INTER + INTRA:          -8.204
+REMARK INTER:                  -7.987
+REMARK INTRA:                  -0.217
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.932  -6.542  15.740  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.696  -7.048  16.448  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      17.449  -6.599  17.692  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      16.332  -7.115  18.510  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      16.138  -6.651  19.631  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      15.523  -8.257  17.961  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      15.396  -8.157  16.435  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      14.472  -9.288  15.955  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      16.802  -8.087  15.734  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      16.605  -7.731  14.231  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      17.517  -8.673  13.455  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      17.464  -9.971  14.262  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      17.534  -9.461  15.712  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      18.555 -11.004  13.891  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      18.118 -11.867  12.702  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      18.887 -11.908  15.085  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      19.747 -10.312  13.516  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      19.542  -9.377  13.354  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.266      2.455      5.020
+REMARK INTER + INTRA:          -8.204
+REMARK INTER:                  -7.953
+REMARK INTRA:                  -0.250
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.555  -7.282  17.620  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.977  -7.426  16.175  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      18.406  -6.329  15.527  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      18.736  -6.341  14.087  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      19.148  -5.314  13.551  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      18.471  -7.602  13.312  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      18.713  -8.842  14.181  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      18.530 -10.089  13.300  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      17.855  -8.811  15.498  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      18.331  -9.952  16.445  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      17.065 -10.615  16.971  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      16.101 -10.542  15.786  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      16.350  -9.122  15.245  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      14.625 -10.845  16.138  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      14.390 -10.766  17.651  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      14.209 -12.230  15.627  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      13.785  -9.873  15.512  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      14.147  -8.986  15.663  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.223      1.818      3.190
+REMARK INTER + INTRA:          -8.156
+REMARK INTER:                  -7.840
+REMARK INTRA:                  -0.316
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.606 -11.101  14.079  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      16.470 -11.641  14.917  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      15.831 -12.743  14.485  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      14.640 -13.285  15.172  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      14.110 -14.309  14.747  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      14.073 -12.505  16.324  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      15.185 -11.809  17.118  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      14.548 -11.122  18.337  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      16.067 -10.883  16.203  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      17.318 -10.415  17.004  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      17.459  -8.924  16.726  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      16.012  -8.438  16.623  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      15.345  -9.561  15.808  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      15.851  -7.023  16.018  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      15.917  -7.065  14.487  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      16.927  -6.069  16.551  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      14.574  -6.498  16.388  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      14.674  -5.920  17.161  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.164      1.940      5.414
+REMARK INTER + INTRA:          -8.093
+REMARK INTER:                  -7.776
+REMARK INTRA:                  -0.317
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.842 -10.271  13.255  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.900  -9.139  14.256  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      18.589  -8.033  13.923  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      18.799  -6.919  14.871  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      19.415  -5.921  14.505  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      18.314  -7.092  16.283  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      17.026  -7.923  16.324  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      16.530  -7.969  17.779  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      17.207  -9.320  15.626  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      15.814 -10.000  15.474  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      16.007 -11.449  15.904  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      17.034 -11.356  17.033  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      18.034 -10.321  16.486  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      17.668 -12.708  17.439  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      18.676 -13.185  16.387  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      16.592 -13.783  17.640  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      18.366 -12.547  18.675  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      19.259 -12.210  18.500  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.912      2.002      5.468
+REMARK INTER + INTRA:          -7.819
+REMARK INTER:                  -7.548
+REMARK INTRA:                  -0.270
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.606 -10.670  18.518  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      15.121  -9.736  17.446  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      14.674  -8.467  17.443  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      15.029  -7.508  16.377  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      14.613  -6.354  16.437  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      15.826  -8.016  15.207  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      16.817  -9.101  15.646  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      17.668  -9.496  14.428  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      16.096 -10.289  16.383  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      17.169 -11.219  17.022  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      16.738 -12.643  16.693  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      16.125 -12.520  15.297  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      15.313 -11.217  15.407  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      15.304 -13.751  14.845  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      15.705 -14.195  13.434  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      13.799 -13.454  14.879  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      15.559 -14.838  15.736  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      16.289 -14.604  16.332  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.665      1.825      5.443
+REMARK INTER + INTRA:          -7.549
+REMARK INTER:                  -7.233
+REMARK INTRA:                  -0.316
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.378 -10.962  17.377  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      15.780  -9.638  16.767  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      14.959  -8.586  16.937  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      15.205  -7.281  16.290  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      14.434  -6.347  16.500  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      16.353  -7.174  15.327  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      17.524  -8.063  15.767  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      18.697  -7.824  14.802  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      17.086  -9.563  15.944  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      18.239 -10.353  16.631  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      18.373 -11.657  15.854  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      18.067 -11.250  14.412  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      16.874 -10.293  14.585  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      17.806 -12.435  13.451  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      17.712 -11.958  11.997  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      16.519 -13.178  13.829  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      18.892 -13.359  13.541  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      18.558 -14.263  13.429  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.505      1.902      4.987
+REMARK INTER + INTRA:          -7.375
+REMARK INTER:                  -7.088
+REMARK INTRA:                  -0.288
+REMARK UNBOUND:                -0.300
+REMARK  Name = S02_AGLYC Spiroketone 2 aglycone (aglycone of S02)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_7  and  C_8
+REMARK    3  A    between atoms: C_12  and  C_13
+REMARK    4  A    between atoms: C_13  and  C_14
+REMARK    5  A    between atoms: C_13  and  C_15
+REMARK    6  A    between atoms: C_13  and  O_16
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.215 -10.788  14.256  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.121  -9.519  15.073  1.00  0.00    -0.063 C 
+ATOM      3  C   UNL     1      18.103  -8.609  14.945  1.00  0.00    -0.020 C 
+ATOM      4  C   UNL     1      18.162  -7.390  15.778  1.00  0.00    +0.156 C 
+ATOM      5  O   UNL     1      19.069  -6.580  15.601  1.00  0.00    -0.293 OA
+ATOM      6  C   UNL     1      17.147  -7.234  16.875  1.00  0.00    +0.013 C 
+ATOM      7  C   UNL     1      15.798  -7.837  16.465  1.00  0.00    -0.028 C 
+ATOM      8  C   UNL     1      14.782  -7.548  17.584  1.00  0.00    -0.061 C 
+ATOM      9  C   UNL     1      15.933  -9.347  16.047  1.00  0.00    -0.005 C 
+ATOM     10  C   UNL     1      14.596  -9.821  15.404  1.00  0.00    -0.043 C 
+ATOM     11  C   UNL     1      14.297 -11.183  16.017  1.00  0.00    -0.047 C 
+ATOM     12  C   UNL     1      14.805 -11.050  17.454  1.00  0.00    -0.012 C 
+ATOM     13  C   UNL     1      16.133 -10.295  17.266  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  12  14
+ATOM     14  C   UNL     1      14.931 -12.390  18.217  1.00  0.00    +0.063 C 
+ATOM     15  C   UNL     1      14.558 -12.223  19.695  1.00  0.00    -0.036 C 
+ATOM     16  C   UNL     1      16.354 -12.954  18.111  1.00  0.00    -0.036 C 
+BRANCH  14  17
+ATOM     17  O   UNL     1      14.035 -13.343  17.643  1.00  0.00    -0.389 OA
+ATOM     18  H   UNL     1      13.932 -14.096  18.247  1.00  0.00    +0.000 HD
+ENDBRANCH  14  17
+ENDBRANCH  12  14
+TORSDOF 2
+ENDMDL

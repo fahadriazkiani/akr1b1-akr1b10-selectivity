@@ -1,0 +1,324 @@
+MODEL 1
+REMARK VINA RESULT:    -6.025      0.000      0.000
+REMARK INTER + INTRA:          -6.553
+REMARK INTER:                  -6.553
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.253  -4.677  10.448  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      15.018  -5.614  11.453  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      16.059  -5.942  12.318  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      17.312  -5.351  12.190  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      17.523  -4.418  11.180  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      16.500  -4.074  10.303  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      14.273  -4.314   9.571  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      14.275  -3.455   9.195  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      15.889  -6.854  13.320  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      16.587  -7.435  13.548  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      18.763  -3.856  11.079  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      19.506  -4.292  11.448  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.024      0.073      2.777
+REMARK INTER + INTRA:          -6.552
+REMARK INTER:                  -6.552
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.038  -5.950  12.297  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      15.028  -5.580  11.411  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      15.310  -4.629  10.433  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      16.574  -4.055  10.335  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      17.566  -4.440  11.230  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      17.309  -5.387  12.216  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      15.822  -6.875  13.276  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      15.142  -7.513  13.176  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      14.361  -4.227   9.538  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      13.473  -4.117   9.815  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      18.795  -3.858  11.109  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      18.925  -3.159  10.499  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.992      0.078      3.353
+REMARK INTER + INTRA:          -6.517
+REMARK INTER:                  -6.517
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.067  -5.950  12.315  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      17.337  -5.383  12.222  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      17.576  -4.434  11.231  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      16.571  -4.052  10.347  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      15.311  -4.631  10.459  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      15.048  -5.582  11.439  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      15.773  -6.885  13.264  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      16.385  -7.569  13.453  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      18.799  -3.845  11.091  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      18.982  -3.036  11.526  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      14.347  -4.237   9.577  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      13.560  -4.738   9.489  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.985      0.057      2.746
+REMARK INTER + INTRA:          -6.510
+REMARK INTER:                  -6.510
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.299  -4.625  10.424  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      16.548  -4.021  10.292  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      17.564  -4.386  11.174  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      17.343  -5.333  12.169  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      16.089  -5.922  12.281  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      15.058  -5.575  11.414  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      14.266  -4.310   9.590  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      14.153  -3.427   9.297  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      18.807  -3.828  11.095  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      19.211  -3.701  10.259  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      15.903  -6.847  13.267  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      15.082  -7.291  13.345  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.963      0.069      2.760
+REMARK INTER + INTRA:          -6.486
+REMARK INTER:                  -6.486
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.569  -4.441  11.207  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      17.360  -5.391  12.205  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      16.094  -5.959  12.334  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      15.054  -5.591  11.486  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      15.287  -4.641  10.497  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      16.541  -4.059  10.348  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      18.786  -3.850  11.032  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      19.562  -4.270  11.350  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      15.829  -6.893  13.293  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      16.279  -6.863  14.113  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      14.246  -4.300   9.682  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      14.248  -3.474   9.241  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.947      0.053      3.377
+REMARK INTER + INTRA:          -6.469
+REMARK INTER:                  -6.469
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.548  -4.408  11.137  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      16.517  -4.053  10.268  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      15.270  -4.651  10.430  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      15.048  -5.586  11.437  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      16.091  -5.924  12.292  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      17.346  -5.342  12.151  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      18.791  -3.856  11.029  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      19.217  -3.508  11.788  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      14.223  -4.344   9.609  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      14.370  -4.206   8.695  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      15.842  -6.844  13.268  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      15.140  -7.457  13.167  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -4.890      2.393      3.996
+REMARK INTER + INTRA:          -5.319
+REMARK INTER:                  -5.319
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.857  -6.278  13.969  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      17.956  -7.067  14.682  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      16.637  -7.144  14.238  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      16.220  -6.449  13.107  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      17.137  -5.668  12.412  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      18.458  -5.575  12.835  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      20.161  -6.163  14.354  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      20.422  -5.464  14.922  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      15.710  -7.900  14.895  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      15.590  -8.799  14.664  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      16.697  -4.999  11.307  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      16.047  -5.385  10.753  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -4.860      2.464      4.060
+REMARK INTER + INTRA:          -5.286
+REMARK INTER:                  -5.286
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.624  -7.186  14.362  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      16.178  -6.548  13.206  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      17.083  -5.787  12.470  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      18.409  -5.662  12.873  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      18.832  -6.308  14.030  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      17.947  -7.073  14.783  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      15.785  -7.945  15.124  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      15.542  -7.657  15.982  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      16.704  -5.138  11.330  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      16.463  -4.234  11.365  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      20.138  -6.166  14.400  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      20.602  -6.891  14.769  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -4.854      2.475      4.076
+REMARK INTER + INTRA:          -5.280
+REMARK INTER:                  -5.280
+REMARK INTRA:                   0.000
+REMARK UNBOUND:                 0.000
+REMARK  Name = C08 1,3,5-Trihydroxybenzene (phloroglucinol)
+REMARK  3 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_4  and  O_5
+REMARK    3  A    between atoms: C_7  and  O_8
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.639  -7.179  14.416  1.00  0.00    +0.124 A 
+ATOM      2  C   UNL     1      17.970  -7.062  14.810  1.00  0.00    +0.022 A 
+ATOM      3  C   UNL     1      18.835  -6.298  14.029  1.00  0.00    +0.124 A 
+ATOM      4  C   UNL     1      18.385  -5.660  12.877  1.00  0.00    +0.022 A 
+ATOM      5  C   UNL     1      17.052  -5.791  12.503  1.00  0.00    +0.124 A 
+ATOM      6  C   UNL     1      16.169  -6.549  13.266  1.00  0.00    +0.022 A 
+ENDROOT
+BRANCH   1   7
+ATOM      7  O   UNL     1      15.745  -7.913  15.140  1.00  0.00    -0.507 OA
+ATOM      8  H   UNL     1      16.050  -8.509  15.796  1.00  0.00    +0.000 HD
+ENDBRANCH   1   7
+BRANCH   3   9
+ATOM      9  O   UNL     1      20.149  -6.147  14.364  1.00  0.00    -0.507 OA
+ATOM     10  H   UNL     1      20.814  -6.257  13.714  1.00  0.00    +0.000 HD
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      16.642  -5.155  11.368  1.00  0.00    -0.507 OA
+ATOM     12  H   UNL     1      15.732  -5.136  11.144  1.00  0.00    +0.000 HD
+ENDBRANCH   5  11
+TORSDOF 3
+ENDMDL

@@ -1,0 +1,58 @@
+id,name,priority,mw,rot_bonds,embed,minimise,pdbqt,status
+CTRL1,Epalrestat,ESSENTIAL,319.4,4,ETKDGv3,MMFF94,ok,OK
+CTRL2,Sorbinil,ESSENTIAL,236.2,0,ETKDGv3,MMFF94,ok,OK
+CTRL3,Tolrestat,ESSENTIAL,357.4,4,ETKDGv3,MMFF94,ok,OK
+J07,Tracheloside,HIGH,550.6,10,ETKDGv3,MMFF94,ok,OK
+S01,Hinesol beta-D-fucopyranoside (spirane 1),HIGH,368.5,3,ETKDGv3,MMFF94,ok,OK
+S02,Spiroketone 2,HIGH,382.5,3,ETKDGv3,MMFF94,ok,OK
+S03,Spiroalcohol 3,HIGH,384.5,3,ETKDGv3,MMFF94,ok,OK
+S04,Spiro[4.4]nonane sesquiterpene glycoside (4),HIGH,382.5,4,ETKDGv3,MMFF94,ok,OK
+S05,Hydroperoxy spirane 5,HIGH,400.5,4,ETKDGv3,MMFF94,ok,OK
+S06,Spiroketone 6,HIGH,382.5,3,ETKDGv3,MMFF94,ok,OK
+C02,Cyanidin,MEDIUM,287.2,1,ETKDGv3,MMFF94,ok,OK
+C03,4-Hydroxybenzoic acid,MEDIUM,138.1,1,ETKDGv3,MMFF94,ok,OK
+C04,Syringic acid,MEDIUM,198.2,3,ETKDGv3,MMFF94,ok,OK
+C06,"Quercetin 3,4'-di-O-glucoside",MEDIUM,626.5,7,ETKDGv3,MMFF94,ok,OK
+C07,Isorhamnetin 3-O-glucoside,MEDIUM,478.4,5,ETKDGv3,MMFF94,ok,OK
+C08,"1,3,5-Trihydroxybenzene (phloroglucinol)",MEDIUM,126.1,0,ETKDGv3,MMFF94,ok,OK
+C09,1-Caffeoylquinic acid,MEDIUM,354.3,4,ETKDGv3,MMFF94,ok,OK
+C10,6-Hydroxykaempferol 7-glucoside,MEDIUM,464.4,4,ETKDGv3,MMFF94,ok,OK
+C11,Ferulic acid,MEDIUM,194.2,3,ETKDGv3,MMFF94,ok,OK
+C12,Quercetin-3-O-glucoside-6''-acetate,MEDIUM,506.4,5,ETKDGv3,MMFF94,ok,OK
+C13,2-(Hydroxymethyl)benzoic acid,MEDIUM,152.1,2,ETKDGv3,MMFF94,ok,OK
+C14,Syringaldehyde,MEDIUM,182.2,3,ETKDGv3,MMFF94,ok,OK
+C15,Coumarin,MEDIUM,146.1,0,ETKDGv3,MMFF94,ok,OK
+C16,Luteolin,MEDIUM,286.2,1,ETKDGv3,MMFF94,ok,OK
+C17,Morin,MEDIUM,302.2,1,ETKDGv3,MMFF94,ok,OK
+C18,Apigenin,MEDIUM,270.2,1,ETKDGv3,MMFF94,ok,OK
+D01,Oxyacanthin A,MEDIUM,710.2,40,ETKDGv3,MMFF94,ok,OK
+D04,beta-Sitosterol,MEDIUM,414.7,6,ETKDGv3,MMFF94,ok,OK
+D06,Luteolin 7-O-beta-D-glucopyranoside,MEDIUM,448.4,4,ETKDGv3,MMFF94,ok,OK
+J08,Vanillic acid,MEDIUM,168.1,2,ETKDGv3,MMFF94,ok,OK
+J09,4-(beta-D-glucopyranosyloxy)-3-methoxybenzoic acid,MEDIUM,330.3,5,ETKDGv3,MMFF94,ok,OK
+J10,Azelaic acid,MEDIUM,188.2,8,ETKDGv3,MMFF94,ok,OK
+C01,Shanzhiside methyl ester,LOW,406.4,4,ETKDGv3,MMFF94,ok,OK
+C05,Harpagide,LOW,364.3,3,ETKDGv3,MMFF94,ok,OK
+C20,Dodecanedioic acid,LOW,230.3,11,ETKDGv3,MMFF94,ok,OK
+D02,Oxyacanthin B,LOW,872.3,43,ETKDGv3+randomCoords,MMFF94,ok,OK
+D03,1-Octacosanol,LOW,410.8,26,ETKDGv3,MMFF94,ok,OK
+D05,beta-Sitosterol 3-O-beta-D-glucopyranoside,LOW,576.9,9,ETKDGv3,MMFF94,ok,OK
+J11,(10E12Z)-9-hydroxyoctadeca-10 12-dienoic acid,LOW,296.5,14,ETKDGv3,MMFF94,ok,OK
+J12,(9Z11E)-13-oxooctadeca-9 11-dienoic acid,LOW,294.4,14,ETKDGv3,MMFF94,ok,OK
+J13,(9E11E)-13-oxooctadeca-9 11-dienoic acid,LOW,294.4,14,ETKDGv3,MMFF94,ok,OK
+J14,Linoleic acid,LOW,280.5,14,ETKDGv3,MMFF94,ok,OK
+C19,Piperine,EXCLUDE?,285.3,3,ETKDGv3,MMFF94,ok,OK
+J07_AGLYC,Trachelogenin (aglycone of J07),HIGH,388.4,7,ETKDGv3,MMFF94,ok,OK
+S01_AGLYC,Hinesol (aglycone of S01),HIGH,222.4,1,ETKDGv3,MMFF94,ok,OK
+S02_AGLYC,Spiroketone 2 aglycone (aglycone of S02),HIGH,236.4,1,ETKDGv3,MMFF94,ok,OK
+S03_AGLYC,Spiroalcohol 3 aglycone (aglycone of S03),HIGH,238.4,1,ETKDGv3,MMFF94,ok,OK
+S04_AGLYC,Spiro[4.4]nonane 4 aglycone (aglycone of S04),HIGH,236.4,2,ETKDGv3,MMFF94,ok,OK
+S05_AGLYC,Hydroperoxy spirane 5 aglycone (aglycone of S05),HIGH,254.4,2,ETKDGv3,MMFF94,ok,OK
+S06_AGLYC,Spiroketone 6 aglycone (aglycone of S06),HIGH,236.4,1,ETKDGv3,MMFF94,ok,OK
+C06_C12_AGLYC,Quercetin (aglycone of C06 & C12),MEDIUM,302.2,1,ETKDGv3,MMFF94,ok,OK
+C07_AGLYC,Isorhamnetin (aglycone of C07),MEDIUM,316.3,2,ETKDGv3,MMFF94,ok,OK
+C10_AGLYC,6-Hydroxykaempferol (aglycone of C10),MEDIUM,302.2,1,ETKDGv3,MMFF94,ok,OK
+C09_HYD1,Caffeic acid (hydrolysis product of C09),MEDIUM,180.2,2,ETKDGv3,MMFF94,ok,OK
+C09_HYD2,D-Quinic acid (hydrolysis product of C09),MEDIUM,192.2,1,ETKDGv3,MMFF94,ok,OK
+C01_AGLYC,Shanzhiside methyl ester aglycone (aglycone of C01),LOW,244.2,1,ETKDGv3,MMFF94,ok,OK
+C05_AGLYC,Harpagide aglycone (aglycone of C05),LOW,202.2,0,ETKDGv3,MMFF94,ok,OK

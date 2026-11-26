@@ -1,0 +1,59 @@
+SPECIFICITY POCKET STATISTICS
+==============================================================================
+54 compounds with both a selectivity value and reproducible contacts.
+Selectivity = mean AKR1B10 affinity minus mean AKR1B1 affinity,
+over three docking seeds. Positive favours AKR1B1.
+
+PRIMARY ANALYSIS  (residue set fixed in advance from the alignment)
+------------------------------------------------------------------------------
+Number of the four differing residues contacted, versus selectivity:
+   Spearman rho = +0.627, p = 3.93e-07, n = 54
+
+NULL MODEL  (does it just mean more contacts overall?)
+------------------------------------------------------------------------------
+Total AKR1B1 contacts, versus selectivity:
+   Spearman rho = +0.360, p = 0.00749
+Difference in rho, specific residues minus total count: +0.267
+If these two were similar, the result would carry no information about
+location. The gap is what makes the pocket claim worth making.
+
+CIRCULARITY CONTROL  (selectivity, or just tight binding?)
+------------------------------------------------------------------------------
+   pocket contacts vs selectivity (B10 - B1)   rho = +0.627, p = 3.93e-07
+   pocket contacts vs AKR1B1 affinity          rho = -0.319, p = 0.0188
+   pocket contacts vs AKR1B10 affinity         rho = +0.058, p = 0.679
+Affinities are negative numbers, so a negative rho here means tighter
+binding. Pocket contact should track selectivity more strongly than it
+tracks affinity in either enzyme on its own.
+
+GROUP COMPARISON  (pre-specified four-residue set)
+------------------------------------------------------------------------------
+   contacts the pocket    n = 41  mean +0.70  median +0.44  range -0.74 to +2.35
+   does not               n = 13  mean -0.07  median -0.05  range -0.86 to +0.75
+   Mann-Whitney U = 410, p = 0.00381
+
+EXPLORATORY  (chosen after seeing the data - do not build on these)
+------------------------------------------------------------------------------
+RESIDUE SET                                      rho           p   n hit
+Thr113 + Cys303 (non-conservative only)       +0.737    2.13e-10      28
+Thr113 alone                                  +0.529    3.86e-05      18
+Cys303 alone                                  +0.720     8.6e-10      24
+Ala299 alone                                  +0.178       0.198      15
+Leu300 alone                                  +0.399     0.00281      41
+conserved anion site (Tyr48/Trp20/Val47)      -0.187       0.175      46
+
+These are post-hoc. Report them as a hypothesis for follow-up, with
+the wording making clear they were not pre-specified. The honest
+headline is the primary analysis above.
+
+WHAT THIS SUPPORTS
+------------------------------------------------------------------------------
+Supported: compounds whose predicted binding mode reaches the residues
+   that differ between the two enzymes are predicted to be more
+   selective for AKR1B1, and this is not explained by contact count.
+Not supported: that these residues cause selectivity. Docking gives a
+   hypothesis about mechanism, never a measurement of it. Testing it
+   needs site-directed mutagenesis or an enzyme inhibition assay.
+Remember also: AutoDock Vina systematically over-scores polyphenols,
+   hydroxyl hydrogens are not rotationally optimised, and the NADP
+   cofactor is excluded from the contact analysis.

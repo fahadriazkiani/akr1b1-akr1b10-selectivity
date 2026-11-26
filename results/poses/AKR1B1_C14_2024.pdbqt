@@ -1,0 +1,387 @@
+MODEL 1
+REMARK VINA RESULT:    -5.509      0.000      0.000
+REMARK INTER + INTRA:          -6.653
+REMARK INTER:                  -6.636
+REMARK INTRA:                  -0.017
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.303  -6.926  13.942  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.422  -7.542  13.384  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      18.280  -8.293  14.199  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      18.039  -8.440  15.571  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      16.925  -7.829  16.138  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      16.069  -7.079  15.316  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      15.700  -5.825  11.910  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      15.393  -6.170  13.253  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      19.463  -8.938  13.592  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      19.464 -10.121  13.273  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      16.561  -7.884  17.460  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      17.085  -6.870  18.310  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      14.970  -6.479  15.887  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      14.715  -5.618  15.621  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -5.423      2.511      4.805
+REMARK INTER + INTRA:          -6.550
+REMARK INTER:                  -6.408
+REMARK INTRA:                  -0.142
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.729  -9.576  16.444  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      16.302  -8.774  17.502  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      16.783  -7.464  17.618  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      17.689  -6.934  16.689  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      18.121  -7.726  15.630  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.636  -9.039  15.519  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      14.943 -11.119  16.076  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      16.333 -10.868  16.224  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      16.322  -6.628  18.746  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      15.285  -5.978  18.690  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      19.001  -7.347  14.647  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      19.110  -5.950  14.391  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      18.069  -9.812  14.468  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      17.866  -9.563  13.588  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -5.417      2.277      5.063
+REMARK INTER + INTRA:          -6.543
+REMARK INTER:                  -6.408
+REMARK INTRA:                  -0.135
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.442  -9.751  17.221  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      16.188  -8.443  17.635  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      16.773  -7.372  16.947  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      17.613  -7.583  15.846  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      17.871  -8.883  15.424  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.282  -9.953  16.117  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      14.562 -10.865  18.184  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      15.931 -10.877  17.809  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      16.496  -5.993  17.400  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      15.378  -5.497  17.323  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      18.668  -9.244  14.367  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      19.194  -8.186  13.572  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      17.545 -11.235  15.692  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      18.330 -11.667  15.966  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.398      2.546      4.418
+REMARK INTER + INTRA:          -6.519
+REMARK INTER:                  -6.387
+REMARK INTRA:                  -0.133
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.972  -7.851  15.723  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.582  -7.046  16.793  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      16.654  -7.530  17.724  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      16.104  -8.813  17.605  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      16.486  -9.624  16.542  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.417  -9.133  15.612  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      19.009  -6.110  14.459  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      18.868  -7.492  14.752  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      16.251  -6.665  18.852  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      15.249  -5.962  18.803  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      16.036 -10.897  16.296  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      14.723 -11.210  16.752  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      17.788  -9.944  14.564  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      17.876 -10.867  14.694  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.393      2.298      4.257
+REMARK INTER + INTRA:          -6.514
+REMARK INTER:                  -6.379
+REMARK INTRA:                  -0.135
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.881  -8.786  15.395  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.595  -7.490  15.824  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      16.754  -7.292  16.926  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      16.187  -8.373  17.614  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      16.466  -9.670  17.195  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.310  -9.862  16.090  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      19.309  -8.043  13.631  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      18.686  -9.106  14.335  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      16.460  -5.913  17.366  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      15.338  -5.430  17.283  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      15.988 -10.823  17.767  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      14.612 -10.830  18.136  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      17.579 -11.148  15.684  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      18.186 -11.675  16.167  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.290      2.293      3.288
+REMARK INTER + INTRA:          -6.389
+REMARK INTER:                  -6.251
+REMARK INTRA:                  -0.139
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.489  -9.563  15.275  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      18.072  -8.707  14.342  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      18.294  -7.364  14.673  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      17.940  -6.855  15.930  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      17.357  -7.701  16.869  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.138  -9.046  16.531  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      17.628 -11.464  13.837  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      17.223 -10.890  15.071  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      18.912  -6.470  13.672  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      19.379  -5.380  13.976  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      16.961  -7.348  18.135  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      15.806  -6.521  18.236  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      16.562  -9.873  17.467  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      15.746  -9.636  17.862  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.273      2.264      3.932
+REMARK INTER + INTRA:          -6.369
+REMARK INTER:                  -6.222
+REMARK INTRA:                  -0.147
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.314  -7.658  16.855  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.854  -6.799  15.898  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      18.111  -7.273  14.605  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      17.838  -8.600  14.248  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      17.300  -9.466  15.195  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      17.044  -8.984  16.488  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      15.892  -6.480  18.369  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      17.019  -7.314  18.147  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      18.684  -6.351  13.604  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      19.397  -5.407  13.923  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      16.981 -10.785  14.992  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      17.691 -11.464  13.961  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      16.511  -9.848  17.417  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      16.110 -10.647  17.137  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.263      2.619      4.389
+REMARK INTER + INTRA:          -6.357
+REMARK INTER:                  -6.213
+REMARK INTRA:                  -0.144
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.008  -4.972  12.133  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      16.748  -4.970  11.534  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      15.742  -5.810  12.029  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      15.972  -6.658  13.121  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      17.225  -6.667  13.726  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      18.229  -5.823  13.225  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      18.787  -2.964  11.100  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      19.068  -4.199  11.742  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      14.414  -5.797  11.382  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      14.038  -4.858  10.692  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      17.597  -7.439  14.798  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      16.736  -7.415  15.932  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      19.464  -5.840  13.831  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      19.532  -6.003  14.751  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.223      0.955      3.502
+REMARK INTER + INTRA:          -6.309
+REMARK INTER:                  -6.191
+REMARK INTRA:                  -0.118
+REMARK UNBOUND:                -0.017
+REMARK  Name = C14 Syringaldehyde
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_5  and  C_6
+REMARK    4  A    between atoms: C_9  and  O_10
+REMARK    5  A    between atoms: O_10  and  C_11
+REMARK    6  A    between atoms: C_12  and  O_13
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.717  -8.328  16.166  1.00  0.00    +0.166 A 
+ATOM      2  C   UNL     1      17.728  -9.104  15.598  1.00  0.00    -0.006 A 
+ATOM      3  C   UNL     1      18.083  -8.909  14.257  1.00  0.00    +0.021 A 
+ATOM      4  C   UNL     1      17.442  -7.947  13.466  1.00  0.00    -0.006 A 
+ATOM      5  C   UNL     1      16.433  -7.168  14.022  1.00  0.00    +0.166 A 
+ATOM      6  C   UNL     1      16.082  -7.367  15.367  1.00  0.00    +0.201 A 
+ENDROOT
+BRANCH   1   8
+ATOM      7  C   UNL     1      15.370  -9.464  17.778  1.00  0.00    +0.079 C 
+ATOM      8  O   UNL     1      16.283  -8.424  17.461  1.00  0.00    -0.491 OA
+ENDBRANCH   1   8
+BRANCH   3   9
+ATOM      9  C   UNL     1      19.155  -9.740  13.671  1.00  0.00    +0.150 C 
+ATOM     10  O   UNL     1      19.070 -10.960  13.611  1.00  0.00    -0.296 OA
+ENDBRANCH   3   9
+BRANCH   5  11
+ATOM     11  O   UNL     1      15.719  -6.190  13.374  1.00  0.00    -0.491 OA
+ATOM     12  C   UNL     1      16.164  -5.832  12.070  1.00  0.00    +0.079 C 
+ENDBRANCH   5  11
+BRANCH   6  13
+ATOM     13  O   UNL     1      15.082  -6.591  15.906  1.00  0.00    -0.501 OA
+ATOM     14  H   UNL     1      15.299  -5.871  16.466  1.00  0.00    +0.000 HD
+ENDBRANCH   6  13
+TORSDOF 4
+ENDMDL

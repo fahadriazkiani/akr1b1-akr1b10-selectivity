@@ -1,0 +1,468 @@
+MODEL 1
+REMARK VINA RESULT:    -6.543      0.000      0.000
+REMARK INTER + INTRA:          -8.266
+REMARK INTER:                  -7.882
+REMARK INTRA:                  -0.383
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.163  -7.382  14.432  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      18.507  -8.586  13.953  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      18.152  -9.787  14.507  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      17.064  -9.724  15.437  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      17.234  -8.588  16.454  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      17.393  -7.242  15.713  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      15.959  -6.667  15.605  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      15.067  -7.537  16.496  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      16.037  -8.316  17.382  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      15.387  -9.526  18.039  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      18.531  -6.133  13.727  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      19.498  -5.458  14.051  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      18.085  -4.775  11.880  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      17.676  -5.862  12.711  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      17.043 -10.969  16.121  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      16.660 -10.847  17.003  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      15.444  -6.696  14.279  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      16.108  -7.077  13.682  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      16.487  -7.435  18.423  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      17.019  -6.722  18.037  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -6.140      1.427      2.914
+REMARK INTER + INTRA:          -7.780
+REMARK INTER:                  -7.404
+REMARK INTRA:                  -0.376
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.706  -6.964  15.009  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      16.898  -6.188  16.085  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      16.598  -6.538  17.375  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      16.404  -7.941  17.589  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      15.481  -8.567  16.537  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      16.047  -8.308  15.123  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      16.923  -9.543  14.804  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      16.636 -10.581  15.894  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      15.351 -10.101  16.565  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      15.123 -10.746  17.925  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      17.127  -6.532  13.657  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      18.297  -6.551  13.298  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      16.433  -5.407  11.732  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      16.072  -6.134  12.907  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      15.814  -8.077  18.874  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      14.897  -8.378  18.779  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      18.317  -9.255  14.806  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      18.463  -8.372  15.180  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      14.250 -10.458  15.715  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      14.536 -10.438  14.788  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -6.031      1.662      4.883
+REMARK INTER + INTRA:          -7.649
+REMARK INTER:                  -7.268
+REMARK INTRA:                  -0.381
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.304 -10.148  15.954  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      17.349 -10.880  15.545  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      18.320 -10.456  14.678  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      18.387  -9.036  14.497  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      17.007  -8.415  14.248  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      16.057  -8.769  15.414  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      16.187  -7.595  16.415  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      16.979  -6.494  15.701  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      16.941  -6.878  14.224  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      18.004  -6.158  13.404  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      15.340 -10.663  16.953  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      15.468 -10.461  18.153  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      14.309 -12.744  16.710  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      14.335 -11.359  16.367  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      19.216  -8.810  13.365  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      18.663  -8.720  12.573  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      16.877  -7.951  17.607  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      17.429  -7.206  17.896  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      15.655  -6.507  13.704  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      15.715  -5.635  13.283  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -5.978      1.897      3.477
+REMARK INTER + INTRA:          -7.584
+REMARK INTER:                  -7.240
+REMARK INTRA:                  -0.345
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.826  -7.790  15.524  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      14.959  -7.451  16.489  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      14.451  -8.306  17.429  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      15.174  -9.534  17.582  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      15.487 -10.196  16.234  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      16.271  -9.211  15.337  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      17.764  -9.516  15.610  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      17.807 -10.811  16.428  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      16.417 -11.421  16.271  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      16.118 -12.478  17.326  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      16.381  -6.782  14.591  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      17.463  -6.243  14.778  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      16.216  -6.132  12.355  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      15.551  -6.558  13.544  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      14.349 -10.398  18.350  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      14.432 -11.305  18.017  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      18.418  -8.490  16.348  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      19.236  -8.236  15.892  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      16.355 -12.052  14.982  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      15.441 -12.033  14.656  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -5.872      1.814      3.846
+REMARK INTER + INTRA:          -7.457
+REMARK INTER:                  -7.132
+REMARK INTRA:                  -0.325
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.665  -7.549  15.895  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      17.263  -7.171  14.757  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      18.004  -7.988  13.945  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      17.813  -9.391  14.165  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      17.874  -9.759  15.653  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      16.827  -8.939  16.439  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      15.559  -9.827  16.473  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      15.975 -11.209  15.958  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      17.500 -11.207  16.017  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      18.120 -12.310  15.169  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      15.820  -6.615  16.675  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      14.647  -6.405  16.397  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      16.249  -6.650  18.970  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      16.508  -6.054  17.698  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      18.859 -10.057  13.472  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      18.702 -11.013  13.492  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      14.508  -9.332  15.652  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      14.218 -10.030  15.043  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      17.890 -11.426  17.382  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      17.176 -11.137  17.972  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -5.789      2.381      5.139
+REMARK INTER + INTRA:          -7.357
+REMARK INTER:                  -6.998
+REMARK INTRA:                  -0.359
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.560 -10.671  15.701  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      16.771 -10.842  15.154  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      17.734  -9.874  15.048  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      17.537  -8.734  15.894  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      16.100  -8.202  15.827  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      15.108  -9.328  16.195  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      14.881  -9.186  17.720  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      15.516  -7.856  18.138  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      15.732  -7.096  16.832  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      16.719  -5.946  16.979  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      14.606 -11.796  15.839  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      13.731 -12.018  15.013  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      14.120 -13.746  17.027  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      14.837 -12.514  16.964  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      18.432  -7.730  15.436  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      19.008  -7.453  16.165  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      15.481 -10.234  18.474  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      14.887 -10.492  19.196  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      14.468  -6.546  16.427  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      14.414  -5.618  16.707  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -5.715      1.720      3.407
+REMARK INTER + INTRA:          -7.267
+REMARK INTER:                  -6.903
+REMARK INTRA:                  -0.364
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.810  -7.096  14.031  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      16.514  -6.688  15.273  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      16.606  -7.460  16.400  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      17.400  -8.644  16.257  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      17.052  -9.427  14.985  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      17.210  -8.514  13.748  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      18.660  -8.745  13.257  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      19.202  -9.950  14.033  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      17.968 -10.615  14.638  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      18.313 -11.569  15.774  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      16.751  -6.169  12.876  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      17.716  -5.510  12.515  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      15.424  -5.325  11.151  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      15.524  -6.163  12.302  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      17.134  -9.452  17.395  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      16.176  -9.560  17.497  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      19.514  -7.631  13.492  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      19.333  -6.942  12.833  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      17.322 -11.373  13.603  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      17.927 -11.473  12.851  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -5.613      2.436      4.352
+REMARK INTER + INTRA:          -7.144
+REMARK INTER:                  -6.750
+REMARK INTRA:                  -0.394
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      15.698  -8.815  16.340  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      15.531  -8.589  17.651  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      15.041  -9.496  18.552  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      15.052 -10.857  18.105  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      14.483 -11.008  16.689  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      15.271 -10.109  15.710  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      16.393 -11.012  15.144  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      16.074 -12.443  15.588  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      14.616 -12.398  16.041  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      14.232 -13.596  16.900  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      16.304  -7.799  15.449  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      15.632  -7.081  14.721  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      18.259  -6.570  15.102  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      17.655  -7.781  15.557  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      14.246 -11.590  19.017  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      13.340 -11.645  18.676  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      17.687 -10.665  15.624  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      18.360 -11.009  15.016  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      13.789 -12.411  14.868  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      14.224 -12.928  14.171  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -5.522      1.735      5.290
+REMARK INTER + INTRA:          -7.035
+REMARK INTER:                  -6.895
+REMARK INTRA:                  -0.141
+REMARK UNBOUND:                -0.383
+REMARK  Name = C01_AGLYC Shanzhiside methyl ester aglycone (aglycone of C01)
+REMARK  7 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  O_2
+REMARK    2  A    between atoms: O_2  and  C_3
+REMARK    3  A    between atoms: C_3  and  C_5
+REMARK    4  A    between atoms: C_8  and  O_9
+REMARK    5  A    between atoms: C_12  and  O_13
+REMARK    6  A    between atoms: C_15  and  C_16
+REMARK    7  A    between atoms: C_15  and  O_17
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.050 -10.035  16.589  1.00  0.00    +0.077 C 
+ATOM      2  C   UNL     1      15.812  -9.629  16.901  1.00  0.00    +0.098 C 
+ATOM      3  O   UNL     1      15.207  -8.498  16.421  1.00  0.00    -0.470 OA
+ATOM      4  C   UNL     1      15.822  -7.934  15.256  1.00  0.00    +0.205 C 
+ATOM      5  C   UNL     1      17.345  -7.820  15.400  1.00  0.00    +0.059 C 
+ATOM      6  C   UNL     1      17.945  -9.209  15.712  1.00  0.00    +0.031 C 
+ATOM      7  C   UNL     1      18.317  -9.809  14.334  1.00  0.00    +0.065 C 
+ATOM      8  C   UNL     1      18.177  -8.679  13.309  1.00  0.00    +0.003 C 
+ATOM      9  C   UNL     1      18.122  -7.399  14.140  1.00  0.00    +0.075 C 
+ATOM     10  C   UNL     1      17.572  -6.215  13.357  1.00  0.00    -0.036 C 
+ENDROOT
+BRANCH   1  11
+ATOM     11  C   UNL     1      17.599 -11.313  17.099  1.00  0.00    +0.338 C 
+ATOM     12  O   UNL     1      18.688 -11.744  16.749  1.00  0.00    -0.245 OA
+BRANCH  11  14
+ATOM     13  C   UNL     1      16.535 -13.294  17.726  1.00  0.00    +0.082 C 
+ATOM     14  O   UNL     1      16.753 -11.906  17.976  1.00  0.00    -0.465 OA
+ENDBRANCH  11  14
+ENDBRANCH   1  11
+BRANCH   4  15
+ATOM     15  O   UNL     1      15.267  -6.636  15.092  1.00  0.00    -0.357 OA
+ATOM     16  H   UNL     1      15.765  -6.154  14.415  1.00  0.00    +0.000 HD
+ENDBRANCH   4  15
+BRANCH   7  17
+ATOM     17  O   UNL     1      17.469 -10.883  13.945  1.00  0.00    -0.391 OA
+ATOM     18  H   UNL     1      17.969 -11.715  13.971  1.00  0.00    +0.000 HD
+ENDBRANCH   7  17
+BRANCH   9  19
+ATOM     19  O   UNL     1      19.462  -7.078  14.544  1.00  0.00    -0.388 OA
+ATOM     20  H   UNL     1      19.437  -6.407  15.245  1.00  0.00    +0.000 HD
+ENDBRANCH   9  19
+TORSDOF 5
+ENDMDL

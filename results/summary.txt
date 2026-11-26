@@ -1,0 +1,62 @@
+CARTHAMUS OXYACANTHA - AKR1B1 / AKR1B10 SELECTIVITY
+========================================================================
+54 compounds scored against both targets, 3 seeds each.
+Affinities in kcal/mol; more negative = tighter predicted binding.
+Selectivity = AKR1B10 minus AKR1B1; positive favours aldose reductase.
+
+REFERENCE DRUGS
+---------------
+ID                 AKR1B1   AKR1B10   SELECT    CONF   NAME
+CTRL1               -9.72     -7.82      1.9    HIGH   Epalrestat
+CTRL2               -9.38     -8.61     0.78    HIGH   Sorbinil
+CTRL3               -8.51     -8.78    -0.27  MEDIUM   Tolrestat
+
+SPIRO COMPOUNDS (the novelty)
+-----------------------------
+ID                 AKR1B1   AKR1B10   SELECT    CONF   NAME
+S03                 -8.32     -7.57     0.75    HIGH   Spiroalcohol 3
+S04                 -8.71     -8.01      0.7    HIGH   Spiro[4.4]nonane sesquiterpene glycosi
+S06                 -8.18     -8.07     0.11    HIGH   Spiroketone 6
+S05                 -8.37     -8.29     0.08    HIGH   Hydroperoxy spirane 5
+S05_AGLYC           -7.54      -7.6    -0.05    HIGH   Hydroperoxy spirane 5 aglycone (aglyco
+S04_AGLYC           -7.87      -8.1    -0.23    HIGH   Spiro[4.4]nonane 4 aglycone (aglycone 
+S01                 -8.73     -9.15    -0.41    HIGH   Hinesol beta-D-fucopyranoside (spirane
+S02                 -8.45     -9.06     -0.6    HIGH   Spiroketone 2
+S01_AGLYC           -7.65     -8.32    -0.68    HIGH   Hinesol (aglycone of S01)
+S06_AGLYC           -7.89     -8.59     -0.7    HIGH   Spiroketone 6 aglycone (aglycone of S0
+S03_AGLYC           -7.41     -8.15    -0.74    HIGH   Spiroalcohol 3 aglycone (aglycone of S
+S02_AGLYC           -7.73     -8.59    -0.86    HIGH   Spiroketone 2 aglycone (aglycone of S0
+
+TOP 10 BY SELECTIVITY FOR AKR1B1
+--------------------------------
+ID                 AKR1B1   AKR1B10   SELECT    CONF   NAME
+C02                -10.11     -7.75     2.35    HIGH   Cyanidin
+C07_AGLYC           -10.0      -7.8      2.2    HIGH   Isorhamnetin (aglycone of C07)
+C17                -10.57     -8.47     2.11    HIGH   Morin
+C16                -10.16     -8.16      2.0    HIGH   Luteolin
+CTRL1               -9.72     -7.82      1.9    HIGH   Epalrestat
+C15                  -8.6     -6.71     1.89    HIGH   Coumarin
+C06_C12_AGLYC       -9.99     -8.15     1.84    HIGH   Quercetin (aglycone of C06 & C12)
+C03                  -7.5     -5.76     1.74    HIGH   4-Hydroxybenzoic acid
+C18                -10.17     -8.59     1.58    HIGH   Apigenin
+C09                 -9.28     -7.78     1.51    HIGH   1-Caffeoylquinic acid
+
+TOP 10 TIGHTEST BINDERS TO AKR1B1
+---------------------------------
+ID                 AKR1B1   AKR1B10   SELECT    CONF   NAME
+C17                -10.57     -8.47     2.11    HIGH   Morin
+D04                 -10.3     -9.11      1.2    HIGH   beta-Sitosterol
+C18                -10.17     -8.59     1.58    HIGH   Apigenin
+C16                -10.16     -8.16      2.0    HIGH   Luteolin
+C02                -10.11     -7.75     2.35    HIGH   Cyanidin
+C07_AGLYC           -10.0      -7.8      2.2    HIGH   Isorhamnetin (aglycone of C07)
+C06_C12_AGLYC       -9.99     -8.15     1.84    HIGH   Quercetin (aglycone of C06 & C12)
+C19                 -9.88     -8.41     1.47    HIGH   Piperine
+D05                 -9.84     -9.41     0.44    HIGH   beta-Sitosterol 3-O-beta-D-glucopyrano
+CTRL1               -9.72     -7.82      1.9    HIGH   Epalrestat
+
+SEEDS DISAGREE - treat these as unreliable
+------------------------------------------
+Standard deviation above 0.5 kcal/mol across three runs.
+ID                 AKR1B1   AKR1B10   SELECT    CONF   NAME
+J09                 -7.88     -7.54     0.34  LOW -    4-(beta-D-glucopyranosyloxy)-3-methoxy

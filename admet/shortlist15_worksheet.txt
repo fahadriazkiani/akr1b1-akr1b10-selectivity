@@ -1,0 +1,64 @@
+SHORTLIST FOR pkCSM / ProTox / Pred-hERG
+Top 12 by selectivity plus the three reference drugs.
+Copy the SMILES line only. Tick the box when each tool is done.
+
+ 1. C02  (selectivity +2.35)   Cyanidin
+    SMILES: C1=CC(=C(C=C1C2=[O+]C3=CC(=CC(=C3C=C2O)O)O)O)O
+    [✔ ] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+ 2. C07_AGLYC  (selectivity +2.20)   Isorhamnetin (aglycone of C07)
+    SMILES: COc1cc(-c2oc3cc(O)cc(O)c3c(=O)c2O)ccc1O
+    [ ✔] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+ 3. C17  (selectivity +2.11)   Morin
+    SMILES: Oc1ccc(-c2oc3cc(O)cc(O)c3c(=O)c2O)c(O)c1
+    [✔ ] pkCSM   [✔ ] ProTox   [ ✔] Pred-hERG
+
+ 4. C16  (selectivity +2.00)   Luteolin
+    SMILES: Oc1cc(O)c2c(=O)cc(-c3ccc(O)c(O)c3)oc2c1
+    [✔ ] pkCSM   [ ✔] ProTox   [ ✔] Pred-hERG
+
+ 5. C15  (selectivity +1.89)   Coumarin
+    SMILES: O=c1ccc2ccccc2o1
+    [ ✔] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+ 6. C06_C12_AGLYC  (selectivity +1.84)   Quercetin (aglycone of C06 & C12)
+    SMILES: O=c1c(O)c(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12
+    [✔ ] pkCSM   [✔ ] ProTox   [ ✔] Pred-hERG
+
+ 7. C03  (selectivity +1.74)   4-Hydroxybenzoic acid
+    SMILES: OC(=O)c1ccc(O)cc1
+    [✔] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+ 8. C18  (selectivity +1.58)   Apigenin
+    SMILES: Oc1ccc(-c2cc(=O)c3c(O)cc(O)cc3o2)cc1
+    [✔] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+ 9. C09  (selectivity +1.51)   1-Caffeoylquinic acid
+    SMILES: C1[C@H](C([C@@H](CC1(C(=O)O)OC(=O)/C=C/C2=CC(=C(C=C2)O)O)O)O)O
+    [✔ ] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+10. C10_AGLYC  (selectivity +1.51)   6-Hydroxykaempferol (aglycone of C10)
+    SMILES: O=c1c(O)c(-c2ccc(O)cc2)oc2cc(O)c(O)c(O)c12
+    [✔ ] pkCSM   [✔] ProTox   [✔ ] Pred-hERG
+
+11. C19  (selectivity +1.47)   Piperine
+    SMILES: C1CCN(CC1)C(=O)/C=C/C=C/C2=CC3=C(C=C2)OCO3
+    [✔ ] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+12. D04  (selectivity +1.20)   beta-Sitosterol
+    SMILES: CC[C@H](CC[C@@H](C)[C@H]1CC[C@@H]2[C@@]1(CC[C@H]3[C@H]2CC=C4[C@@]3(CC[C@@H](C4)O)C)C)C(C)C
+    [✔ ] pkCSM   [✔ ] ProTox   [ ] Pred-hERG
+
+13. CTRL1  (selectivity +1.90)   Epalrestat
+    SMILES: C/C(=C\C1=CC=CC=C1)/C=C\2/C(=O)N(C(=S)S2)CC(=O)O
+    [✔ ] pkCSM   [✔] ProTox   [✔ ] Pred-hERG
+
+14. CTRL2  (selectivity +0.78)   Sorbinil
+    SMILES: C1COC2=C([C@]13C(=O)NC(=O)N3)C=C(C=C2)F
+    [✔ ] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+
+15. CTRL3  (selectivity -0.27)   Tolrestat
+    SMILES: CN(CC(=O)O)C(=S)C1=CC=CC2=C1C=CC(=C2C(F)(F)F)OC
+    [✔ ] pkCSM   [✔ ] ProTox   [✔ ] Pred-hERG
+

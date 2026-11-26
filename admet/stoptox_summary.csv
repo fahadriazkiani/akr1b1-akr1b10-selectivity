@@ -1,0 +1,16 @@
+id,name,selectivity,acute_inhalation_toxicity,acute_inhalation_toxicity_conf,acute_oral_toxicity,acute_oral_toxicity_conf,acute_dermal_toxicity,acute_dermal_toxicity_conf,eye_irritation_and_corrosion,eye_irritation_and_corrosion_conf,skin_sensitization,skin_sensitization_conf,skin_irritation_and_corrosion,skin_irritation_and_corrosion_conf
+C02,Cyanidin,2.35,Non-Toxic (-),59.0%,Non-Toxic (-),73.0%,Toxic (+),63.0%,Toxic (+),54.0%,Sensitizer (+),80%,Negative (-),60%
+C07_AGLYC,Isorhamnetin (aglycone of C07),2.2,Non-Toxic (-),58.0%,Non-Toxic (-),74.0%,Toxic (+),66.0%,Non-Toxic (-),70.0%,Sensitizer (+),70%,Negative (-),90%
+C17,Morin,2.11,Non-Toxic (-),68.0%,Non-Toxic (-),70.0%,Toxic (+),65.0%,Non-Toxic (-),50.0%,Sensitizer (+),70%,Negative (-),80%
+C16,Luteolin,2.0,Non-Toxic (-),69.0%,Non-Toxic (-),72.0%,Toxic (+),64.0%,Toxic (+),51.0%,Sensitizer (+),70%,Negative (-),80%
+C15,Coumarin,1.89,Non-Toxic (-),57.0%,Non-Toxic (-),50.0%,Non-Toxic (-),53.0%,Non-Toxic (-),83.0%,Sensitizer (+),80%,Negative (-),70%
+C06_C12_AGLYC,Quercetin (aglycone of C06 & C12),1.84,Non-Toxic (-),69.0%,Non-Toxic (-),72.0%,Toxic (+),64.0%,Toxic (+),51.0%,Sensitizer (+),70%,Negative (-),80%
+C03,4-Hydroxybenzoic acid,1.74,Non-Toxic (-),78.0%,Non-Toxic (-),81.0%,Non-Toxic (-),50.0%,Non-Toxic (-),74.0%,Non-Sensitizer (-),90%,Negative (-),90%
+C18,Apigenin,1.58,Non-Toxic (-),66.0%,Non-Toxic (-),73.0%,Toxic (+),58.0%,Toxic (+),54.0%,Sensitizer (+),60%,Negative (-),70%
+C09,1-Caffeoylquinic acid,1.51,Non-Toxic (-),72.0%,Non-Toxic (-),66.0%,Non-Toxic (-),53.0%,Non-Toxic (-),63.0%,Sensitizer (+),60%,Negative (-),80%
+C10_AGLYC,6-Hydroxykaempferol (aglycone of C10),1.51,Non-Toxic (-),69.0%,Non-Toxic (-),72.0%,Toxic (+),64.0%,Toxic (+),51.0%,Sensitizer (+),70%,Negative (-),80%
+C19,Piperine,1.47,Non-Toxic (-),63.0%,Toxic (+),90.0%,Non-Toxic (-),72.0%,Toxic (+),52.0%,Sensitizer (+),60%,Negative (-),70%
+D04,beta-Sitosterol,1.2,Non-Toxic (-),60.0%,Non-Toxic (-),78.0%,Non-Toxic (-),88.0%,Non-Toxic (-),100.0%,Non-Sensitizer (-),70%,Positive (+),60%
+CTRL1,Epalrestat,1.9,Toxic (+),66.0%,Non-Toxic (-),59.0%,Non-Toxic (-),69.0%,Toxic (+),69.0%,Sensitizer (+),70%,Negative (-),70%
+CTRL2,Sorbinil,0.78,Non-Toxic (-),75.0%,Non-Toxic (-),67.0%,Non-Toxic (-),58.0%,Toxic (+),62.0%,Non-Sensitizer (-),70%,Negative (-),80%
+CTRL3,Tolrestat,-0.27,Non-Toxic (-),63.0%,Toxic (+),71.0%,Toxic (+),54.0%,Non-Toxic (-),52.0%,Non-Sensitizer (-),60%,Negative (-),80%

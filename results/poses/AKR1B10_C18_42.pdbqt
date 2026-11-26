@@ -1,0 +1,450 @@
+MODEL 1
+REMARK VINA RESULT:    -8.610      0.000      0.000
+REMARK INTER + INTRA:         -10.137
+REMARK INTER:                  -9.868
+REMARK INTRA:                  -0.269
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.395  24.130  10.434  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -25.043  23.160  11.096  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -25.013  23.160  12.565  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -25.596  22.302  13.220  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -24.257  24.233  13.221  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -24.166  24.323  14.613  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -23.439  25.355  15.203  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -22.808  26.291  14.389  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -22.892  26.211  13.001  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -23.621  25.175  12.417  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -23.671  25.142  11.046  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -24.389  24.270   6.158  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.260  23.807   6.825  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -23.257  23.761   8.222  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -24.377  24.182   8.959  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -25.506  24.635   8.261  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -25.512  24.683   6.864  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -24.437  24.333   4.798  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.730  23.988   4.288  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -24.767  23.430  15.459  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -25.327  22.763  15.115  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -22.084  27.318  14.920  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -21.152  27.250  14.981  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -8.341      1.338      3.128
+REMARK INTER + INTRA:          -9.829
+REMARK INTER:                  -9.561
+REMARK INTRA:                  -0.268
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.267  24.279  10.898  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -23.511  25.157  11.574  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -23.467  25.077  13.040  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -22.785  25.849  13.707  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -24.273  24.030  13.679  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -24.300  23.868  15.068  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -25.077  22.865  15.642  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -25.822  22.028  14.816  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -25.801  22.179  13.431  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -25.022  23.186  12.863  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -25.038  23.292  11.495  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -24.499  24.385   6.628  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -25.599  24.784   7.379  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -25.528  24.749   8.774  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -24.363  24.312   9.426  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -23.264  23.925   8.644  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -23.333  23.958   7.249  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -24.523  24.402   5.266  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.842  23.976   4.780  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -23.589  24.663  15.926  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -23.345  25.530  15.668  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -26.598  21.031  15.330  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -26.279  20.150  15.344  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -8.298      3.038      6.782
+REMARK INTER + INTRA:          -9.780
+REMARK INTER:                  -9.468
+REMARK INTRA:                  -0.312
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.747  22.897  11.470  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -24.389  22.779  10.183  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -24.936  21.670   9.391  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -24.649  21.521   8.208  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -25.848  20.745  10.073  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -26.424  19.657   9.409  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -27.285  18.797  10.088  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -27.563  19.037  11.431  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -26.995  20.117  12.102  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -26.133  20.974  11.417  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -25.601  22.022  12.125  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -23.195  26.046  13.915  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.887  24.999  14.513  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -24.397  23.968  13.718  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -24.224  23.982  12.324  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -23.514  25.046  11.747  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -23.004  26.077  12.540  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -22.682  27.072  14.650  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -22.120  26.891  15.379  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -26.185  19.376   8.091  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -25.366  19.612   7.703  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -28.398  18.223  12.138  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -28.754  18.514  12.954  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.855      1.602      2.322
+REMARK INTER + INTRA:          -9.272
+REMARK INTER:                  -9.009
+REMARK INTRA:                  -0.263
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.390  22.917  10.592  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -26.209  21.900  10.897  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -26.403  21.543  12.309  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -27.148  20.628  12.645  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -25.669  22.329  13.307  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -25.783  22.071  14.676  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -25.071  22.836  15.597  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -24.247  23.859  15.135  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -24.126  24.126  13.773  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -24.842  23.355  12.857  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -24.686  23.659  11.528  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -24.632  24.075   6.543  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -25.632  24.723   7.260  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -25.884  24.346   8.583  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -25.144  23.320   9.193  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -24.134  22.690   8.451  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -23.880  23.064   7.128  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -24.351  24.408   5.253  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -24.252  23.735   4.607  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -26.578  21.078  15.184  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -26.218  20.230  15.353  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -23.530  24.635  15.997  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -23.957  25.315  16.480  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.824      4.452      5.862
+REMARK INTER + INTRA:          -9.237
+REMARK INTER:                  -8.952
+REMARK INTRA:                  -0.285
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -27.511  23.163  12.368  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -27.554  21.998  13.030  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -28.737  21.685  13.844  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -28.831  20.631  14.463  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -29.807  22.688  13.884  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -30.974  22.488  14.628  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -31.971  23.462  14.645  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -31.788  24.632  13.913  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -30.630  24.841  13.169  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -29.636  23.863  13.156  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -28.515  24.120  12.408  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -24.162  24.247   9.936  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.944  23.812  11.239  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -25.036  23.459  12.038  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -26.348  23.543  11.542  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -26.539  23.975  10.221  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -25.449  24.329   9.421  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -23.129  24.602   9.122  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.011  25.501   8.881  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -31.205  21.358  15.364  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -31.947  20.818  15.176  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -32.734  25.614  13.899  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -33.439  25.575  13.283  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.714      3.106      6.578
+REMARK INTER + INTRA:          -9.111
+REMARK INTER:                  -8.798
+REMARK INTRA:                  -0.313
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.285  22.751  12.791  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -26.143  22.177  13.646  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -26.905  21.000  13.207  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -27.696  20.431  13.951  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -26.680  20.530  11.835  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -27.354  19.419  11.319  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -27.117  18.999  10.012  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -26.202  19.698   9.231  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -25.524  20.806   9.735  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -25.766  21.221  11.044  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -25.073  22.318  11.490  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -23.032  26.212  13.912  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.030  25.800  12.584  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -23.763  24.668  12.214  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -24.497  23.941  13.166  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -24.490  24.385  14.498  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -23.758  25.515  14.870  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -22.332  27.307  14.320  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -22.584  28.160  14.024  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -28.264  18.696  12.043  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -28.521  18.986  12.896  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -25.936  19.327   7.946  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -25.668  19.969   7.319  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.686      2.541      6.529
+REMARK INTER + INTRA:          -9.079
+REMARK INTER:                  -8.772
+REMARK INTRA:                  -0.307
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.589  23.112  11.868  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -25.717  22.483  12.226  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -26.223  21.392  11.381  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -27.245  20.778  11.666  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -25.450  21.064  10.178  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -25.843  20.043   9.307  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -25.087  19.757   8.172  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -23.937  20.500   7.920  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -23.535  21.519   8.781  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -24.297  21.800   9.914  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -23.857  22.813  10.728  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -22.943  26.329  14.158  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.757  25.394  14.787  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -24.298  24.342  14.042  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -24.034  24.222  12.667  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -23.201  25.174  12.060  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -22.660  26.227  12.802  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -22.395  27.371  14.844  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -22.111  28.137  14.383  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -26.964  19.283   9.507  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -27.125  18.534   8.968  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -23.164  20.259   6.823  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -22.475  19.624   6.866  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.518      4.711      6.292
+REMARK INTER + INTRA:          -8.885
+REMARK INTER:                  -8.581
+REMARK INTRA:                  -0.304
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.334  19.856   8.296  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -25.203  19.938   9.314  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -25.620  21.265   9.788  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -26.418  21.398  10.710  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -25.043  22.431   9.109  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -25.374  23.737   9.482  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -24.807  24.822   8.817  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -23.910  24.587   7.778  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -23.574  23.290   7.398  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -24.144  22.209   8.068  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -23.778  20.953   7.654  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -23.000  16.093   6.759  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.378  16.186   8.093  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -23.813  17.414   8.600  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -23.867  18.554   7.780  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -23.489  18.429   6.434  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -23.054  17.203   5.925  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -22.569  14.917   6.221  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -21.717  14.588   6.437  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -26.249  24.024  10.495  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -27.164  24.113  10.313  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -23.329  25.616   7.098  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -22.417  25.798   7.215  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -7.432      2.768      4.803
+REMARK INTER + INTRA:          -8.787
+REMARK INTER:                  -8.519
+REMARK INTRA:                  -0.267
+REMARK UNBOUND:                -0.269
+REMARK  Name = C18 Apigenin
+REMARK  4 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: O_1  and  C_2
+REMARK    2  A    between atoms: C_5  and  C_6
+REMARK    3  A    between atoms: C_11  and  O_12
+REMARK    4  A    between atoms: C_14  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.466  22.578  10.518  1.00  0.00    +0.139 A 
+ATOM      2  C   UNL     1     -25.503  23.272  11.665  1.00  0.00    +0.029 A 
+ATOM      3  C   UNL     1     -26.068  22.637  12.863  1.00  0.00    +0.197 A 
+ATOM      4  O   UNL     1     -26.119  23.224  13.939  1.00  0.00    -0.287 OA
+ATOM      5  C   UNL     1     -26.570  21.265  12.722  1.00  0.00    +0.105 A 
+ATOM      6  C   UNL     1     -27.126  20.571  13.800  1.00  0.00    +0.135 A 
+ATOM      7  C   UNL     1     -27.594  19.270  13.631  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -27.499  18.673  12.377  1.00  0.00    +0.124 A 
+ATOM      9  C   UNL     1     -26.946  19.355  11.296  1.00  0.00    +0.023 A 
+ATOM     10  C   UNL     1     -26.480  20.658  11.472  1.00  0.00    +0.146 A 
+ATOM     11  O   UNL     1     -25.946  21.284  10.374  1.00  0.00    -0.454 OA
+ENDROOT
+BRANCH   1  15
+ATOM     12  C   UNL     1     -23.929  24.268   6.901  1.00  0.00    +0.117 A 
+ATOM     13  C   UNL     1     -23.126  23.411   7.646  1.00  0.00    -0.020 A 
+ATOM     14  C   UNL     1     -23.624  22.858   8.830  1.00  0.00    -0.048 A 
+ATOM     15  C   UNL     1     -24.921  23.161   9.277  1.00  0.00    +0.018 A 
+ATOM     16  C   UNL     1     -25.713  24.021   8.501  1.00  0.00    -0.048 A 
+ATOM     17  C   UNL     1     -25.218  24.575   7.318  1.00  0.00    -0.020 A 
+BRANCH  12  18
+ATOM     18  O   UNL     1     -23.486  24.831   5.742  1.00  0.00    -0.507 OA
+ATOM     19  H   UNL     1     -23.130  24.289   5.065  1.00  0.00    +0.000 HD
+ENDBRANCH  12  18
+ENDBRANCH   1  15
+BRANCH   6  20
+ATOM     20  O   UNL     1     -27.244  21.110  15.053  1.00  0.00    -0.506 OA
+ATOM     21  H   UNL     1     -27.574  20.589  15.758  1.00  0.00    +0.000 HD
+ENDBRANCH   6  20
+BRANCH   8  22
+ATOM     22  O   UNL     1     -27.943  17.402  12.161  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -28.301  16.905  12.871  1.00  0.00    +0.000 HD
+ENDBRANCH   8  22
+TORSDOF 4
+ENDMDL

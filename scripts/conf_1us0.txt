@@ -1,0 +1,16 @@
+# AKR1B1 (aldose reductase) - PDB 1US0, 0.66 A
+# Box centred on IDD594 (residue LDT) as found in the crystal
+# Run vina from the Carthamus Project folder so these relative paths resolve
+
+receptor = proteins/prepared/1us0.pdbqt
+
+center_x = 16.30
+center_y = -6.73
+center_z = 14.21
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+exhaustiveness = 32
+seed = 42

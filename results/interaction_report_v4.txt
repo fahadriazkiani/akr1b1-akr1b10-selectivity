@@ -1,0 +1,161 @@
+INTERACTION FINGERPRINTS - SEED CONSENSUS
+================================================================================================
+Only contacts reproduced in at least 2 of 3 independent docking runs are counted.
+SEL is the docking selectivity; positive favours AKR1B1.
+
+COMPOUND                SEL  n(B1)  n(B10)   DIFF   AKR1B1-ONLY RESIDUES
+------------------------------------------------------------------------------------------------
+C01                   -0.26     12      10      2   HIS110, LYS21
+C01_AGLYC              0.10      6       8     -2   LEU300, TRP79
+  deglycosylation     +0.36   pocket gained: LEU300
+                              other gained: TRP111
+                              lost:         HIS110, LYS21, PHE122, TYR48, VAL47
+
+C05                   -0.10      8      12     -4   TRP111, TYR48, VAL47
+C05_AGLYC              0.47      8      11     -3   
+  deglycosylation     +0.57   pocket gained: none
+                              other gained: CYS298, HIS110, TRP219
+                              lost:         TYR48, VAL47
+
+C06                   -0.22     16      17     -1   ALA299, ASN50, LEU300, PHE121, SER22
+C06_C12_AGLYC          1.84     19      19      0   ALA299, CYS303, LEU300, THR113, TYR309, TYR48, VAL47
+  deglycosylation     +2.06   pocket gained: CYS303, THR113
+                              other gained: PHE115, TRP79, TYR309, VAL47
+                              lost:         ASN50, CYS298, LYS21, PHE121, SER22
+
+C12                    0.07     13      20     -7   LEU300, TRP111
+C06_C12_AGLYC          1.84     19      19      0   ALA299, CYS303, LEU300, THR113, TYR309, TYR48, VAL47
+  deglycosylation     +1.77   pocket gained: ALA299, CYS303, THR113
+                              other gained: PHE115, TYR309
+                              lost:         none
+
+C07                   -0.26     14      16     -2   ALA299, LEU300
+C07_AGLYC              2.20     20      14      6   CYS303, LEU300, PHE115, THR113, TYR309, TYR48, VAL47
+  deglycosylation     +2.46   pocket gained: CYS303, THR113
+                              other gained: PHE115, TRP79, TYR309
+                              lost:         ALA299, CYS298, GLN49
+
+C09                    1.51     18      14      4   CYS303, CYS80, LEU300, PHE115, THR113, TYR309
+C09_HYD1               0.38     15      14      1   ALA299, CYS298, CYS303, LEU300, THR113, TRP219, TYR309
+  deglycosylation     -1.13   pocket gained: ALA299
+                              other gained: CYS298, TRP219
+                              lost:         CYS80, TRP20, TYR48, VAL47
+
+C09                    1.51     18      14      4   CYS303, CYS80, LEU300, PHE115, THR113, TYR309
+C09_HYD2               0.32      8      11     -3   PHE122
+  deglycosylation     -1.19   pocket gained: none
+                              other gained: CYS298, HIS110
+                              lost:         CYS303, CYS80, LEU300, PHE115, THR113, TRP20
+
+C10                    0.26     15      16     -1   ALA299, LEU300, PHE115, TYR309
+C10_AGLYC              1.51     17      13      4   CYS303, LEU300, PHE115, THR113, TYR309
+  deglycosylation     +1.25   pocket gained: CYS303, THR113
+                              other gained: TYR48
+                              lost:         ALA299
+
+J07                   -0.37     20      18      2   CYS298, GLN49, PHE121, VAL47
+J07_AGLYC              0.75     18      17      1   CYS298, LEU300, TRP219, TYR309
+  deglycosylation     +1.12   pocket gained: LEU300
+                              other gained: PHE115, TYR309
+                              lost:         GLN49, HIS110, LYS21, PHE121, PRO218
+
+S01                   -0.41     10      13     -3   LYS21, TRP111, VAL47
+S01_AGLYC             -0.68     15      10      5   ALA299, HIS110, LEU300, TRP111
+  deglycosylation     -0.27   pocket gained: ALA299, LEU300
+                              other gained: CYS298, HIS110, TRP219, TRP79
+                              lost:         LYS21, TRP20, VAL47
+
+S02                   -0.60     12      14     -2   PRO218, VAL47
+S02_AGLYC             -0.86      7      10     -3   HIS110, TRP111
+  deglycosylation     -0.26   pocket gained: none
+                              other gained: HIS110, TRP111
+                              lost:         PRO218, TRP219, TRP79, VAL47
+
+S03                    0.75     11      13     -2   CYS298, GLN49, VAL47
+S03_AGLYC             -0.74      9      12     -3   CYS298, LEU300, TRP111
+  deglycosylation     -1.49   pocket gained: LEU300
+                              other gained: TRP219, TRP79
+                              lost:         GLN49, TYR48
+
+S04                    0.70     10      12     -2   CYS298, GLN49, LEU300, PHE121, TRP111
+S04_AGLYC             -0.23      9      13     -4   LEU300, TRP111
+  deglycosylation     -0.93   pocket gained: none
+                              other gained: none
+                              lost:         GLN49, PHE121
+
+S05                    0.08     11      15     -4   
+S05_AGLYC             -0.05      9      12     -3   CYS298
+  deglycosylation     -0.13   pocket gained: none
+                              other gained: CYS298, HIS110, TRP219, TRP79
+                              lost:         GLN49, LYS21, TYR48, VAL47
+
+S06                    0.11      9      13     -4   LYS21
+S06_AGLYC             -0.70      8      12     -4   CYS298, LEU300, TRP111
+  deglycosylation     -0.81   pocket gained: LEU300
+                              other gained: CYS298, TRP219
+                              lost:         GLN49, LYS21, PHE122
+
+
+================================================================================================
+THE SPECIFICITY POCKET TEST
+================================================================================================
+The two enzymes differ at four contact positions, fixed from the
+sequence alignment before any of this was run:
+   Thr113 -> Gln,  Ala299 -> Asn,  Leu300 -> Val,  Cys303 -> Ser
+
+The question: when the sugar is removed and selectivity for AKR1B1
+increases, is the molecule reaching INTO this pocket?
+
+PAIR                              dSEL  POCKET   WHICH
+------------------------------------------------------------------------------------------------
+C07 -> C07_AGLYC                 +2.46       2   CYS303, THR113
+C06 -> C06_C12_AGLYC             +2.06       2   CYS303, THR113
+C12 -> C06_C12_AGLYC             +1.77       3   ALA299, CYS303, THR113
+C10 -> C10_AGLYC                 +1.25       2   CYS303, THR113
+J07 -> J07_AGLYC                 +1.12       1   LEU300
+C05 -> C05_AGLYC                 +0.57       0   -
+C01 -> C01_AGLYC                 +0.36       1   LEU300
+S05 -> S05_AGLYC                 -0.13       0   -
+S02 -> S02_AGLYC                 -0.26       0   -
+S01 -> S01_AGLYC                 -0.27       2   ALA299, LEU300
+S06 -> S06_AGLYC                 -0.81       1   LEU300
+S04 -> S04_AGLYC                 -0.93       0   -
+C09 -> C09_HYD1                  -1.13       1   ALA299
+C09 -> C09_HYD2                  -1.19       0   -
+S03 -> S03_AGLYC                 -1.49       1   LEU300
+
+Spearman correlation between pocket residues gained and the
+change in selectivity:  rho = +0.552, p = 0.0329, n = 15
+
+This uses no cut-off and no grouping, so it cannot be tuned after
+the fact. With n of this size, read it as support for the pattern,
+not as proof of a mechanism.
+
+================================================================================================
+BY CHEMOTYPE
+================================================================================================
+flavonoid/phenolic glycoside  (9 pairs)
+   mean change in selectivity: +0.81 kcal/mol   (range -1.19 to +2.46)
+   pocket residues gained: mean 1.3 of 4
+   gained:  CYS303 (4/9), PHE115 (4/9), THR113 (4/9), TYR309 (4/9), CYS298 (3/9), LEU300 (2/9), HIS110 (2/9), TRP219 (2/9)
+   lost:    VAL47 (4/9), LYS21 (3/9), TYR48 (3/9), HIS110 (2/9), CYS298 (2/9), PHE121 (2/9)
+
+sesquiterpene glycoside  (6 pairs)
+   mean change in selectivity: -0.65 kcal/mol   (range -1.49 to -0.13)
+   pocket residues gained: mean 0.7 of 4
+   gained:  TRP219 (4/6), CYS298 (3/6), HIS110 (3/6), LEU300 (3/6), TRP79 (3/6), ALA299 (1/6), TRP111 (1/6)
+   lost:    GLN49 (4/6), LYS21 (3/6), VAL47 (3/6), TYR48 (2/6), TRP20 (1/6), PRO218 (1/6)
+
+================================================================================================
+WHAT THIS CAN AND CANNOT SUPPORT
+================================================================================================
+Can:  that the predicted binding modes of the aglycones occupy a
+      region lined by the residues that differ between the enzymes,
+      while the glycosides do not, and that this tracks the change
+      in predicted selectivity.
+Cannot: that these residues determine selectivity. That needs
+      mutagenesis or an enzyme assay. Docking contacts are a
+      hypothesis about why, not a measurement of it.
+Also note: hydroxyl hydrogens sit where Vina left them and are not
+      rotationally optimised, so some hydrogen bonds may be missed;
+      the NADP cofactor is excluded from the contact analysis.

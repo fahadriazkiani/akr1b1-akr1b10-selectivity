@@ -1,0 +1,882 @@
+MODEL 1
+REMARK VINA RESULT:    -7.931      0.000      0.000
+REMARK INTER + INTRA:         -14.041
+REMARK INTER:                 -12.336
+REMARK INTRA:                  -1.705
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.942  21.892  10.996  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -25.179  22.975  10.756  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -24.525  23.701  11.741  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -24.699  23.342  13.053  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -24.052  24.119  14.013  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -24.190  23.801  15.361  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -24.963  22.717  15.767  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -25.606  21.943  14.802  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -25.475  22.254  13.444  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -26.134  21.460  12.402  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -26.804  20.470  12.690  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -24.903  23.474   9.392  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -25.887  24.137   8.635  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -25.618  24.585   7.337  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -24.356  24.379   6.798  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -23.371  23.741   7.546  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -23.630  23.290   8.833  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -24.031  24.786   5.534  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -24.708  24.939   4.904  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -22.130  23.544   7.008  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -21.942  22.754   6.539  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -23.542  24.586  16.267  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -24.031  25.050  16.919  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -26.351  20.889  15.260  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -26.773  20.315  14.651  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -26.603  21.178  10.016  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -24.274  18.738   8.688  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.013  19.959   8.846  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -26.036  19.867   9.832  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -27.168  18.932   9.342  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -26.614  17.731   8.551  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -25.140  17.467   8.896  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -27.926  18.432  10.461  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -27.662  18.902  11.267  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -26.763  17.950   7.145  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -27.525  17.448   6.818  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -25.031  17.075  10.275  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -25.138  17.855  10.843  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -23.623  18.788   7.299  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -23.149  17.484   6.933  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -23.022  15.707   5.412  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -23.689  16.997   5.783  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -24.590  17.518   5.142  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.813      2.203      7.251
+REMARK INTER + INTRA:         -13.857
+REMARK INTER:                 -11.576
+REMARK INTRA:                  -2.281
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.965  18.766  10.203  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -25.859  19.501   9.079  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -26.409  19.140   7.857  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -27.058  17.936   7.755  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -27.566  17.596   6.501  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -28.236  16.388   6.336  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -28.410  15.512   7.405  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -27.902  15.858   8.655  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -27.225  17.070   8.832  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -26.681  17.469  10.135  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -26.829  16.758  11.126  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -25.190  20.818   9.044  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -23.856  20.957   8.618  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -23.228  22.209   8.610  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -23.941  23.326   9.019  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -25.267  23.201   9.425  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -25.897  21.964   9.439  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.384  24.574   9.041  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -22.801  24.814   9.735  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -25.963  24.307   9.824  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -25.925  25.094   9.315  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -28.715  16.093   5.095  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -29.634  16.166   4.919  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -28.104  14.960   9.668  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -27.893  15.194  10.551  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -25.407  19.121  11.414  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -27.315  21.701  13.102  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -26.280  21.062  12.338  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -26.390  19.643  12.328  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -26.076  19.072  13.732  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -26.623  19.978  14.852  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -27.760  20.876  14.338  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -26.653  17.760  13.882  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -26.870  17.607  14.814  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -25.572  20.776  15.405  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -25.882  21.688  15.516  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -28.879  20.061  13.950  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -28.560  19.275  13.481  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -26.794  23.095  13.478  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -25.590  23.380  12.750  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -23.517  24.470  12.731  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -24.529  23.713  13.536  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -24.411  23.449  14.723  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.605      1.852      2.717
+REMARK INTER + INTRA:         -13.533
+REMARK INTER:                 -12.084
+REMARK INTRA:                  -1.449
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.651  19.992   9.982  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -25.930  21.086  10.294  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -25.660  21.497  11.592  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -26.200  20.789  12.635  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -25.932  21.255  13.921  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -26.451  20.577  15.020  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -27.232  19.436  14.855  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -27.495  18.974  13.567  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -26.979  19.649  12.455  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -27.231  19.188  11.086  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -27.885  18.170  10.871  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -25.288  21.940   9.273  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -24.056  21.593   8.688  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -23.449  22.423   7.737  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -24.085  23.598   7.363  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -25.313  23.940   7.921  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -25.920  23.125   8.867  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.543  24.454   6.445  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -23.000  24.121   5.757  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -25.932  25.099   7.544  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -26.009  25.315   6.635  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -26.167  21.067  16.259  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -26.145  21.993  16.403  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -28.266  17.848  13.466  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -28.051  17.086  13.967  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -26.930  19.592   8.690  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -24.324  17.581   7.170  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.174  18.701   7.462  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -26.242  18.374   8.345  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -27.258  17.448   7.634  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -26.556  16.437   6.707  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -25.088  16.232   7.113  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -28.036  16.718   8.602  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -28.096  15.788   8.335  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -26.639  16.869   5.345  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -26.749  16.098   4.767  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -25.029  15.631   8.418  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -24.165  15.207   8.541  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -23.598  17.905   5.858  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -23.443  16.711   5.076  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -24.372  15.500   3.300  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -23.875  16.825   3.791  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -23.873  17.851   3.127  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.470      3.413      4.896
+REMARK INTER + INTRA:         -13.324
+REMARK INTER:                 -11.943
+REMARK INTRA:                  -1.381
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -27.144  22.033  12.655  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -27.145  23.198  11.980  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -28.142  24.158  12.085  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -29.229  23.898  12.880  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -30.223  24.874  12.930  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -31.349  24.667  13.721  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -31.499  23.500  14.465  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -30.501  22.529  14.412  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -29.365  22.726  13.619  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -28.293  21.728  13.542  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -28.346  20.690  14.200  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -26.038  23.610  11.091  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -24.748  23.867  11.589  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -23.714  24.277  10.738  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -23.971  24.419   9.383  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -25.240  24.150   8.878  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -26.272  23.746   9.715  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.008  24.823   8.500  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -22.293  25.350   8.798  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -25.484  24.290   7.540  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -25.855  23.580   7.054  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -32.298  25.645  13.742  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -32.068  26.526  13.514  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -30.700  21.403  15.165  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -31.534  21.248  15.563  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -26.158  21.073  12.540  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -26.906  17.530  12.348  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -26.328  18.772  12.783  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -26.652  19.865  11.930  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -25.944  19.706  10.564  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -25.903  18.234  10.110  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -26.995  17.405  10.804  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -26.622  20.477   9.553  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -26.033  21.175   9.227  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -24.613  17.669  10.367  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -24.572  16.774   9.996  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -28.291  17.876  10.394  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -28.482  17.558   9.497  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -26.077  16.407  12.985  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -24.715  16.833  13.142  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -24.701  17.143  15.464  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -24.126  16.406  14.293  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -23.262  15.546  14.374  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.395      2.870      6.133
+REMARK INTER + INTRA:         -13.207
+REMARK INTER:                 -10.855
+REMARK INTRA:                  -2.353
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.633  20.246   8.825  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -25.666  20.514   9.647  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -26.231  21.772   9.802  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -25.682  22.831   9.126  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -26.259  24.083   9.337  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -25.746  25.196   8.678  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -24.666  25.079   7.808  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -24.095  23.825   7.599  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -24.602  22.699   8.258  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -24.028  21.364   8.060  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -23.095  21.186   7.281  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -26.355  19.470  10.433  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -27.561  18.891   9.995  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -28.214  17.918  10.760  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -27.653  17.515  11.963  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -26.451  18.068  12.396  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -25.798  19.036  11.645  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -28.244  16.575  12.760  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -29.062  16.194  12.507  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -25.904  17.664  13.581  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -26.427  17.195  14.203  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -26.338  26.401   8.913  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -25.898  27.046   9.432  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -23.037  23.770   6.732  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -23.159  23.440   5.864  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -24.063  18.997   8.681  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -26.214  16.445   7.264  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.427  17.178   8.216  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -24.685  18.240   7.625  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -23.558  17.672   6.730  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -24.012  16.405   5.977  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -25.543  16.338   5.869  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -23.141  18.654   5.761  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -23.917  19.131   5.429  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -23.508  15.233   6.627  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -24.177  14.532   6.591  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -26.017  17.430   5.062  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -26.626  17.977   5.582  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -26.503  15.074   7.888  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -25.539  14.789   8.912  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -24.988  14.897  11.186  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -26.065  14.696  10.164  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -27.240  14.490  10.430  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -7.342      2.795      6.158
+REMARK INTER + INTRA:         -13.125
+REMARK INTER:                 -11.777
+REMARK INTRA:                  -1.349
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -24.781  20.035   8.959  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -25.794  20.390   9.772  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -26.306  21.677   9.863  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -25.720  22.674   9.126  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -26.243  23.959   9.273  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -25.691  25.012   8.550  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -24.625  24.803   7.679  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -24.108  23.517   7.536  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -24.654  22.451   8.259  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -24.138  21.084   8.130  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -23.221  20.825   7.354  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -26.519  19.420  10.619  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -27.637  18.712  10.141  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -28.326  17.811  10.961  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -27.887  17.610  12.262  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -26.771  18.292  12.738  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -26.084  19.190  11.933  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -28.520  16.750  13.116  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -28.858  15.936  12.796  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -26.345  18.086  14.021  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -26.444  17.243  14.418  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -26.231  26.251   8.723  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -25.859  26.990   8.281  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -23.062  23.372   6.665  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -22.467  22.654   6.764  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -24.264  18.758   8.879  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -26.234  17.528   6.094  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.884  17.972   7.414  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -24.484  18.169   7.583  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -23.746  16.808   7.556  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -24.370  15.841   6.531  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -25.164  16.602   5.457  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -22.357  16.996   7.220  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -22.164  16.554   6.379  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -25.213  14.892   7.191  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -24.700  14.097   7.403  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -24.268  17.420   4.686  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -23.403  17.455   5.123  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -27.609  16.857   6.200  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -27.601  15.610   5.491  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -29.817  16.139   4.945  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -28.525  15.529   4.494  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -28.339  15.042   3.388  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -7.313      2.145      5.134
+REMARK INTER + INTRA:         -13.079
+REMARK INTER:                 -11.481
+REMARK INTRA:                  -1.598
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -26.226  21.787  11.832  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -26.213  21.804  13.179  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -25.508  22.727  13.939  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -24.728  23.654  13.297  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -24.011  24.541  14.099  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -23.202  25.505  13.504  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -23.100  25.600  12.119  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -23.821  24.712  11.323  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -24.635  23.738  11.910  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -25.411  22.790  11.104  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -25.392  22.840   9.875  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -27.007  20.867  14.000  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -28.406  20.780  13.876  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -29.149  19.902  14.675  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -28.486  19.101  15.594  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -27.101  19.166  15.710  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -26.357  20.036  14.924  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -29.153  18.229  16.408  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -30.069  18.346  16.569  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -26.457  18.371  16.617  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -25.715  17.864  16.351  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -22.517  26.352  14.324  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -21.667  26.658  14.075  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -23.683  24.854   9.968  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -22.833  24.976   9.594  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -26.916  20.860  11.077  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -24.476  18.754   9.416  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.400  19.828   9.656  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -26.145  19.663  10.858  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -27.139  18.485  10.714  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -26.533  17.324   9.901  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -24.997  17.378   9.909  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -27.519  17.986  12.011  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -27.767  17.052  11.938  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -27.023  17.349   8.556  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -27.992  17.378   8.566  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -24.516  17.174  11.249  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -24.460  16.223  11.432  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -24.164  18.764   7.914  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -24.266  17.434   7.384  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -23.527  17.307   5.165  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -24.700  17.378   6.095  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -25.868  17.377   5.736  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -7.245      2.909      6.551
+REMARK INTER + INTRA:         -12.973
+REMARK INTER:                 -11.256
+REMARK INTRA:                  -1.717
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -27.348  19.897  12.687  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -27.614  18.871  11.856  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -28.827  18.197  11.815  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -29.808  18.547  12.707  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -30.998  17.822  12.655  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -32.031  18.133  13.534  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -31.896  19.160  14.465  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -30.705  19.882  14.511  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -29.659  19.577  13.632  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -28.394  20.318  13.649  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -28.222  21.258  14.423  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -26.652  18.389  10.843  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -25.489  17.685  11.206  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -24.575  17.253  10.237  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -24.833  17.518   8.900  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -25.989  18.198   8.530  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -26.899  18.633   9.484  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -23.978  17.130   7.906  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -23.362  17.742   7.552  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -26.236  18.452   7.210  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -25.522  18.529   6.606  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -33.176  17.399  13.451  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -33.214  16.652  12.885  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -30.631  20.881  15.444  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -30.022  21.584  15.329  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -26.137  20.558  12.735  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -25.202  22.456   9.790  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.194  21.441  10.807  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -26.114  21.703  11.862  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -25.640  22.918  12.695  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -25.003  24.005  11.807  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -25.469  23.878  10.348  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -26.747  23.502  13.409  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -26.549  23.518  14.358  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -23.576  23.935  11.879  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -23.221  24.805  12.118  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -26.883  24.128  10.271  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -27.178  24.043   9.351  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -23.861  22.353   9.051  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -24.041  22.678   7.664  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -24.310  24.376   6.074  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -23.617  23.925   7.323  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -22.799  24.593   7.940  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.967      2.522      5.475
+REMARK INTER + INTRA:         -12.542
+REMARK INTER:                 -10.546
+REMARK INTRA:                  -1.997
+REMARK UNBOUND:                -1.705
+REMARK  Name = C12 Quercetin-3-O-glucoside-6''-acetate
+REMARK  14 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_2  and  O_4
+REMARK    3  A    between atoms: O_4  and  C_5
+REMARK    4  A    between atoms: C_5  and  C_6
+REMARK    5  A    between atoms: C_8  and  O_9
+REMARK    6  A    between atoms: O_9  and  C_10
+REMARK    7  A    between atoms: C_11  and  C_12
+REMARK    8  A    between atoms: C_15  and  O_16
+REMARK    9  A    between atoms: C_17  and  O_18
+REMARK   10  A    between atoms: C_23  and  O_24
+REMARK   11  A    between atoms: C_26  and  O_27
+REMARK   12  A    between atoms: C_31  and  O_32
+REMARK   13  A    between atoms: C_33  and  O_34
+REMARK   14  A    between atoms: C_35  and  O_36
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1     -25.807  19.664   9.582  1.00  0.00    +0.214 A 
+ATOM      2  C   UNL     1     -25.080  19.555   8.453  1.00  0.00    +0.181 A 
+ATOM      3  O   UNL     1     -24.315  20.582   7.917  1.00  0.00    -0.451 OA
+ATOM      4  C   UNL     1     -24.331  21.808   8.532  1.00  0.00    +0.147 A 
+ATOM      5  C   UNL     1     -23.576  22.820   7.942  1.00  0.00    +0.023 A 
+ATOM      6  C   UNL     1     -23.551  24.085   8.521  1.00  0.00    +0.124 A 
+ATOM      7  C   UNL     1     -24.268  24.356   9.684  1.00  0.00    +0.022 A 
+ATOM      8  C   UNL     1     -25.019  23.339  10.270  1.00  0.00    +0.135 A 
+ATOM      9  C   UNL     1     -25.052  22.064   9.695  1.00  0.00    +0.109 A 
+ATOM     10  C   UNL     1     -25.828  20.969  10.286  1.00  0.00    +0.238 A 
+ATOM     11  O   UNL     1     -26.457  21.131  11.331  1.00  0.00    -0.283 OA
+ENDROOT
+BRANCH   2  12
+ATOM     12  C   UNL     1     -24.971  18.295   7.689  1.00  0.00    +0.025 A 
+ATOM     13  C   UNL     1     -26.110  17.579   7.279  1.00  0.00    -0.047 A 
+ATOM     14  C   UNL     1     -25.991  16.375   6.574  1.00  0.00    -0.016 A 
+ATOM     15  C   UNL     1     -24.727  15.893   6.270  1.00  0.00    +0.158 A 
+ATOM     16  C   UNL     1     -23.594  16.603   6.655  1.00  0.00    +0.159 A 
+ATOM     17  C   UNL     1     -23.703  17.796   7.357  1.00  0.00    -0.006 A 
+BRANCH  15  18
+ATOM     18  O   UNL     1     -24.542  14.720   5.590  1.00  0.00    -0.503 OA
+ATOM     19  H   UNL     1     -23.816  14.629   5.003  1.00  0.00    +0.000 HD
+ENDBRANCH  15  18
+BRANCH  16  20
+ATOM     20  O   UNL     1     -22.352  16.121   6.349  1.00  0.00    -0.503 OA
+ATOM     21  H   UNL     1     -21.595  16.465   6.783  1.00  0.00    +0.000 HD
+ENDBRANCH  16  20
+ENDBRANCH   2  12
+BRANCH   6  22
+ATOM     22  O   UNL     1     -22.801  25.047   7.913  1.00  0.00    -0.507 OA
+ATOM     23  H   UNL     1     -22.349  25.685   8.430  1.00  0.00    +0.000 HD
+ENDBRANCH   6  22
+BRANCH   8  24
+ATOM     24  O   UNL     1     -25.701  23.662  11.412  1.00  0.00    -0.506 OA
+ATOM     25  H   UNL     1     -26.367  24.321  11.390  1.00  0.00    +0.000 HD
+ENDBRANCH   8  24
+BRANCH   1  26
+ATOM     26  O   UNL     1     -26.578  18.646  10.106  1.00  0.00    -0.453 OA
+BRANCH  26  29
+ATOM     27  C   UNL     1     -24.516  16.312  11.963  1.00  0.00    +0.125 C 
+ATOM     28  O   UNL     1     -25.280  16.891  10.893  1.00  0.00    -0.330 OA
+ATOM     29  C   UNL     1     -25.979  18.069  11.282  1.00  0.00    +0.231 C 
+ATOM     30  C   UNL     1     -27.121  17.714  12.264  1.00  0.00    +0.145 C 
+ATOM     31  C   UNL     1     -26.711  16.587  13.233  1.00  0.00    +0.115 C 
+ATOM     32  C   UNL     1     -25.183  16.483  13.353  1.00  0.00    +0.113 C 
+BRANCH  30  33
+ATOM     33  O   UNL     1     -27.496  18.869  13.038  1.00  0.00    -0.383 OA
+ATOM     34  H   UNL     1     -26.975  18.894  13.856  1.00  0.00    +0.000 HD
+ENDBRANCH  30  33
+BRANCH  31  35
+ATOM     35  O   UNL     1     -27.261  15.337  12.804  1.00  0.00    -0.386 OA
+ATOM     36  H   UNL     1     -28.023  15.112  13.360  1.00  0.00    +0.000 HD
+ENDBRANCH  31  35
+BRANCH  32  37
+ATOM     37  O   UNL     1     -24.664  17.684  13.952  1.00  0.00    -0.386 OA
+ATOM     38  H   UNL     1     -24.993  17.760  14.861  1.00  0.00    +0.000 HD
+ENDBRANCH  32  37
+BRANCH  27  39
+ATOM     39  C   UNL     1     -24.281  14.841  11.597  1.00  0.00    +0.121 C 
+BRANCH  39  40
+ATOM     40  O   UNL     1     -22.902  14.634  11.259  1.00  0.00    -0.462 OA
+BRANCH  40  42
+ATOM     41  C   UNL     1     -23.310  13.872   9.082  1.00  0.00    +0.033 C 
+ATOM     42  C   UNL     1     -22.606  14.869   9.951  1.00  0.00    +0.304 C 
+ATOM     43  O   UNL     1     -21.883  15.762   9.534  1.00  0.00    -0.251 OA
+ENDBRANCH  40  42
+ENDBRANCH  39  40
+ENDBRANCH  27  39
+ENDBRANCH  26  29
+ENDBRANCH   1  26
+TORSDOF 13
+ENDMDL

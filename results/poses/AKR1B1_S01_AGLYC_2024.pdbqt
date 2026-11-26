@@ -1,0 +1,378 @@
+MODEL 1
+REMARK VINA RESULT:    -7.654      0.000      0.000
+REMARK INTER + INTRA:          -8.591
+REMARK INTER:                  -8.325
+REMARK INTRA:                  -0.266
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.869 -10.435  14.600  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.957  -9.501  14.123  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      19.105 -10.029  13.655  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      20.288  -9.236  13.199  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      20.210  -7.768  13.593  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      18.801  -7.205  13.353  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.836  -5.681  13.548  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.727  -7.973  14.211  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      16.302  -7.587  13.710  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      15.468  -7.336  14.962  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.468  -6.703  15.924  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.740  -7.545  15.711  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.006  -6.558  17.392  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      14.892  -7.567  17.707  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      17.124  -6.696  18.431  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      15.444  -5.246  17.527  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      14.556  -5.313  17.914  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 2
+REMARK VINA RESULT:    -7.624      2.229      3.652
+REMARK INTER + INTRA:          -8.558
+REMARK INTER:                  -8.274
+REMARK INTRA:                  -0.284
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      14.612 -11.081  18.391  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      15.748 -11.398  17.446  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      16.421 -12.554  17.608  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      17.598 -12.981  16.789  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      18.175 -11.855  15.942  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      17.059 -11.039  15.272  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      17.694 -10.072  14.260  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.116 -10.376  16.344  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      14.840  -9.830  15.633  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      14.594  -8.442  16.216  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.005  -7.904  16.439  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.756  -9.120  17.012  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.117  -6.603  17.268  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      16.141  -6.923  18.769  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      17.321  -5.724  16.916  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.930  -5.841  17.013  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      14.414  -5.763  17.832  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 3
+REMARK VINA RESULT:    -7.351      2.360      5.288
+REMARK INTER + INTRA:          -8.261
+REMARK INTER:                  -8.015
+REMARK INTRA:                  -0.246
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.838  -6.523  15.937  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.609  -7.100  16.601  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      17.324  -6.732  17.865  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      16.178  -7.256  18.671  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      15.523  -8.482  18.049  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      15.348  -8.307  16.533  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      14.486  -9.462  15.998  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.737  -8.111  15.818  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      16.495  -7.632  14.355  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.440  -8.450  13.481  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.458  -9.811  14.169  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.527  -9.448  15.663  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      18.532 -10.811  13.679  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      18.003 -11.625  12.490  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      19.873 -10.173  13.301  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      18.771 -11.729  14.753  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      19.488 -11.390  15.314  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 4
+REMARK VINA RESULT:    -7.196      2.212      4.630
+REMARK INTER + INTRA:          -8.093
+REMARK INTER:                  -7.804
+REMARK INTRA:                  -0.290
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      18.405 -10.692  16.675  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      16.956 -10.264  16.624  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      15.999 -11.206  16.719  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      14.529 -10.944  16.632  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      14.201  -9.549  16.118  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      15.107  -8.493  16.768  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      14.589  -7.096  16.391  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.624  -8.764  16.440  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      17.512  -7.871  17.359  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      18.594  -7.284  16.460  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      17.864  -7.061  15.138  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.010  -8.333  14.991  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      18.749  -6.709  13.920  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      19.401  -7.975  13.347  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      18.021  -5.960  12.798  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      19.803  -5.864  14.398  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      19.633  -4.948  14.122  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 5
+REMARK VINA RESULT:    -7.144      2.293      4.644
+REMARK INTER + INTRA:          -8.036
+REMARK INTER:                  -7.760
+REMARK INTRA:                  -0.276
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.811 -11.090  14.023  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      16.678 -11.658  14.847  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      16.092 -12.801  14.442  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      14.930 -13.454  15.121  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      14.256 -12.554  16.147  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      15.297 -11.814  17.002  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      14.573 -11.104  18.158  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.215 -10.895  16.112  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      17.433 -10.417  16.960  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.594  -8.929  16.665  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.155  -8.450  16.498  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      15.504  -9.577  15.676  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.971  -7.023  15.932  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      17.011  -6.069  16.535  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      16.022  -6.931  14.403  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.679  -6.568  16.355  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      14.654  -6.521  17.325  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 6
+REMARK VINA RESULT:    -6.998      2.928      4.517
+REMARK INTER + INTRA:          -7.877
+REMARK INTER:                  -7.611
+REMARK INTRA:                  -0.266
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.629  -9.855  13.634  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.633  -8.808  14.725  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      18.412  -7.720  14.575  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      18.563  -6.629  15.587  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      17.992  -6.997  16.950  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      16.633  -7.699  16.809  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      16.003  -7.841  18.204  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.764  -9.034  15.985  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      15.339  -9.541  15.605  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      15.338 -11.041  15.880  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.221 -11.168  17.117  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      17.379 -10.198  16.823  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      16.641 -12.603  17.513  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      15.960 -13.632  16.600  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      18.154 -12.848  17.516  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.159 -12.829  18.844  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      16.912 -12.939  19.446  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 7
+REMARK VINA RESULT:    -6.949      2.936      4.265
+REMARK INTER + INTRA:          -7.824
+REMARK INTER:                  -7.601
+REMARK INTRA:                  -0.223
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.321  -9.722  13.846  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.444  -8.627  14.881  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      18.433  -7.721  14.750  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      18.713  -6.615  15.718  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      17.972  -6.776  17.038  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      16.517  -7.211  16.807  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      15.760  -7.137  18.143  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      16.448  -8.598  16.065  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      14.987  -8.844  15.579  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      14.666 -10.295  15.925  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      15.404 -10.508  17.244  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.751  -9.801  17.011  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      15.497 -11.967  17.746  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      14.617 -12.166  18.987  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      15.144 -13.027  16.697  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      16.856 -12.186  18.147  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      16.952 -11.979  19.091  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 8
+REMARK VINA RESULT:    -6.919      2.302      3.941
+REMARK INTER + INTRA:          -7.792
+REMARK INTER:                  -7.568
+REMARK INTRA:                  -0.223
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      17.446  -7.271  17.598  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      17.884  -7.439  16.161  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      18.323  -6.358  15.487  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      18.738  -6.356  14.050  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      18.337  -7.625  13.311  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      18.614  -8.872  14.164  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      18.406 -10.123  13.294  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.792  -8.838  15.507  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      18.332  -9.945  16.464  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.103 -10.630  17.053  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.107 -10.610  15.897  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      16.289  -9.203  15.301  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      14.652 -11.003  16.242  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      14.304 -12.366  15.629  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      14.335 -11.024  17.741  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      13.799 -10.028  15.628  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      12.876 -10.207  15.873  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL
+MODEL 9
+REMARK VINA RESULT:    -6.645      2.721      4.657
+REMARK INTER + INTRA:          -7.494
+REMARK INTER:                  -7.284
+REMARK INTRA:                  -0.210
+REMARK UNBOUND:                -0.266
+REMARK  Name = S01_AGLYC Hinesol (aglycone of S01)
+REMARK  6 active torsions:
+REMARK  status: ('A' for Active; 'I' for Inactive)
+REMARK    1  A    between atoms: C_1  and  C_2
+REMARK    2  A    between atoms: C_6  and  C_7
+REMARK    3  A    between atoms: C_11  and  C_12
+REMARK    4  A    between atoms: C_12  and  C_13
+REMARK    5  A    between atoms: C_12  and  C_14
+REMARK    6  A    between atoms: C_12  and  O_15
+REMARK                            x       y       z     vdW  Elec       q    Type
+REMARK                         _______ _______ _______ _____ _____    ______ ____
+ROOT
+ATOM      1  C   UNL     1      16.394  -8.005  17.972  1.00  0.00    -0.043 C 
+ATOM      2  C   UNL     1      16.793  -7.966  16.515  1.00  0.00    -0.070 C 
+ATOM      3  C   UNL     1      16.843  -6.774  15.889  1.00  0.00    -0.084 C 
+ATOM      4  C   UNL     1      17.168  -6.580  14.442  1.00  0.00    -0.034 C 
+ATOM      5  C   UNL     1      17.143  -7.878  13.646  1.00  0.00    -0.046 C 
+ATOM      6  C   UNL     1      17.833  -9.013  14.418  1.00  0.00    -0.034 C 
+ATOM      7  C   UNL     1      17.981 -10.227  13.486  1.00  0.00    -0.062 C 
+ATOM      8  C   UNL     1      17.107  -9.295  15.786  1.00  0.00    -0.006 C 
+ATOM      9  C   UNL     1      18.008 -10.219  16.661  1.00  0.00    -0.043 C 
+ATOM     10  C   UNL     1      17.080 -11.277  17.250  1.00  0.00    -0.047 C 
+ATOM     11  C   UNL     1      16.073 -11.519  16.130  1.00  0.00    -0.012 C 
+ATOM     12  C   UNL     1      15.782 -10.100  15.609  1.00  0.00    -0.038 C 
+ENDROOT
+BRANCH  11  13
+ATOM     13  C   UNL     1      14.829 -12.359  16.499  1.00  0.00    +0.063 C 
+ATOM     14  C   UNL     1      13.983 -12.644  15.250  1.00  0.00    -0.036 C 
+ATOM     15  C   UNL     1      15.139 -13.678  17.215  1.00  0.00    -0.036 C 
+BRANCH  13  16
+ATOM     16  O   UNL     1      14.031 -11.560  17.382  1.00  0.00    -0.389 OA
+ATOM     17  H   UNL     1      13.510 -10.926  16.863  1.00  0.00    +0.000 HD
+ENDBRANCH  13  16
+ENDBRANCH  11  13
+TORSDOF 2
+ENDMDL

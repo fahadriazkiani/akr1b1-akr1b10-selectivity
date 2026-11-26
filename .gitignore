@@ -1,0 +1,24 @@
+# Regenerable working files
+results/_diag/
+results/_poses_sdf/
+results/_v3/
+results/_v4/
+figures/complexes/
+
+# Saved web pages: the HTML itself is the record and is kept; the asset
+# folders beside it are browser boilerplate and are large
+admet/**/*_files/
+
+# OS and editor noise
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Conda/venv
+env/
+venv/
+*.bak 
+admet/predherg_manual.csv 
+papers/ 
