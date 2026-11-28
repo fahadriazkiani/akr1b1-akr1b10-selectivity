@@ -4,6 +4,9 @@ A comparative molecular docking study of *Carthamus oxyacantha* constituents
 against human aldose reductase (AKR1B1) and its paralogue AKR1B10.
 
 **Fahad Riaz** — ORCID [0009-0003-6214-8094](https://orcid.org/0009-0003-6214-8094)
+**Fakhra Iqbal** — ORCID [0009-0007-4357-6797](https://orcid.org/0009-0007-4357-6797)
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24625935.svg)](https://doi.org/10.5281/zenodo.24625935)
 
 ---
 
@@ -206,11 +209,15 @@ four-core laptop.
 ## Citing this work
 
 ```
-Riaz, F. (2026). Does reaching the specificity pocket predict
-AKR1B1/AKR1B10 selectivity? A comparative docking study of
-Carthamus oxyacantha constituents. Zenodo.
-https://doi.org/10.5281/zenodo.XXXXXXX
+Riaz, F., & Iqbal, F. (2026). Data and analysis code for: Does reaching
+the specificity pocket predict AKR1B1/AKR1B10 selectivity? A comparative
+docking study of Carthamus oxyacantha constituents. Zenodo.
+https://doi.org/10.5281/zenodo.24625935
 ```
+
+That DOI resolves to the latest version. To cite this exact release
+(v1.0.0) rather than whichever is current, use
+`https://doi.org/10.5281/zenodo.24625936`.
 
 ## Licence
 
