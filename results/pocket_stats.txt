@@ -32,6 +32,19 @@ GROUP COMPARISON  (pre-specified four-residue set)
    does not               n = 13  mean -0.07  median -0.05  range -0.86 to +0.75
    Mann-Whitney U = 410, p = 0.00381
 
+SENSITIVITY  (does the four-residue cutoff change the answer?)
+------------------------------------------------------------------------------
+Five residues lining the site differ between the enzymes. The primary
+set takes the four within 3.93 A of the co-crystal ligand; Cys80 ->
+Pro lies further out, at 4.80 A. If the result depended on where that
+line was drawn, the choice would be doing the work instead of the
+biology, so the wider set is tested here too.
+   four differing residues  (3.93 A cutoff)  rho = +0.627, p = 3.93e-07
+   five differing residues  (4.80 A cutoff)  rho = +0.630, p = 3.38e-07
+   change in rho from adding Cys80           +0.003
+   Cys80 alone                               rho = +0.150, p = 0.28
+   compounds contacting Cys80 at all: 1 of 54
+
 EXPLORATORY  (chosen after seeing the data - do not build on these)
 ------------------------------------------------------------------------------
 RESIDUE SET                                      rho           p   n hit

@@ -49,7 +49,23 @@ OUT_FILE = "results/pocket_stats.txt"
 
 # Fixed from the AKR1B1 / AKR1B10 sequence alignment, in AKR1B1 numbering.
 # Thr113 -> Gln, Ala299 -> Asn, Leu300 -> Val, Cys303 -> Ser.
+#
+# How this set was arrived at, so the choice can be checked rather than taken
+# on trust. Binding-site residues were taken as those with any heavy atom
+# within 5.0 A of the co-crystallised inhibitor (IDD594) in 1US0, which gives
+# 17 residues. Comparing each against AKR1B10 by aligned position (1ZUA
+# numbering runs +1 relative to 1US0) leaves FIVE that differ:
+#
+#     Thr113 -> Gln   2.97 A      Ala299 -> Asn   2.99 A
+#     Leu300 -> Val   3.29 A      Cys303 -> Ser   3.93 A
+#     Cys80  -> Pro   4.80 A
+#
+# The four closest are the pre-specified set. Cys80 sits at the rim, beyond a
+# clear gap (3.93 A -> 4.80 A), and is tested below as a sensitivity check
+# rather than quietly dropped.
 POCKET_ALL = {"THR113", "ALA299", "LEU300", "CYS303"}
+# The fifth differing site residue, excluded from the primary set on distance.
+POCKET_RIM = {"CYS80"}
 # Of those four, Leu300 -> Val is the only conservative substitution
 # (hydrophobic to hydrophobic, no change in hydrogen-bonding capacity).
 POCKET_POLAR = {"THR113", "CYS303"}
@@ -136,6 +152,31 @@ def main():
     if hit and mis:
         u, pu = sps.mannwhitneyu(hit, mis, alternative="two-sided")
         say(f"   Mann-Whitney U = {u:.0f}, p = {pu:.3g}")
+    say("")
+
+    # ------------------------------------------------ sensitivity
+    say("SENSITIVITY  (does the four-residue cutoff change the answer?)")
+    say("-" * 78)
+    say("Five residues lining the site differ between the enzymes. The primary")
+    say("set takes the four within 3.93 A of the co-crystal ligand; Cys80 ->")
+    say("Pro lies further out, at 4.80 A. If the result depended on where that")
+    say("line was drawn, the choice would be doing the work instead of the")
+    say("biology, so the wider set is tested here too.")
+    ext = POCKET_ALL | POCKET_RIM
+    x_ext = [len(contacts[c] & ext) for c in ids]
+    rho_e, p_e = sps.spearmanr(x_ext, y)
+    n_rim = sum(1 for c in ids if contacts[c] & POCKET_RIM)
+    say(f"   four differing residues  (3.93 A cutoff)  rho = {rho:+.3f}, "
+        f"p = {p:.3g}")
+    say(f"   five differing residues  (4.80 A cutoff)  rho = {rho_e:+.3f}, "
+        f"p = {p_e:.3g}")
+    say(f"   change in rho from adding Cys80           {rho_e - rho:+.3f}")
+    x_rim = [len(contacts[c] & POCKET_RIM) for c in ids]
+    if len(set(x_rim)) > 1:
+        r_rim, p_rim = sps.spearmanr(x_rim, y)
+        say(f"   Cys80 alone                               rho = {r_rim:+.3f}, "
+            f"p = {p_rim:.3g}")
+    say(f"   compounds contacting Cys80 at all: {n_rim} of {n}")
     say("")
 
     # ------------------------------------------------ exploratory

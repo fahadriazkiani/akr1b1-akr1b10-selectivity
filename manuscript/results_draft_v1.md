@@ -86,6 +86,14 @@ number of residues contacted gave ρ = +0.360 (p = 0.0075), a margin of +0.267
 below the four-position result (Figure 1b). Both panels use the same compounds
 and the same axis.
 
+**It does not depend on the residue cutoff.** A fifth site residue differs
+between the enzymes, Cys80→Pro, lying further from the ligand (4.80 Å) than
+the four of the primary set (≤ 3.93 Å). Including it changed the correlation
+negligibly, from ρ = +0.627 to ρ = +0.630, because only one of the 54
+compounds contacted that position at all; Cys80 alone showed no significant
+relationship with selectivity (ρ = +0.150, p = 0.28). The margin over the null
+model is likewise unchanged (+0.270 against +0.267).
+
 **It is not simply tight binding.** Pocket contact correlated with selectivity
 far more strongly than with raw affinity in either enzyme: ρ = −0.319
 (p = 0.019) against AKR1B1 affinity, and ρ = +0.058 (p = 0.68, not

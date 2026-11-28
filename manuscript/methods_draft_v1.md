@@ -148,11 +148,23 @@ run-specific.
 
 ### 2.7 The specificity pocket and statistical analysis
 
-AKR1B1 and AKR1B10 differ at four positions lining the inhibitor binding site:
-Thr113→Gln, Ala299→Asn, Leu300→Val and Cys303→Ser. **This residue set was
-fixed from the sequence alignment before any docking result was examined.**
+Binding-site residues were defined as those with any heavy atom within 5.0 Å
+of the co-crystallised inhibitor (IDD594) in 1US0, giving 17 residues. Each
+was compared with its counterpart in AKR1B10 by aligned position, 1ZUA
+numbering running one higher than 1US0 throughout this region. Five of the 17
+differ between the enzymes: Thr113→Gln (2.97 Å from the ligand), Ala299→Asn
+(2.99 Å), Leu300→Val (3.29 Å), Cys303→Ser (3.93 Å) and Cys80→Pro (4.80 Å).
+
+The four closest were taken as the specificity-pocket set, the gap between
+3.93 Å and 4.80 Å providing the cutoff. **This residue set was fixed from the
+sequence alignment before any docking result was examined.** Cys80 was not
+discarded: it is carried through the analysis as a sensitivity test (Section
+3.x), since a result that depended on where that line was drawn would be an
+artefact of the cutoff rather than of the structure.
+
 Residues were matched between enzymes by aligned position, not by name, since
-the names differ at exactly these four positions.
+the names differ at exactly these positions and name-based matching silently
+reports zero contacts in AKR1B10.
 
 The primary analysis was a Spearman rank correlation between the number of
 these four positions a compound contacts in AKR1B1 and its predicted
