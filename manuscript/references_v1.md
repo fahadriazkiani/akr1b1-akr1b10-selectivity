@@ -49,14 +49,18 @@ Aldose reductase inhibitors. *J Enzyme Inhib*. 2001;16(4).
 → tolrestat withdrawal. **Page range missing; note the spelling is
 Costantino, not "Constantino".**
 
-**[C] 7.** *In-Vitro Assessment of a Hypersensitivity Syndrome Associated with
-Sorbinil.* PMID 3083213.
-→ sorbinil hypersensitivity. **Authors, journal, year, volume and pages all
-still needed** — only the title and PMID are established.
+**[V] 7.** Spielberg SP, Shear NH, Cannon M, Hutson NJ, Gunderson K. In-vitro
+assessment of a hypersensitivity syndrome associated with sorbinil.
+*Ann Intern Med*. 1991;114(9):720–724. doi:10.7326/0003-4819-114-9-720
+→ sorbinil hypersensitivity. **Note:** an earlier draft of this list carried
+PMID 3083213 for this reference. That PMID is from the mid-1980s and cannot
+belong to a 1991 *Annals* paper — it was a different record returned by the
+same search. It has been removed; cite by DOI.
 
-**[C] 8.** Epalrestat, an aldose reductase inhibitor, in diabetic neuropathy:
-An Indian perspective. *Ann Indian Acad Neurol*. 2008. PMC2771994.
-→ epalrestat's approval and clinical use. Author list needed.
+**[V] 8.** Sharma SR, Sharma N. Epalrestat, an aldose reductase inhibitor, in
+diabetic neuropathy: an Indian perspective. *Ann Indian Acad Neurol*.
+2008;11(4):231–235. PMC2771994.
+→ epalrestat's approval and clinical use.
 
 **[C] 9.** Endo S, Matsunaga T, Nishinaka T. The role of AKR1B10 in physiology
 and pathophysiology. *Metabolites*. 2021;11(6):332.
@@ -76,10 +80,10 @@ doi:10.1248/cpb.50.788
 → flavonoids as aldose reductase inhibitors; also supports the
 glycoside/aglycone discussion.
 
-**[C] 12.** Interactions between dietary flavonoids and the gut microbiome: a
-comprehensive review. *Br J Nutr*. (Cambridge, article S0007114521003627)
-→ hydrolysis of flavonoid glycosides before absorption. Authors, year, volume
-and pages needed.
+**[V] 12.** Baky MH, Elshahed M, Wessjohann L, Farag MA. Interactions between
+dietary flavonoids and the gut microbiome: a comprehensive review.
+*Br J Nutr*. 2022;128(4):577–591. doi:10.1017/S0007114521003627
+→ hydrolysis of flavonoid glycosides before absorption.
 
 **[C] 13.** Warren GL, Andrews CW, Capelli A-M, Clarke B, LaLonde J,
 Lambert MH, Lindvall M, Nevins N, Semus SF, Senger S, Tedesco G, Wall ID,
@@ -192,10 +196,9 @@ is credited rather than used silently. No change to the tables is required.
 pharmacokinetic and toxicity properties using graph-based signatures.
 *J Med Chem*. 2015;58(9):4066–4072. doi:10.1021/acs.jmedchem.5b00104
 
-**[V] 32.** Banerjee P, et al. ProTox 3.0: a webserver for the prediction of
-toxicity of chemicals. *Nucleic Acids Research*. 2024.
-doi:10.1093/nar/gkae303. PMID 38647086
-→ Full author list `[C]` — confirm.
+**[V] 32.** Banerjee P, Kemmler E, Dunkel M, Preissner R. ProTox 3.0: a
+webserver for the prediction of toxicity of chemicals. *Nucleic Acids
+Research*. 2024;52(W1):W513–W520. doi:10.1093/nar/gkae303. PMID 38647086
 
 **[V] 33.** Borba JVB, Alves VM, Braga RC, Korn DR, Overdahl K, Silva AC,
 Hall SUS, Overdahl E, Kleinstreuer N, Strickland J, Allen D, Andrade CH,
@@ -223,12 +226,21 @@ Knowledgebase. *Nucleic Acids Research*. [current release year]
 
 ## Still outstanding
 
-1. **Sorbinil hypersensitivity (ref 7)** — only title and PMID known.
-2. **Epalrestat (ref 8)** — author list.
-3. **Flavonoid/gut microbiome review (ref 12)** — authors, year, volume, pages.
-4. **Ahmad et al. (ref 17)** — the "20–23" volume notation needs checking.
-5. Author lists for refs 3, 13 and 32.
+1. **Ahmad et al. (ref 17)** — the "20–23" volume notation needs checking
+   against the original. This is the only ethnobotany citation, and it is the
+   one entry whose details rest on a single unverified source.
+2. Author lists for **ref 3 (Cao 1998)** and **ref 13 (Warren 2006)**.
+3. The remaining `[C]` software and server entries — each resolvable in one
+   click on that tool's "how to cite" page.
 
-Resolved since v1: the Dilshad title; the scoring-function citation
-(Warren 2006, with the unsupported clause removed from the text rather than
-cited loosely); the iLOGP decision (keep).
+Resolved: the Dilshad title; the scoring-function citation (Warren 2006, with
+the unsupported clause removed from the text rather than cited loosely); the
+iLOGP decision (keep); sorbinil, epalrestat, the flavonoid/microbiome review
+and the ProTox author list, all now verified against primary sources.
+
+**One correction worth remembering:** the sorbinil entry briefly carried a
+PMID that did not belong to it. Search results return adjacent records, and a
+PMID that looks plausible beside a correct title is exactly the kind of error
+that survives into a reference list unnoticed. Every identifier in this file
+should be internally consistent with its own volume and year — that is what
+caught it.
