@@ -30,7 +30,7 @@
 | 9 | specificity pocket AKR1B1 | Ruiz FX, Parés X, Farrés J (2021) *Metabolites* **11**(12):865 | CANDIDATE |
 | 10 | flavonoid aldose reductase inhibition | Matsuda H, Morikawa T, Toguchida I, Yoshikawa M (2002) *Chem Pharm Bull* **50**(6):788–795 | CANDIDATE |
 | 11 | *C. oxyacantha* ethnobotany | — searching turned up only unidentifiable Pakistan Journal of Botany items. **Better route:** the Dilshad 2015 and Baban 2024 papers will carry ethnobotanical background in their introductions; take a reference from there | **NEEDED** |
-| 12 | Vina scoring bias polyphenols | — see Section D, **the claim itself needs rewording** | **NEEDED** |
+| 12 | docking scoring function limitations *(replaces the withdrawn "Vina scoring bias polyphenols" — claim reworded, see Section D)* | **Preferred:** "Molecular Docking of Natural Products: Critical Appraisal of Current Methodology and Practical Guidelines". *Molecules*, doi:10.3390/molecules31183228 (vol. 31, issue 18, art. 3228) — a natural-product-specific appraisal, which fits this paper better than a generic one. **Fallback:** Warren GL et al. (2006) "A Critical Assessment of Docking Programs and Scoring Functions", *J Med Chem* **49**:5912 | CANDIDATE — located by search; MDPI could not be fetched from here, so open it and confirm it actually supports the reworded claim before citing |
 | 13 | flavonoid glycoside hydrolysis | "Interactions between dietary flavonoids and the gut microbiome: a comprehensive review", *Br J Nutr* (Cambridge, article S0007114521003627) | CANDIDATE — a review is the right form here, since the claim is general |
 | 14 | Baban 2024; Johansen 2011; Dilshad 2015 | see Section B | mixed |
 
@@ -63,10 +63,10 @@ this table.
 | SciPy | Virtanen P. et al. (2020) *Nat Methods* **17**:261–272 | CANDIDATE |
 | SwissADME | Daina A, Michielin O, Zoete V (2017) *Sci Rep* **7**:42717 | CANDIDATE |
 | pkCSM | Pires DEV, Blundell TL, Ascher DB (2015) *J Med Chem* | CANDIDATE |
-| ProTox-3.0 | the server's current paper (*Nucleic Acids Research* web-server issue) | **NEEDED** — version matters, cite 3.0 not an earlier one |
+| ProTox-3.0 | Banerjee P. et al. (2024). ProTox 3.0: a webserver for the prediction of toxicity of chemicals. *Nucleic Acids Research*. doi:10.1093/nar/gkae303. PMID 38647086 | **VERIFIED** — this is the 3.0 paper, not an earlier release. Confirm the full author list before use |
 | StopTox | Borba JVB, Alves VM, Braga RC, Korn DR, Overdahl K, Silva AC, Hall SUS, Overdahl E, Kleinstreuer N, Strickland J, Allen D, Andrade CH, Muratov EN, Tropsha A (2022). STopTox: An in Silico Alternative to Animal Testing for Acute Systemic and Topical Toxicity. *Environ Health Perspect* **130**(2). doi:10.1289/EHP9341 | **VERIFIED** — printed on the footer of every StopTox report in `admet/StopTox/` |
-| Pred-hERG | Braga RC et al., *Molecular Informatics* — check the server page for the current version's citation | **NEEDED** |
-| **1US0** (AKR1B1) | the ultra-high-resolution aldose reductase structure paper; get it from the RCSB entry's "Literature" panel | **NEEDED** — one click at rcsb.org/structure/1US0 |
+| Pred-hERG | Braga RC, Alves VM, Silva MFB, Muratov E, Fourches D, Lião LM, Tropsha A, Andrade CH (2015). Pred-hERG: A Novel web-Accessible Computational Tool for Predicting Cardiac Toxicity. *Molecular Informatics*. doi:10.1002/minf.201500040. PMID 27490970 | **VERIFIED** |
+| **1US0** (AKR1B1) | Howard EI, Sanishvili R, Cachau RE, Mitschler A, Chevrier B, Barth P, Lamour V, Van Zandt M, Sibley E, Bon C, Moras D, Schneider TR, Joachimiak A, Podjarny A (2004). Ultrahigh resolution drug design I: Details of interactions in human aldose reductase–inhibitor complex at 0.66 Å. *Proteins* **55**:792 | **VERIFIED** — read from the RCSB entry's primary-citation panel. The same entry confirms the bound inhibitor is **LDT (IDD594)**, which is the ligand the 5.0 Å pocket definition in Methods §2.7 was computed against |
 | **1ZUA** (AKR1B10) | Gallego O. et al. (2007) *PNAS* **104**(52):20764 | **VERIFIED** — this is the paper that reported 1ZUA |
 
 > Note the convenience in that last row: Gallego 2007 serves as both the
