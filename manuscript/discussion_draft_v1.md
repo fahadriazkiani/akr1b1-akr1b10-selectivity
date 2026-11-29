@@ -129,13 +129,15 @@ quercetin — because they combine the largest predicted selectivity with contac
 at all or most of the four differing positions, which is the mechanism this
 study is about.
 
-Two caveats attach to that shortlist. First, AutoDock Vina is known to
-over-score polyphenols [CITE: Vina scoring bias polyphenols], and every
-compound in it is a polyphenol; their absolute affinities should not be
-trusted. Selectivity is more defensible than affinity here, because it is a
-difference between two scores produced by the same scoring function on two
-closely related proteins, so a systematic bias affecting both largely cancels —
-but this reasoning protects the ranking, not the magnitudes. Second, cyanidin
+Two caveats attach to that shortlist. First, empirical docking scores
+correlate only weakly with measured affinity and tend to favour larger,
+hydrogen-bond-rich ligands [CITE: docking scoring function limitations] — a
+description that fits every compound in this shortlist, all of which are
+polyphenols. Their absolute affinities should not be trusted. Selectivity is
+more defensible than affinity here, because it is a difference between two
+scores produced by the same scoring function on two closely related proteins,
+so a systematic bias affecting both largely cancels — but this reasoning
+protects the ranking, not the magnitudes. Second, cyanidin
 was submitted as the flavylium cation, which predominates only below about
 pH 3 and is not the species present at pH 7.4; three of the five ADMET tools
 could not characterise it. Its position at the top of the table should be
@@ -182,10 +184,14 @@ of one.
 partial cancellation of systematic scoring error in a difference measure
 mitigates this but does not replace it.
 
-**Scoring function bias.** Vina over-scores polyphenols, and the most selective
-compounds here are polyphenols. Hydroxyl hydrogens are not rotationally
-optimised during docking, so some hydrogen bonds are likely missed — a bias
-that falls hardest on exactly these compounds.
+**Scoring function bias.** Empirical scoring functions correlate weakly with
+measured affinity and tend to reward larger, hydrogen-bond-rich ligands, and
+the most selective compounds here are polyphenols, which fit that description.
+Hydroxyl hydrogens are not rotationally optimised during docking, so some
+hydrogen bonds are likely missed — a limitation that falls hardest on exactly
+these compounds. Absolute affinities should therefore carry less weight than
+the selectivity differences, which are less exposed to a bias affecting both
+enzymes equally.
 
 **The cofactor is excluded from the contact analysis**, although NADP⁺ was
 present in both receptors during docking and forms one wall of the inhibitor
