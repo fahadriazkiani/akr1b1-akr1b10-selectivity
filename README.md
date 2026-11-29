@@ -173,12 +173,10 @@ can claim.
 - **No molecular dynamics.** Poses were not refined or stability-tested.
   Selectivity is a *difference* between two scores from one protocol, so
   systematic scoring error partly cancels, but this does not replace MD.
-- **Docking scores correlate weakly with measured affinity**, and empirical
-  scoring functions tend to favour larger, hydrogen-bond-rich ligands — which
-  describes every compound at the top of this ranking. Absolute affinities
-  should not be trusted; the selectivity differences are more defensible,
-  being differences between two scores from the same function applied to two
-  closely related proteins.
+- **Docking predicts binding poses far better than binding affinity.**
+  Absolute affinities should not be trusted; the selectivity differences are
+  more defensible, being differences between two scores from the same scoring
+  function applied to two closely related proteins.
 - **Hydroxyl hydrogens are not rotationally optimised** by Vina, so some
   hydrogen bonds may be missed.
 - **The NADP cofactor is excluded from the contact analysis** although present
