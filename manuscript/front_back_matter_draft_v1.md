@@ -53,11 +53,17 @@ administration.
 
 **F.I.:** Validation; Data curation; Writing – review & editing.
 
-> F.I.'s entries correspond to the independent re-transcription of the
-> Pred-hERG predictions (Validation, Data curation) and to revision of the
-> manuscript (Writing – review & editing). If the independent transcription is
-> not completed, **Validation must be removed**. If F.I. drafts a section
-> rather than revising one, add Writing – original draft and say which section.
+> **Validation and Data curation are now earned, not planned.** F.I.
+> independently re-transcribed all 15 Pred-hERG predictions from the source
+> images without reference to the existing records; the two transcriptions
+> agreed on every compound across pKi, pIC50, applicability-domain assignment
+> and the final random-forest call (see Methods). Her reading also recorded
+> the applicability-domain status of each of the five sub-models separately,
+> which is now part of `admet/predherg_results.csv`.
+>
+> **Writing – review & editing remains provisional** until F.I. has reviewed
+> the full manuscript. If she drafts a section rather than revising one, add
+> Writing – original draft and name the section.
 
 ---
 

@@ -195,6 +195,22 @@ submitted to the remaining three tools. **The three reference drugs were run
 through every tool**, so that predictions could be read against known clinical
 outcomes.
 
+The raw output of every tool is deposited, one file per compound, and the
+ProTox, StopTox, SwissADME and pkCSM records are parsed programmatically from
+those files rather than from any hand-entered table, so that a missing or
+incompletely parsed result is reported rather than passing unnoticed. Every
+StopTox value was additionally extracted from both the saved HTML and the
+printed PDF of the same report; the two agreed for all 15 compounds across all
+six endpoints.
+
+Pred-hERG returns its predictions as images rather than as downloadable data,
+so those values were transcribed by hand and are the only results in the ADMET
+set not parsed from a machine-readable record. They were therefore
+**transcribed independently by two authors**, working from the source images
+without reference to each other's records. The two transcriptions agreed on
+all 15 compounds across pKi, pIC50, the applicability-domain status of each of
+the five sub-models, and the final random-forest call.
+
 Predictions were used descriptively. No compound was excluded, ranked or
 selected on the basis of an ADMET result; the library was defined by the
 plant's composition, not by predicted drug-likeness.

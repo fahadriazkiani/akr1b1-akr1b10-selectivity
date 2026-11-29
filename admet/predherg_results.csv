@@ -1,16 +1,16 @@
-id,prediction,confidence,applicability_domain,pKi,pIC50,source_image,note
-C02,inactive,,0/5 in AD,5.4252,5.1018,1.png,flavylium cation; entirely outside the model domain
-C07_AGLYC,inactive,,3/5 in AD,5.2950,5.0255,2.png,
-C17,inactive,,0/5 in AD,5.3431,4.9375,3.png,outside the model domain
-C16,inactive,,1/5 in AD,5.2789,4.9840,4.png,largely outside the model domain
-C15,inactive,,2/5 in AD,5.5872,4.5601,5.png,
-C06_C12_AGLYC,inactive,,0/5 in AD,5.2578,5.0506,6.png,outside the model domain
-C03,inactive,,0/5 in AD,4.9466,4.3658,7.png,outside the model domain
-C18,inactive,,3/5 in AD,5.4245,4.9063,8.png,
-C09,inactive,,3/5 in AD,4.8432,3.9433,9.png,
-C10_AGLYC,inactive,,0/5 in AD,5.3419,5.0645,10.png,outside the model domain
-C19,active,,5/5 in AD,6.6978,5.7115,11.png,only hERG-positive compound and fully inside the model domain
-D04,inactive,,5/5 in AD,4.9910,5.7172,b-sitosterol.png,IC50 class alone reads active; the random-forest decision is inactive
-CTRL1,inactive,,4/5 in AD,5.0763,4.4837,13.png,
-CTRL2,inactive,,4/5 in AD,5.1073,4.4777,14.png,
-CTRL3,inactive,,5/5 in AD,5.5161,4.7466,CTRL3.png,15.png is a duplicate of sorbinil and is ignored
+id,prediction,confidence,applicability_domain,pKi,pIC50,source_image,pKi_in_AD,pIC50_in_AD,Ki_class,Ki_in_AD,inhibition_class,inhibition_in_AD,IC50_class,IC50_in_AD,note
+C02,inactive,,0/5 in AD,5.4252,5.1018,1.png,no,no,inactive,no,inactive,no,inactive,no,flavylium cation; entirely outside the model domain
+C07_AGLYC,inactive,,3/5 in AD,5.2950,5.0255,2.png,no,yes,inactive,no,inactive,yes,inactive,yes,
+C17,inactive,,0/5 in AD,5.3431,4.9375,3.png,no,no,inactive,no,inactive,no,inactive,no,outside the model domain
+C16,inactive,,1/5 in AD,5.2789,4.9840,4.png,no,no,inactive,no,inactive,yes,inactive,no,largely outside the model domain
+C15,inactive,,2/5 in AD,5.5872,4.5601,5.png,no,yes,inactive,no,inactive,yes,inactive,no,
+C06_C12_AGLYC,inactive,,0/5 in AD,5.2578,5.0506,6.png,no,no,inactive,no,inactive,no,inactive,no,outside the model domain
+C03,inactive,,0/5 in AD,4.9466,4.3658,7.png,no,no,inactive,no,inactive,no,inactive,no,outside the model domain
+C18,inactive,,3/5 in AD,5.4245,4.9063,8.png,no,yes,inactive,no,inactive,yes,inactive,yes,
+C09,inactive,,3/5 in AD,4.8432,3.9433,9.png,yes,yes,inactive,no,inactive,yes,inactive,no,
+C10_AGLYC,inactive,,0/5 in AD,5.3419,5.0645,10.png,no,no,inactive,no,inactive,no,inactive,no,outside the model domain
+C19,active,,5/5 in AD,6.6978,5.7115,11.png,yes,yes,active,yes,active,yes,active,yes,only hERG-positive compound and fully inside the model domain
+D04,inactive,,5/5 in AD,4.9910,5.7172,b-sitosterol.png,yes,yes,inactive,yes,inactive,yes,active,yes,IC50 class alone reads active; the random-forest decision is inactive
+CTRL1,inactive,,4/5 in AD,5.0763,4.4837,13.png,yes,yes,inactive,yes,inactive,yes,inactive,no,
+CTRL2,inactive,,4/5 in AD,5.1073,4.4777,14.png,yes,yes,inactive,yes,inactive,yes,inactive,no,
+CTRL3,inactive,,5/5 in AD,5.5161,4.7466,CTRL3.png,yes,yes,inactive,yes,inactive,yes,inactive,yes,15.png is a duplicate of sorbinil and is ignored
